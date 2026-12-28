@@ -1,0 +1,1896 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T11:10:58.218+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-25",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 916,
+    "unclassified": 61,
+    "selected": 22,
+    "suppressedByHistory": 205,
+    "sameDateExempt": 0,
+    "removed": 0,
+    "removedTotal": 0,
+    "offTopic": 0,
+    "watchlisted": 3,
+    "regenerated": true
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "BerriAI/litellm",
+          "owner": "BerriAI",
+          "name": "litellm",
+          "url": "https://github.com/BerriAI/litellm",
+          "homepage": "https://docs.litellm.ai/docs/",
+          "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+          "language": "Python",
+          "topics": [
+            "ai-gateway",
+            "anthropic",
+            "azure-openai",
+            "bedrock",
+            "gateway",
+            "langchain",
+            "litellm",
+            "llm"
+          ],
+          "stars": 66078,
+          "forks": 14424,
+          "open_issues": 6480,
+          "starGain": 271,
+          "heat": 271,
+          "heatBasis": "trending",
+          "heatPercentile": 91,
+          "ageDays": 1248,
+          "created_at": "2023-07-27T00:09:52Z",
+          "pushed_at": "2026-12-26T03:09:35Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 90.5,
+          "breakdown": {
+            "heat": 91,
+            "community": 93,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🚅 LiteLLM LiteLLM Proxy Server (AI Gateway) Hosted Proxy Enterprise Tier Website\n\nLiteLLM is an open source AI Gateway that gives you a single, unified interface to call 100+ LLM providers — OpenAI, Anthropic, Gemini, Bedrock, Azure, and more — using the OpenAI format.\n\nUse it as a Python SDK for direct library integration, or deploy the AI Gateway (Proxy Server) as a centralized service for your team or organization.",
+            "features": [
+              "Unified API — one interface for 100+ LLMs, no provider-specific SDK juggling",
+              "Drop-in OpenAI compatibility — swap providers without rewriting your code",
+              "Production-ready gateway — virtual keys, spend tracking, guardrails, load balancing, and an admin dashboard out of the box",
+              "8ms P95 latency at 1k RPS (benchmarks)",
+              "The full componentized split (gateway / backend / UI as independent services)",
+              "Managed Postgres (writer + reader) and Redis",
+              "Versioned object store for proxy state + file uploads",
+              "An auto-generated LITELLM MASTER KEY in your cloud's secret manager"
+            ],
+            "sections": [
+              "What is LiteLLM",
+              "Why LiteLLM",
+              "OSS Adopters",
+              "Features",
+              "Python SDK",
+              "OpenAI",
+              "Anthropic",
+              "AI Gateway (Proxy Server)",
+              "Python SDK",
+              "AI Gateway (Proxy Server)",
+              "Python SDK - A2A Protocol",
+              "AI Gateway (Proxy Server)",
+              "Python SDK - MCP Bridge",
+              "AI Gateway - MCP Gateway"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 41210
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "yushu-ing/MacOverseas",
+          "owner": "yushu-ing",
+          "name": "MacOverseas",
+          "url": "https://github.com/yushu-ing/MacOverseas",
+          "homepage": "https://yushu-ing.github.io/MacOverseas/",
+          "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+          "language": "Swift",
+          "topics": [
+            "appkit",
+            "apple-intelligence",
+            "apple-maps",
+            "apple-news",
+            "apple-silicon",
+            "cat-app",
+            "chatgpt",
+            "claude"
+          ],
+          "stars": 1885,
+          "forks": 131,
+          "open_issues": 11,
+          "starGain": 161,
+          "heat": 161,
+          "heatBasis": "snapshot",
+          "heatPercentile": 86,
+          "ageDays": 10,
+          "created_at": "2026-12-16T07:40:07Z",
+          "pushed_at": "2026-12-25T19:23:26Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 79.1,
+          "breakdown": {
+            "heat": 86,
+            "community": 60,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "一键解锁 Apple 智能 · ChatGPT 扩展 · Siri 接任意模型（27.3） · Apple News · 国际版地图 · 聚焦与天气 · iCloud+ 私密代理 · TV+ 开机免密码只读体检 · 内置跨区定位与区码解锁 · AI 相关 3 项仅支持 Apple Silicon（M 系列），Intel 支持其余 5 项免 SIP 功能\n\n📦 全部版本 / ZIP · 🌐 网页版指南 · ✨ 8 大解锁场景 · 🚀 快速上手 · 🛡 权限与隐私 · 💬 问题反馈\n\nSiri 使用任何模型（免关 SIP · 仅 27.3） Claude · DeepSeek · GPT · Gemini 绘图 网络纯净度 6 维体检（⌘K） 出口一致性 · 防泄漏 · 模型防卡 13% 安全回退与升级准备（⌘0） 恢复定位/国家码 · 清理桥接 · 卸载扩展",
+            "features": [
+              "顶栏操作 — 安全回退（⌘0） ：升级 macOS / Beta 前一键恢复定位与国家码、清理地图缓存、移除千问桥接或卸载国行区码扩展（免关 SIP）。",
+              "点击顶部蓝色按钮直接下载最新版 MacOverseas-1.4.7-macOS-Universal.dmg （或在 Releases 页面 获取 .zip 压缩包与 SHA-256 校验文件），双击打开镜像后把 Mac解锁助手.app 拖入「应用程序」。",
+              "按顶部提示放行打开后，应用会 免密码自动完成只读体检 ：一眼看清本机区码（国行 CH/A / 已伪装 / 外版）、系统版本门槛、网络纯净度与 8 项外区状态。",
+              "仅解锁 Apple News / 国际版地图 / 聚焦与天气 ： 无需关闭 SIP ，直接点对应图标按卡片内指引一键切海外定位即可生效。",
+              "国行 CH/A 解锁海外 Apple 智能与 ChatGPT 扩展（含 macOS 27.3.1+ 半关 SIP 方案，仅限 Apple Silicon M 系列，Intel 不支持） ：点击「Apple 智能」卡片（或 27.3.1+ 受限提示里的「改走海外解锁」），先按内置 ",
+              "只读体检 + 实时纯净度 + 防卡 13% ：自动识别芯片（兼容 Rosetta）、macOS 版本与 Beta、硬件区码三态、 eligibilityd （ GREYMATTER / AMERICIUM ）、 countryd 锁及旧版 wloc HTTPS MITM 拦截；顶",
+              "简中 / 日本語 / English 三语原生界面（跟随系统 + 免重启热切） ：应用默认跟随 macOS 系统语言（非中日系统默认显示 English），在右上角 「更多 ( … )」/ 菜单栏「操作」→「界面语言 / 言語」 随时免重启热切语言与恢复跟随系统；体检引擎原生适配",
+              "极简启动台 + 多 AI 接管（ ⇧⌘P ） ：首页 8 枚原生大图标瓷砖，已完成项自动收拢、只聚焦下一步；一键打包脱敏现状与待办，自动识别本机反重力（Antigravity）、ChatGPT、Claude、T3 Code、Cursor、DeepSeek、Kimi、MiniMax"
+            ],
+            "sections": [
+              "Mac解锁助手（MacOverseas）",
+              "界面一览",
+              "覆盖的 8 大外区解锁场景",
+              "怎么用？",
+              "核心亮点",
+              "常见问题（FAQ）",
+              "权限边界、风险声明与网络隐私披露",
+              "1. 哪些操作会申请管理员权限、改什么位置？",
+              "2. 风险与副作用声明",
+              "3. 网络请求与隐私说明",
+              "从源码构建",
+              "适用问题速查",
+              "与常见单点脚本 / 工具的对比",
+              "问题反馈与交流"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25066
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "mlflow/mlflow",
+          "owner": "mlflow",
+          "name": "mlflow",
+          "url": "https://github.com/mlflow/mlflow",
+          "homepage": "https://mlflow.org",
+          "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+          "language": "Python",
+          "topics": [
+            "agentops",
+            "agents",
+            "ai",
+            "ai-governance",
+            "apache-spark",
+            "evaluation",
+            "langchain",
+            "llm-evaluation"
+          ],
+          "stars": 30340,
+          "forks": 6846,
+          "open_issues": 1300,
+          "starGain": 69,
+          "heat": 69,
+          "heatBasis": "trending",
+          "heatPercentile": 68,
+          "ageDays": 3125,
+          "created_at": "2018-06-05T16:05:58Z",
+          "pushed_at": "2026-12-26T02:26:07Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.5,
+          "breakdown": {
+            "heat": 68,
+            "community": 87,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 42,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The Open Source AI Engineering Platform for Agents, LLMs & Models\n\nMLflow is the largest open source AI engineering platform for agents, LLMs, and ML models . MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. With over 60 million monthly downloads , thousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nBecause MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.",
+            "features": [
+              "Experiment Tracking — Track models, parameters, metrics, and evaluation results across experiments",
+              "Model Evaluation — Automated evaluation tools integrated with experiment tracking",
+              "Model Registry — Collaboratively manage the full lifecycle of ML models",
+              "Deployment — Deploy models to batch and real-time scoring on Docker, Kubernetes, Azure ML, AWS SageMaker, and more",
+              "For help or questions about MLflow usage (e.g. \"how do I do X?\") visit the documentation.",
+              "In the documentation, you can ask the question to our AI-powered chat bot. Click on the \"Ask AI\" button at the bottom right.",
+              "Join the virtual events like office hours and meetups.",
+              "To report a bug, file a documentation issue, or submit a feature request, please open a GitHub issue."
+            ],
+            "sections": [
+              "Get Started in 3 Simple Steps",
+              "LLMs & Agents",
+              "Model Training",
+              "Integrations",
+              "OpenTelemetry",
+              "Agent Frameworks (Python)",
+              "Agent Frameworks (TypeScript)",
+              "Agent Frameworks (Java)",
+              "Model Providers",
+              "Gateways",
+              "Tools & No-Code",
+              "Hosting MLflow",
+              "💭 Support",
+              "🤝 Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 33516
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "NVlabs/nanolize",
+          "owner": "NVlabs",
+          "name": "nanolize",
+          "url": "https://github.com/NVlabs/nanolize",
+          "homepage": "https://nvlabs.github.io/nanolize/",
+          "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+          "language": "Python",
+          "topics": [
+            "ai-agents",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "llm",
+            "mcp",
+            "token-efficiency"
+          ],
+          "stars": 3085,
+          "forks": 222,
+          "open_issues": 13,
+          "starGain": 563,
+          "heat": 563,
+          "heatBasis": "snapshot",
+          "heatPercentile": 96,
+          "ageDays": 21,
+          "created_at": "2026-12-04T16:03:58Z",
+          "pushed_at": "2026-12-26T02:23:07Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.8,
+          "breakdown": {
+            "heat": 96,
+            "community": 65,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Nano Code2Video skill helps a single agent write code to build 3D scenes, animate cameras and sync sound. - nano code2video harness coordinates multiple agents to build Blender scenes, compare shots and render the film on a Slurm cluster.\n\nFilm Video Code Length Agents Tokens (M) Model cost GPU hours Apollo 11 ( Blog ) X Code 232s 14,271 23,381 $14,660.39 500.43 Rally in the Rain X Code 40s 515 6,281 $4,518.60 731.30 Space Elevator X Code 28s 1,103 1,833 $1,211.43 39.44 Nano Interstellar ( Blog ) X Code 30s 761 1,039 $703.72 25.40 The Last Bowl X Code 30s 364 1,088 $691.30 41.18 Relay Station X Code 15s 172 598 $376.60 22.81 The&nbsp;Watchmaker X Code 15s 181 548 $358.44 25.08\n\nThese figures describe individual productions. Agents counts sessions with recorded usage across a production. Model cost uses historical rates and excludes GPU charges. GPU hours count allocated capacity, including time between renders. The harness results break down individual runs, revisions and manual edits.",
+            "features": [
+              "Nano Code2Video skill helps a single agent write code to build 3D scenes, animate cameras and sync sound.",
+              "nano code2video harness coordinates multiple agents to build Blender scenes, compare shots and render the film on a Slurm cluster.",
+              "nano-skill helps agents write lean code from the first pass with the general-purpose nano-coding skill.",
+              "nanolize simplifies an existing repository and verifies the behaviors you choose to preserve.",
+              "Codex : ~/.codex/skills/",
+              "Gemini / Antigravity : ~/.gemini/antigravity/skills/ (or ~/.gemini/skills/ )",
+              "Cursor : ~/.cursor/skills/",
+              "Works with : agent= , model= , effort= , parallel= , Slurm flags ( gpu partition= , gpu qos= ), --cn"
+            ],
+            "sections": [
+              "🎬 Nano Code2Video",
+              "💡 Start nano. Stay nano.",
+              "Quick Start",
+              "Option 1 (Nano Code2Video harness) — Make a film from a brie",
+              "Option 2 (standalone skills): Start nano - Write nano code f",
+              "Option 3 ( nanolize ): Stay nano - Rewrite any repo into a n",
+              "Defaults: accept=visual (visual match + bit-identical audio)",
+              "Codex plugin — invoke with: $nanolize path/to/repo [product=",
+              "Gemini / Antigravity CLI — invoke with: /nanolize path/to/re",
+              "Any other MCP client",
+              "Without uv (pipx)",
+              "Without uv (standard venv)",
+              "Examples",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 18921
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "KettuAI/Kettu",
+          "owner": "KettuAI",
+          "name": "Kettu",
+          "url": "https://github.com/KettuAI/Kettu",
+          "homepage": "https://www.kettu.sh",
+          "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-client-protocol",
+            "agentic-coding",
+            "ai-agents",
+            "ai-coding",
+            "claude-code",
+            "codex",
+            "coding-agents",
+            "desktop-app"
+          ],
+          "stars": 2588,
+          "forks": 198,
+          "open_issues": 1116,
+          "starGain": 296,
+          "heat": 296,
+          "heatBasis": "snapshot",
+          "heatPercentile": 91,
+          "ageDays": 66,
+          "created_at": "2026-10-20T17:30:35Z",
+          "pushed_at": "2026-12-26T03:13:57Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 91,
+            "community": 63,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "One native-feeling workbench for Claude Code , Codex , OpenCode , Pi , and 46 more coding agents — side by side on your desktop, and in your pocket wherever you go.\n\nDownload &nbsp;·&nbsp; Web App &nbsp;·&nbsp; Docs &nbsp;·&nbsp; Website &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文\n\nKettu is free and open source. Everything on your own computers and local network works without an account .",
+            "features": [
+              "50 coding agents, one window : Reuse your existing CLIs, subscriptions, and custom API providers across up to nine split panes with automati",
+              "Approvals & structured decisions : Inspect syntax-highlighted file diffs and flagged commands before anything runs, and answer multi-step ag",
+              "Unified side panel : Files, diffs, Git status, per-session terminals, session board, side chat, and live artifacts share one clean tab bar b",
+              "Interactive artifacts & built-in tools : Preview pages, docs, slide decks, PDFs, and Office files; annotate elements, export to Word/PowerPo",
+              "Native mobile & web clients : Keep every computer's sessions in your pocket on iOS, Android, HarmonyOS, or app.kettu.sh — approve diffs, ans",
+              "LAN, SSH, or self-hosted relay : Pair over Wi-Fi, Tailscale, or SSH without an account, or deploy kettu-relay on your own server in one comm",
+              "Local-first & E2EE : Code, sessions, and credentials stay on your machines with zero conversation telemetry; remote traffic and optional wor",
+              "Feedback & community : Open an issue, join Discord / Telegram ( @KettuAI ), or get the WeChat group QR at kettu.sh/community."
+            ],
+            "sections": [
+              "Download & Install",
+              "Highlights",
+              "Workbench Beside Every Session",
+              "Workflows & Marketplace",
+              "Everywhere You Go — End-to-End Encrypted",
+              "Supported Agents",
+              "Open-Source Ecosystem",
+              "Contributors",
+              "Community & Support",
+              "Star History",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 108779
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "emilkowalski/skills",
+          "owner": "emilkowalski",
+          "name": "skills",
+          "url": "https://github.com/emilkowalski/skills",
+          "homepage": "https://aiforui.dev/skills",
+          "description": "Skills for Designers and Engineers.",
+          "language": "Markdown",
+          "topics": [
+            "agent-skills",
+            "animation",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design-engineering"
+          ],
+          "stars": 68206,
+          "forks": 4165,
+          "open_issues": 11,
+          "starGain": 242,
+          "heat": 242,
+          "heatBasis": "snapshot",
+          "heatPercentile": 89,
+          "ageDays": 285,
+          "created_at": "2026-03-16T13:52:31Z",
+          "pushed_at": "2026-12-25T22:36:34Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.5,
+          "breakdown": {
+            "heat": 89,
+            "community": 90,
+            "activity": 62,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "For designers and engineers to help them build better user interfaces.\n\nKnowing whether you made a right choice when it comes to animations, or design in general, is hard. These skills aim to help you get to those right decisions faster.\n\nThey are based on my years of experience working at companies like Vercel and Linear.",
+            "features": [
+              "emil-design-eng — The main skill that consists of mostly animation, but also some design advice.",
+              "animate — Builds an animation from scratch while choosing the correct curve, duration, properties, and so on.",
+              "animate-expo — The same bar, for React Native and Expo: gestures, sheets, haptics, screen transitions, and keeping motion off the JS thread.",
+              "review-animations — Review your animations in a strict way, based on my rules.",
+              "improve-animations — Audit all the animations in your codebase and get prioritized, self-contained plans that any agent can execute.",
+              "find-animation-opportunities — Search your UI for places that would genuinely benefit from motion, while also telling you what not to animat",
+              "remove-animations — The opposite of finding opportunities: remove the animations your app doesn't need, think of motion on keyboard shortcut",
+              "choreograph — Coordinate several elements that animate together: what leads, what follows, what runs in parallel, and what shouldn't move at"
+            ],
+            "sections": [
+              "Skills For Designers and Engineers",
+              "Install",
+              "Why use it?",
+              "Reference"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6814
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "addyosmani/agent-skills",
+          "owner": "addyosmani",
+          "name": "agent-skills",
+          "url": "https://github.com/addyosmani/agent-skills",
+          "homepage": "https://skills.addy.ie",
+          "description": "Production-grade engineering skills for AI coding agents.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "antigravity",
+            "claude-code",
+            "codex",
+            "cursor",
+            "skills"
+          ],
+          "stars": 126772,
+          "forks": 13185,
+          "open_issues": 143,
+          "starGain": 139,
+          "heat": 139,
+          "heatBasis": "snapshot",
+          "heatPercentile": 79,
+          "ageDays": 313,
+          "created_at": "2026-02-15T20:20:26Z",
+          "pushed_at": "2026-12-23T22:32:00Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.7,
+          "breakdown": {
+            "heat": 79,
+            "community": 96,
+            "activity": 57,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Production-grade engineering skills for AI coding agents.\n\nSkills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development.\n\nDEFINE PLAN BUILD VERIFY REVIEW SHIP ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ ┌──────┐ │ Idea │ ───▶ │ Spec │ ───▶ │ Code │ ───▶ │ Test │ ───▶ │ QA │ ───▶ │ Go │ │Refine│ │ PRD │ │ Impl │ │Debug │ │ Gate │ │ Live │ └──────┘ └──────┘ └──────┘ └──────┘ └──────┘ └──────┘ /spec /plan /build /test /review /ship",
+            "features": [
+              "Process, not prose. Skills are workflows agents follow, not reference docs they read. Each has steps, checkpoints, and exit criteria.",
+              "Anti-rationalization. Every skill includes a table of common excuses agents use to skip steps (e.g., \"I'll add tests later\") with documented",
+              "Verification is non-negotiable. Every skill ends with evidence requirements - tests passing, build output, runtime data. \"Seems right\" is ne",
+              "Progressive disclosure. The SKILL.md is the entry point. Supporting references load only when needed, keeping token usage minimal."
+            ],
+            "sections": [
+              "Agent Skills",
+              "Commands",
+              "Quick Start",
+              "Adoption",
+              "All 26 Skills",
+              "Meta - Discover which skill applies",
+              "Define - Clarify what to build",
+              "Plan - Break it down",
+              "Build - Write the code",
+              "Verify - Prove it works",
+              "Review - Quality gates before merge",
+              "Ship - Deploy with confidence",
+              "Agent Personas",
+              "Reference Checklists"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25316
+          },
+          "guard": {
+            "score": 3,
+            "signals": [
+              "nameRotation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "21ar/open-ui",
+          "owner": "21ar",
+          "name": "open-ui",
+          "url": "https://github.com/21ar/open-ui",
+          "homepage": "https://openui.lol/",
+          "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+          "language": "Python",
+          "topics": [],
+          "stars": 4691,
+          "forks": 483,
+          "open_issues": 4,
+          "starGain": 434,
+          "heat": 434,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 5,
+          "created_at": "2026-12-21T06:15:06Z",
+          "pushed_at": "2026-12-24T03:59:24Z",
+          "license": "",
+          "rating": 4,
+          "composite": 79.9,
+          "breakdown": {
+            "heat": 99,
+            "community": 69,
+            "activity": 64,
+            "maturity": 55
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 30,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.\n\nOpen the gallery · Browse apps · Find an interaction · AI guide\n\n⭐ If Open UI helps you build, give the repo a star.",
+            "features": [],
+            "sections": [
+              "Try it with your AI agent",
+              "From recording to implementation",
+              "Explore by app",
+              "Collections",
+              "Gallery"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 90849
+          },
+          "guard": {
+            "score": 1,
+            "signals": [
+              "noLicense"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "agegr/pi-web",
+          "owner": "agegr",
+          "name": "pi-web",
+          "url": "https://github.com/agegr/pi-web",
+          "homepage": "https://agegr.github.io/pi-web/",
+          "description": "Web UI for the pi coding agent",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 9176,
+          "forks": 1403,
+          "open_issues": 19,
+          "starGain": 252,
+          "heat": 252,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 279,
+          "created_at": "2026-03-22T13:46:04Z",
+          "pushed_at": "2026-12-25T05:31:39Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.9,
+          "breakdown": {
+            "heat": 96,
+            "community": 76,
+            "activity": 59,
+            "maturity": 75
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Local browser UI for the pi coding agent. Pi Web uses the same local configuration and session files as pi, so you can browse and resume conversations, run agent turns, configure models and resources, and inspect project files from a browser.\n\n- Session workspace : browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, and compaction details. - Two ways to branch : New session creates an independent session file from an earlier message; Edit from here creates a branch inside the current session. - Reference another session : type in the composer, choose a conversation, and include its bounded transcript as historical context in your message. - Project file tools : browse and upload files, inspect Git diffs, and preview source, Markdown, images, audio, PDFs, and DOCX files with automatic refresh. - Git worktrees : switch checkouts from the sidebar while keeping sessions from the same repository grouped together. - Web-based configuration : manage provider login and API keys, models, model tests, plugin packages, and skills without leaving Pi Web. - English, Simplified Chinese, Traditional Chinese, Korean, Russian, and Arabic UI : Pi Web follows the browser language initially. Change it under Settings → General → Language.\n\n- Mac : open the zip, drag Pi Web into Applications and open it. The first time, click Open Anyway in System Settings → Privacy & Security. See Pi Web for Mac. - Windows : extract the zip to a fo",
+            "features": [
+              "Session workspace : browse, resume, rename, export, and delete conversations grouped by project, with running state, context usage, cost, an",
+              "Two ways to branch : New session creates an independent session file from an earlier message; Edit from here creates a branch inside the cur",
+              "Reference another session : type in the composer, choose a conversation, and include its bounded transcript as historical context in your me",
+              "Project file tools : browse and upload files, inspect Git diffs, and preview source, Markdown, images, audio, PDFs, and DOCX files with auto",
+              "Git worktrees : switch checkouts from the sidebar while keeping sessions from the same repository grouped together.",
+              "Web-based configuration : manage provider login and API keys, models, model tests, plugin packages, and skills without leaving Pi Web.",
+              "English, Simplified Chinese, Traditional Chinese, Korean, Russian, and Arabic UI : Pi Web follows the browser language initially. Change it ",
+              "Mac : open the zip, drag Pi Web into Applications and open it. The first time, click Open Anyway in System Settings → Privacy & Security. Se"
+            ],
+            "sections": [
+              "Pi Web",
+              "Features",
+              "Quick Start",
+              "Desktop App",
+              "From npm",
+              "Configuration",
+              "Remote Access",
+              "Docker",
+              "HTTP Proxy",
+              "Notes",
+              "Development",
+              "Repository Layout",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 8969
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "emilkowalski/sonner",
+          "owner": "emilkowalski",
+          "name": "sonner",
+          "url": "https://github.com/emilkowalski/sonner",
+          "homepage": "https://sonner.emilkowal.ski",
+          "description": "An opinionated toast component for React.",
+          "language": "TypeScript",
+          "topics": [
+            "notifications",
+            "react",
+            "toast"
+          ],
+          "stars": 13782,
+          "forks": 539,
+          "open_issues": 106,
+          "starGain": 80,
+          "heat": 80,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 1402,
+          "created_at": "2023-02-23T11:01:18Z",
+          "pushed_at": "2026-12-21T14:51:35Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 79.9,
+          "breakdown": {
+            "heat": 92,
+            "community": 77,
+            "activity": 41,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "https://github.com/vallezw/sonner/assets/50796600/59b95cb7-9068-4f3e-8469-0b35d9de5cf0\n\nSonner is an opinionated toast component for React. You can read more about why and how it was built here.\n\nTo start using the library, install it in your project:",
+            "features": [],
+            "sections": [
+              "Usage",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1116
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "TanStack/table",
+          "owner": "TanStack",
+          "name": "table",
+          "url": "https://github.com/TanStack/table",
+          "homepage": "https://tanstack.com/table",
+          "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS -  React-Table, Vue-Table, Solid-Table, Svelte-Table",
+          "language": "TypeScript",
+          "topics": [
+            "datagrid",
+            "datagrids",
+            "datatable",
+            "filtering",
+            "grid",
+            "grouping",
+            "hooks",
+            "javascript"
+          ],
+          "stars": 28872,
+          "forks": 3634,
+          "open_issues": 116,
+          "starGain": 51,
+          "heat": 51,
+          "heatBasis": "trending",
+          "heatPercentile": 83,
+          "ageDays": 3718,
+          "created_at": "2016-10-20T17:25:08Z",
+          "pushed_at": "2026-12-25T03:52:43Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 83,
+            "community": 85,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://tanstack.com/api/readme/table.png\" alt=\"TanStack Table\" width=\"900\" /\n\nA headless table library for building powerful datagrids with full control over markup, styles, and behavior.\n\n- Framework-agnostic core with bindings for React, Preact, Octane, Vue, Solid, Svelte, Angular, Ember, Lit, and Alpine - 100% customizable — bring your own UI, components, and styles - Sorting, filtering, grouping, aggregation & row selection - Lightweight, virtualizable & server‑side friendly",
+            "features": [
+              "Framework-agnostic core with bindings for React, Preact, Octane, Vue, Solid, Svelte, Angular, Ember, Lit, and Alpine",
+              "100% customizable — bring your own UI, components, and styles",
+              "Sorting, filtering, grouping, aggregation & row selection",
+              "Lightweight, virtualizable & server‑side friendly",
+              "We welcome issues and pull requests!",
+              "Participate in GitHub discussions",
+              "Chat with the community on Discord",
+              "See CONTRIBUTING.md for setup instructions"
+            ],
+            "sections": [
+              "Become a Sponsor!",
+              "TanStack Table",
+              "Read the Docs →",
+              "Using an AI Coding Agent?",
+              "Get Involved",
+              "Partners",
+              "Explore the TanStack Ecosystem"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6220
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "future-agi/future-agi",
+          "owner": "future-agi",
+          "name": "future-agi",
+          "url": "https://github.com/future-agi/future-agi",
+          "homepage": "https://futureagi.com",
+          "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+          "language": "Python",
+          "topics": [
+            "agent-evaluation",
+            "ai-agents",
+            "ai-evals",
+            "ai-gateway",
+            "ai-observability",
+            "evals",
+            "evaluation-framework",
+            "guardrails"
+          ],
+          "stars": 5813,
+          "forks": 788,
+          "open_issues": 1035,
+          "starGain": 1180,
+          "heat": 1180,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 247,
+          "created_at": "2026-04-23T14:11:31Z",
+          "pushed_at": "2026-12-26T03:08:59Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89,
+          "breakdown": {
+            "heat": 100,
+            "community": 72,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 42,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Future AGI turns an agent's traces, evaluations and simulations into improvements to the agent, and is open source and self-hostable.\n\nSDKs: Python · TypeScript · Java · Go · C · Platform SDK · Gateway SDK\n\nEnglish · 简体中文 · 日本語 · 한국어 · Español · Português · Français · Deutsch",
+            "features": [
+              "Trace every run of your agent, step by step. Tracing · Sessions and users · Live evals · Instant eval · Dashboards · Alerts · Error Feed · I",
+              "Evaluate each run and see why it passed or failed. Agent, LLM and code evals · Jev · Composite evals · Datasets · Experiments · Annotations ",
+              "Simulate realistic users against your agent in a test world built around it. Environments · Scenarios and personas · Text and voice · Scenar",
+              "Improve the agent: find a change that fixes the failures and prove it before it ships. Epoch · Prompt optimization",
+              "Protect live traffic with a gateway and guardrails. New runs are traced, and the loop starts again. One API for every model · Routing and fa",
+              "Tracing : every LLM call, tool call and agent step, with inputs, outputs, tokens, cost and latency, and a graph of the path your agent took.",
+              "Sessions and users : group traces into conversations, and see every trace and metric for one end user.",
+              "Evals on live traffic : score production traces automatically as they arrive, on every span or a sample."
+            ],
+            "sections": [
+              "The infrastructure for self-improving AI agents",
+              "How it works",
+              "Get started",
+              "app.py: plain OpenAI code, nothing added",
+              "...your app code; installed traceAI integrations are traced ",
+              "What's inside",
+              "Trace and monitor",
+              "Evaluate and label",
+              "Simulate and test",
+              "Improve",
+              "Gateway and guardrails",
+              "Build",
+              "Works with your stack",
+              "Self-host"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37419
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "OpenAPITools/openapi-generator",
+          "owner": "OpenAPITools",
+          "name": "openapi-generator",
+          "url": "https://github.com/OpenAPITools/openapi-generator",
+          "homepage": "https://openapi-generator.tech",
+          "description": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+          "language": "Java",
+          "topics": [
+            "api",
+            "api-client",
+            "api-server",
+            "generator",
+            "hacktoberfest",
+            "openapi",
+            "openapi-generator",
+            "openapi3"
+          ],
+          "stars": 26935,
+          "forks": 7836,
+          "open_issues": 5123,
+          "starGain": null,
+          "heat": 320.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 3150,
+          "created_at": "2018-05-12T09:57:56Z",
+          "pushed_at": "2026-12-24T16:14:59Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 90.9,
+          "breakdown": {
+            "heat": 99,
+            "community": 87,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": ":star::star::star: If you would like to contribute, please refer to guidelines and a list of open tasks. :star::star::star:\n\n:bangbang: To migrate from Swagger Codegen to OpenAPI Generator, please refer to the migration guide :bangbang:\n\n:notebook with decorative cover: For more information, please refer to the Wiki page and FAQ :notebook with decorative cover:",
+            "features": [
+              "Sponsors",
+              "Thank you to our bronze sponsors!",
+              "Thank you GoDaddy for sponsoring the domain names, Linode for sponsoring the VPS, Checkly for sponsoring the API monitoring and Gradle for s",
+              "Overview",
+              "Table of contents",
+              "1 - Installation",
+              "1.1 - Compatibility",
+              "1.2 - Artifacts on Maven Central"
+            ],
+            "sections": [
+              "Sponsors",
+              "Overview",
+              "Table of contents",
+              "1 - Installation",
+              "1.1 - Compatibility",
+              "1.2 - Artifacts on Maven Central",
+              "1.3 - Download JAR",
+              "Launcher Script",
+              "Execute latest released openapi-generator-cli",
+              "Execute version 4.1.0 for the current invocation, regardless",
+              "Execute version 4.1.0-SNAPSHOT for the current invocation",
+              "Execute version 4.0.2 for every invocation in the current sh",
+              "To \"install\" a specific version, set the variable in .bashrc",
+              "1.4 - Build Projects"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 125271
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "AFK-in-RL/tsubasa",
+          "owner": "AFK-in-RL",
+          "name": "tsubasa",
+          "url": "https://github.com/AFK-in-RL/tsubasa",
+          "homepage": "",
+          "description": "A UDP tunnel and VPN for bad network paths: rebuilds lost packets instead of waiting for them, uses several routes at once, and keeps packets out of sizes the path drops.",
+          "language": "Go",
+          "topics": [
+            "forward-error-correction",
+            "golang",
+            "multipath",
+            "networking",
+            "packet-loss",
+            "tunnel",
+            "udp",
+            "vpn"
+          ],
+          "stars": 838,
+          "forks": 143,
+          "open_issues": 19,
+          "starGain": 181,
+          "heat": 181,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 14,
+          "created_at": "2026-12-12T11:47:21Z",
+          "pushed_at": "2026-12-25T14:18:08Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 78.7,
+          "breakdown": {
+            "heat": 94,
+            "community": 55,
+            "activity": 72,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A UDP tunnel for bad network paths. tsubasa carries traffic between two machines you run, across links that lose packets, reorder them, drop packets of certain sizes, or block UDP altogether, and keeps it moving where an ordinary tunnel stalls. It carries one application's UDP (a WireGuard peer, a game, a QUIC service) or, as a VPN, all of a machine's IP traffic.\n\nLooking for a VPN client for your computer rather than these building blocks? yamabiko is built on tsubasa and adds a network adapter, split routing and a desktop panel.\n\nSource-available under the PolyForm Noncommercial License: free for any noncommercial use. Its handshake has had no review from outside (see Limits ).",
+            "features": [
+              "A 64 kB response took 126 to 129 ms as a stream at every loss, and from",
+              "A UDP stream of 200 packets a second lost 1.0, 4.9, 10, 21, 30 and 39 %",
+              "Rebuilds lost packets instead of waiting for them. Packets go out in",
+              "Uses several routes at once. Routers send different ports down",
+              "Finds the routes that lose least, each way. A route is drawn by both",
+              "Keeps packets out of a size range the path drops. Some middleboxes",
+              "Puts packets back in order , so that TCP inside the tunnel does not take",
+              "Works where UDP does not. On Linux, and from a Windows client with"
+            ],
+            "sections": [
+              "tsubasa",
+              "Why",
+              "Against WireGuard, on a path you can build",
+              "What it does",
+              "Quick start",
+              "Which server to take",
+              "The programs",
+              "Documentation",
+              "Limits",
+              "Scope",
+              "Community",
+              "Support",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 20680
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "apache/paimon",
+          "owner": "apache",
+          "name": "paimon",
+          "url": "https://github.com/apache/paimon",
+          "homepage": "https://paimon.apache.org/",
+          "description": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
+          "language": "Java",
+          "topics": [
+            "big-data",
+            "data-ingestion",
+            "flink",
+            "paimon",
+            "real-time-analytics",
+            "spark",
+            "streaming-datalake",
+            "table-store"
+          ],
+          "stars": 3478,
+          "forks": 1481,
+          "open_issues": 1083,
+          "starGain": null,
+          "heat": 56.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 93,
+          "ageDays": 1809,
+          "created_at": "2022-01-12T03:13:15Z",
+          "pushed_at": "2026-12-26T02:17:03Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 85.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 70,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Apache Paimon is a lake format for streaming and batch workloads with Flink and Spark. Append and primary-key tables share versioned snapshots and manifest-based file management. Primary-key tables use an LSM-based layout for streaming updates. Append tables can enable Data Evolution to align column files by row ID and update selected columns while retaining files for untouched columns. Data Evolution uses positional column merging independently of primary-key LSM merging.\n\nBackground and documentation are available at https://paimon.apache.org\n\nPaimon 's former name was Flink Table Store , developed from the Flink community. The architecture refers to some design concepts of Iceberg. Thanks to Apache Flink and Apache Iceberg.",
+            "features": [
+              "Anyone with an @apache.org email address can become a full member of the ASF Slack workspace.",
+              "If you don't have an @apache.org email address, you can email to user@paimon.apache.org to apply for an",
+              "Run the mvn clean install -DskipTests command to build the project.",
+              "Run the mvn spotless:apply to format the project (both Java and Scala).",
+              "IDE: Mark paimon-common/target/generated-sources/antlr4 as Sources Root."
+            ],
+            "sections": [
+              "Collaboration",
+              "Mailing Lists",
+              "Slack",
+              "Building",
+              "How to Contribute",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4444
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "joranemla/duckdb",
+          "owner": "joranemla",
+          "name": "duckdb",
+          "url": "https://github.com/joranemla/duckdb",
+          "homepage": "https://joranemla.github.io/duckdb/",
+          "description": "duckdb — adapted from a trending project",
+          "language": "Python",
+          "topics": [
+            "ai",
+            "cli",
+            "duckdb",
+            "open-source",
+            "python"
+          ],
+          "stars": 158,
+          "forks": 14,
+          "open_issues": 4,
+          "starGain": 95,
+          "heat": 95,
+          "heatBasis": "snapshot",
+          "heatPercentile": 98,
+          "ageDays": 5,
+          "created_at": "2026-12-20T20:59:06Z",
+          "pushed_at": "2026-12-25T19:49:10Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 78.2,
+          "breakdown": {
+            "heat": 98,
+            "community": 39,
+            "activity": 75,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 60,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Columnar-vectorised execution engine - Runs inside your process — no server to manage - Full SQL with Parquet / CSV / JSON readers - Single-file database, zero configuration\n\ngit clone https://github.com/joranemla/duckdb cd duckdb python -m duckdb --help\n\nWhat is duckdb? — High-performance in-process analytical database Is it self-hosted? — Yes — it runs on your machine.",
+            "features": [
+              "Columnar-vectorised execution engine",
+              "Runs inside your process — no server to manage",
+              "Full SQL with Parquet / CSV / JSON readers",
+              "Single-file database, zero configuration"
+            ],
+            "sections": [
+              "DuckDB",
+              "What it is",
+              "Quick start",
+              "FAQ",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1005
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "future-agi/trajectdb",
+          "owner": "future-agi",
+          "name": "trajectdb",
+          "url": "https://github.com/future-agi/trajectdb",
+          "homepage": "https://future-agi.github.io/trajectdb/",
+          "description": "Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr wide traces, cognitive memory, MCP, and RLVR/evals.",
+          "language": "Rust",
+          "topics": [
+            "ai-agents",
+            "clickhouse",
+            "database",
+            "mcp",
+            "multimodal",
+            "observability",
+            "opentelemetry",
+            "postgresql"
+          ],
+          "stars": 181,
+          "forks": 15,
+          "open_issues": 80,
+          "starGain": 64,
+          "heat": 64,
+          "heatBasis": "snapshot",
+          "heatPercentile": 97,
+          "ageDays": 12,
+          "created_at": "2026-12-14T13:27:06Z",
+          "pushed_at": "2026-12-25T15:53:55Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 79.7,
+          "breakdown": {
+            "heat": 97,
+            "community": 40,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 49,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · 日本語 · 한국어 · Español · Français · Deutsch · Português · हिन्दी\n\nTrajectDB — the single-binary Rust database powered by ATQL ( Agent Trajectory Query Language ).\n\nStandard ANSI PostgreSQL & ClickHouse SQL natively extended with trajectory pattern matching ( TRAJECTORY ), execution forensics ( SHOW TREE , SHOW TIMELINE , DIFF TRAJECTORIES , REPLAY , ANALYZE CACHE ), hybrid BM25 + vector RRF(...) , and zero-ETL Parquet/Iceberg joins — running embedded, in the browser ( < 215 KiB WASM), as one node, or on S3/GCS.",
+            "features": [],
+            "sections": [
+              "ATQL: Agent Trajectory Query Language",
+              "ATQL in 20 Seconds",
+              "Install",
+              "Prebuilt binary (Linux amd64/arm64, macOS arm64 — verifies S",
+              "Homebrew",
+              "Docker (multi-arch amd64/arm64 — local loopback demo; enable",
+              "Browser IDE (TrajectDB Studio — Python 3 stdlib, no Node/npm",
+              "Why TrajectDB?",
+              "Quickstart",
+              "Run & Verify Locally (Executed in CI)",
+              "Benchmarks",
+              "Single-Node ARM64 Suite Summary ( c4a-standard-16 , query ca",
+              "Verified Same-VM Results ( GCP n2d-standard-32 , artifact-ch",
+              "Documentation"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16779
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "nicklockwood/SwiftFormat",
+          "owner": "nicklockwood",
+          "name": "SwiftFormat",
+          "url": "https://github.com/nicklockwood/SwiftFormat",
+          "homepage": "",
+          "description": "A command-line tool and Xcode Extension for formatting Swift code",
+          "language": "Swift",
+          "topics": [],
+          "stars": 8979,
+          "forks": 768,
+          "open_issues": 312,
+          "starGain": null,
+          "heat": 96.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 87,
+          "ageDays": 3777,
+          "created_at": "2016-08-22T19:39:05Z",
+          "pushed_at": "2026-12-26T01:25:19Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.8,
+          "breakdown": {
+            "heat": 87,
+            "community": 75,
+            "activity": 73,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 70,
+            "ai": 40,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- What? - Why? - How? - Command-line tool - Xcode source editor extension - Xcode build phase - Swift Package Manager plugin - Via Applescript - VSCode plugin - Sublime Text plugin - Nova plugin - Git pre-commit hook - GitHub Actions - On CI using Danger - Bazel build - Docker - Prerelease Builds - Configuration - Options - Rules - Swift version - Config file - Globs - Linting - Error codes - Cache - Snapshot - File headers - Markdown formatting - FAQ - Known issues - Tip Jar - Credits\n\nSwiftFormat is a code library and command-line tool for reformatting Swift code on macOS, Linux or Windows.\n\nSwiftFormat goes above and beyond what you might expect from a code formatter. In addition to adjusting white space it can insert or remove implicit self , remove redundant parentheses, and correct many other deviations from the standard Swift idioms.",
+            "features": [
+              "What?",
+              "Why?",
+              "How?",
+              "Command-line tool",
+              "Xcode source editor extension",
+              "Xcode build phase",
+              "Swift Package Manager plugin",
+              "Via Applescript"
+            ],
+            "sections": [
+              "Using Swift Package Manager",
+              "Alternative: Locally installed SwiftFormat",
+              "Trigger Plugin From Command-Line",
+              "Trigger Plugin From Xcode",
+              "Lint.yml",
+              "format options",
+              "file options",
+              "rules"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 68884
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "fursonek/smooth",
+          "owner": "fursonek",
+          "name": "smooth",
+          "url": "https://github.com/fursonek/smooth",
+          "homepage": "",
+          "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+          "language": "Rust",
+          "topics": [],
+          "stars": 3091,
+          "forks": 272,
+          "open_issues": 268,
+          "starGain": null,
+          "heat": 1060,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 1,
+          "created_at": "2026-12-24T22:29:12Z",
+          "pushed_at": "2026-12-25T22:48:08Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 99,
+            "community": 65,
+            "activity": 91,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Smooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program written in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.\n\nThe bar has one island per thing: apps, date and weather, memory, processor, disks, network, AI plan limits, GitHub activity, screen time, wallpaper. Drag islands and apps to reorder them. Icons grow under the pointer, windows show live previews that can be dragged to where the window should go, a program that wants you turns amber. It appears on every screen, at the bottom or at the top, and always in the middle, whatever is on it. It can hide by itself, always or only while a window reaches it: touch the edge of the screen and it comes out from under the pointer, spreading to both sides.\n\nHover over a player on the bar to play, pause or skip tracks from its window preview. Smooth shows the controls the player offers to Windows when it can match the app to a single media session. Turn off Settings → Home panel → Music to hide these controls.",
+            "features": [
+              "player with seeking, timer and focus mode;",
+              "stash: the last things you copied, and files you dropped on the pill, ready to be dragged out again into any program;",
+              "to-do list, notifications, calendar. “Dentist at 3 pm tomorrow” is enough to add an event.",
+              "What the taskbar was like is written down before it is hidden.",
+              "A second, tiny process waits for the first. When Smooth quits, crashes or is killed, even together with its process tree, that one",
+              "No system file is touched, nothing is injected into other programs, no administrator rights are needed.",
+              "If all else fails: smooth --restore .",
+              "Virtual desktops and Win+Tab stay with Windows."
+            ],
+            "sections": [
+              "What it does",
+              "Your taskbar always comes back",
+              "Getting it",
+              "What it costs",
+              "Privacy",
+              "Limits from anywhere",
+              "Known limits",
+              "The code",
+              "Licence"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12643
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "vapor/vapor",
+          "owner": "vapor",
+          "name": "vapor",
+          "url": "https://github.com/vapor/vapor",
+          "homepage": "https://vapor.codes",
+          "description": "💧 A server-side Swift HTTP web framework.",
+          "language": "Swift",
+          "topics": [
+            "framework",
+            "http",
+            "http2",
+            "server",
+            "server-side-swift",
+            "swift",
+            "vapor",
+            "web-framework"
+          ],
+          "stars": 26225,
+          "forks": 1548,
+          "open_issues": 94,
+          "starGain": null,
+          "heat": 274.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 3994,
+          "created_at": "2016-01-18T22:37:52Z",
+          "pushed_at": "2026-12-25T06:58:20Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 86.7,
+          "breakdown": {
+            "heat": 94,
+            "community": 83,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Vapor is an HTTP web framework for Swift. It provides a beautifully expressive and easy-to-use foundation for your next website, API, or cloud project.\n\nTake a look at some of the awesome stuff created with Vapor.\n\nJoin the welcoming community of fellow Vapor developers on Discord.",
+            "features": [],
+            "sections": [
+              "💧 Community",
+              "🚀 Contributing",
+              "💛 Sponsors",
+              "💚 Backers"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 15694
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "daedlock/hyperbox",
+          "owner": "daedlock",
+          "name": "hyperbox",
+          "url": "https://github.com/daedlock/hyperbox",
+          "homepage": "https://hyperbox.email",
+          "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+          "language": "Rust",
+          "topics": [
+            "calendar",
+            "desktop-app",
+            "email",
+            "email-client",
+            "gpl3",
+            "imap",
+            "linux",
+            "local-first"
+          ],
+          "stars": 2059,
+          "forks": 98,
+          "open_issues": 49,
+          "starGain": null,
+          "heat": 339.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 26,
+          "created_at": "2026-11-29T16:27:56Z",
+          "pushed_at": "2026-12-26T03:08:54Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 81.9,
+          "breakdown": {
+            "heat": 94,
+            "community": 60,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website · Install · Features · Screenshots · Compare · Docs · Donate · Discord\n\n17 ms from a click to an open mail No browser inside HTML mail drawn on the GPU Offline read, write and search on a train\n\nLinux x86 64 and aarch64 (beta) · macOS on Apple silicon and Intel · the app updates itself · sh -s -- --uninstall removes it · Windows: below",
+            "features": [
+              "Download the AppImage from the releases page ( linux-aarch64 on an ARM machine: beta, Ubuntu 24.04 or later).",
+              "Make it executable and start it once:",
+              "Hyperbox is now in your launcher.",
+              "Download the DMG for your Mac from the releases page: macos-arm64 for Apple silicon (M1 and later), macos-x86 64 for an Intel Mac.",
+              "Drag Hyperbox to Applications.",
+              "At the first open, macOS cannot verify Hyperbox (it is signed, not notarized). Click Done , then System Settings › Privacy & Security › Open",
+              "Download Hyperbox- -windows-x86 64-Setup.exe from the releases page ( windows-arm64 for an ARM PC, such as a Snapdragon laptop: beta, not ye",
+              "Open it. It installs Hyperbox for your user only (no administrator) and adds it to the Start menu and the desktop."
+            ],
+            "sections": [
+              "Install",
+              "Features",
+              "Screenshots",
+              "How Hyperbox compares",
+              "More",
+              "Documentation",
+              "Google security audit (CASA)",
+              "Support Hyperbox",
+              "Community and support",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 19621
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "FortoGraphy/prism-download-manager",
+          "owner": "FortoGraphy",
+          "name": "prism-download-manager",
+          "url": "https://github.com/FortoGraphy/prism-download-manager",
+          "homepage": "https://prismdl.site",
+          "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+          "language": "Rust",
+          "topics": [
+            "bittorrent",
+            "browser-extension",
+            "cross-platform",
+            "download-accelerator",
+            "download-manager",
+            "downloader",
+            "huggingface",
+            "idm-alternative"
+          ],
+          "stars": 6993,
+          "forks": 377,
+          "open_issues": 71,
+          "starGain": 223,
+          "heat": 223,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 72,
+          "created_at": "2026-10-15T10:11:39Z",
+          "pushed_at": "2026-12-25T14:05:10Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.1,
+          "breakdown": {
+            "heat": 92,
+            "community": 71,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "One beam. Many rays. The fast, beautiful, open-source download manager for Windows, macOS and Linux.\n\n⬇&nbsp;Download · Website · 🖱&nbsp;Try&nbsp;the&nbsp;live&nbsp;demo · ▶&nbsp;Watch&nbsp;the&nbsp;film · Install&nbsp;guide · Browser&nbsp;extension · AI&nbsp;agents&nbsp;&amp;&nbsp;CLI · 💬&nbsp;Discord · ☕&nbsp;Buy&nbsp;me&nbsp;a&nbsp;beam\n\nPrism splits every download into up to 32 parallel connections , keeps them all busy until the last byte, and survives crashes, sleep and pulled cables. Click a link in your browser and Prism takes over; hover a video and grab it as MP4 in the quality you want — or just the MP3 . All of it in a calm, liquid-glass interface with dark and light themes.",
+            "features": [
+              "Dynamic segmentation. When a connection finishes its part, it takes over half of the",
+              "Server-aware. Prism notices when a server refuses extra connections, settles on what it",
+              "Straight to disk. Data is written directly into the final file (sparse on NTFS,",
+              "Crash-safe. Progress is checkpointed only after data is flushed to disk; on resume Prism",
+              "Rust + Tauri. A Rust engine (tokio, rustls), a React UI in a native Tauri 2 shell — small,"
+            ],
+            "sections": [
+              "✨ Why Prism",
+              "⬇ Download",
+              "🌐 Browser extension (1 minute)",
+              "📸 Screenshots",
+              "📊 Benchmarks",
+              "🧠 How it works",
+              "🛠 Build from source",
+              "❓ FAQ",
+              "🤝 Contributing",
+              "📄 License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 13296
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pingdotgg/t3code",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-12-23",
+      "times": 2
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 1
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "awslabs/aidlc-workflows",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    },
+    {
+      "full_name": "vllm-project/vllm",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "modelsphere/modelsphere",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "langchain4j/langchain4j",
+      "category": "ai",
+      "lastPushed": "2026-11-28",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "addyosmani/agent-skills",
+      "category": "agent",
+      "score": 3
+    },
+    {
+      "full_name": "laual1994/singlestore-ai",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "diasartem381/pipedream-mcp",
+      "category": "tools",
+      "score": 3.5
+    }
+  ]
+}

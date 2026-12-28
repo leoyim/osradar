@@ -1,0 +1,90 @@
+{
+  "BerriAI/litellm": {
+    "summary_zh": "开源 AI 网关，用统一接口（OpenAI 格式）调用自述的 100+ 家模型服务商，覆盖 OpenAI、Anthropic、Gemini、Bedrock、Azure 等，可作 Python SDK 直接集成，也可部署为集中式 Proxy Server。提供虚拟密钥、成本追踪、护栏、负载均衡与管理后台，README 还列出 A2A 协议、MCP Bridge 与 MCP Gateway，以及网关/后端/UI 独立拆分、托管 Postgres 与 Redis 等组件化形态；「8ms P95 @ 1k RPS」为 README 自述基准。66,078★、单日 +271、Python、GitHub 许可标识为 NOASSERTION，仓库成立约 1,248 天。",
+    "highlight_zh": "适合需要统一多模型入口并做成本与权限治理的团队；许可未被 GitHub 识别、性能数据为自述基准，商用前需核对 LICENSE 并在自有流量下压测。"
+  },
+  "yushu-ing/MacOverseas": {
+    "summary_zh": "原生 macOS 跨区解锁与 Siri 大模型伴侣，以顶栏应用提供 8 大场景：只读体检、Apple News/国际版地图/聚焦与天气等免关 SIP 项目，以及 Apple 智能、ChatGPT 扩展与 Siri 接入 Claude/DeepSeek/GPT/Gemini 等 AI 项目，附带安全回退、网络纯净度检查与简中/日本語/English 三语界面。README 明确 AI 相关 3 项仅支持 Apple Silicon（M 系列），Intel 仅支持其余 5 项，且 27.3.1+ 方案需半关 SIP；1,885★、单日 +161、GPL-3.0、Swift，成立约 10 天。",
+    "highlight_zh": "适合想在国行 Mac 上集中处理外区功能与 Siri 模型接管的进阶用户；「免关 SIP」与「半关 SIP」、机型支持范围在宣传与正文间口径不一，且涉及系统区码与定位改写，升级前应使用内置安全回退并自行评估合规与稳定性风险。"
+  },
+  "mlflow/mlflow": {
+    "summary_zh": "面向智能体、LLM 与传统 ML 模型的开源 AI 工程平台，覆盖实验跟踪、模型评估、模型注册与部署，并把 tracing、提示词管理与 AI 网关纳入同一体系；README 自述月下载量超 6,000 万，可自托管于 Docker、Kubernetes 或任意云。集成 OpenTelemetry 及 Python/TypeScript/Java 多语言智能体框架，支持在 Azure ML、AWS SageMaker 等平台做批量与实时部署。30,340★、单日 +69、Apache-2.0、Python，成立约 3,125 天。",
+    "highlight_zh": "适合需要把实验、评估与模型交付串成一条可复现流水线的 AI 团队；「最大开源平台」与下载量为自述口径，完整自托管涉及多个组件，运维与存储成本需先评估。"
+  },
+  "NVlabs/nanolize": {
+    "summary_zh": "NVlabs 开源的「保持精简」编码技能与代码生成视频工具链：Nano Code2Video 由单个代理写代码构建 3D 场景、运镜与配乐，harness 则协调多代理在 Blender 中搭建场景并在 Slurm 集群渲染；nano-skill 与 nanolize 分别用于写精简代码和精简既有仓库并验证指定行为。支持 Codex、Gemini/Antigravity、Cursor 等技能目录与任意 MCP 客户端，README 附有若干影片的代码量、token、模型费用与 GPU 小时明细。3,085★、单日 +563、Apache-2.0、Python，成立约 21 天。",
+    "highlight_zh": "适合做程序化视频与极简代码实验的研究者和代理重度用户；成本明细为单次制作的历史费率口径且不含 GPU 费用，渲染依赖 Slurm 集群，宣传语「Start nano. Stay nano.」属自述。"
+  },
+  "KettuAI/Kettu": {
+    "summary_zh": "把多个编码代理并排收进一个窗口的桌面工作台，自述支持 Claude Code、Codex、OpenCode、Pi 等约 50 个编码代理，可复用现有 CLI、订阅与自定义 API 服务商，最多九个分栏。提供带语法高亮的 diff 与命令审批、统一侧栏（文件、Git 状态、终端、会话板、实时产物）、页面/PDF/Office 预览标注，以及 LAN/SSH/自托管中继与端到端加密的多端（iOS、Android、HarmonyOS、Web）接入。2,588★、单日 +296、AGPL-3.0、TypeScript，成立约 66 天。",
+    "highlight_zh": "适合同时跑多个编码代理、又想在本机与手机间审批 diff 的开发者；开放 issue 达 1,116 条，AGPL-3.0 的约束较强，接入远程中继时需注意凭据与端到端加密配置。"
+  },
+  "emilkowalski/skills": {
+    "summary_zh": "面向设计师与工程师的 UI 与动效 Agent Skills 集合，作者自述来自 Vercel、Linear 等公司的实践经验，核心 emil-design-eng 以动画为主并附带设计建议，另有 animate、animate-expo（React Native/Expo）、review-animations、improve-animations、find-animation-opportunities、remove-animations、choreograph 等技能。覆盖从零构建动画、审查与审计现有动效，到寻找动效机会与多元素编排。68,206★、单日 +242、MIT、Markdown，成立约 285 天。",
+    "highlight_zh": "适合用 Claude Code、Codex、Cursor 等做界面与动效的设计工程师；技能沉淀的是作者个人审美与规则（自述基于多年经验），应结合自家设计规范复核，避免全盘照搬。"
+  },
+  "addyosmani/agent-skills": {
+    "summary_zh": "面向 AI 编码代理的生产级工程技能包，把 define/plan/build/verify/review/ship 六阶段固化为约 26 个可执行技能（如 /spec、/plan、/build、/test、/review、/ship），强调「流程而非文档」：每个技能带步骤、检查点、退出条件与反合理化借口清单，并以证据要求收尾。采用渐进式披露，SKILL.md 为入口、参考文件按需加载以控制 token。126,772★、单日 +139、MIT、JavaScript，成立约 313 天。",
+    "highlight_zh": "适合希望把需求到上线的质量门禁交给代理执行的工程团队；流程较重会增加交互轮次与 token 消耗，且仓库有更名记录，引用安装路径时应以当前名称为准。"
+  },
+  "21ar/open-ui": {
+    "summary_zh": "真实世界 UI 交互与动效的精选图库，README 自述收录 500+ 应用的 2,400+ 条交互，可按应用、合集与画廊浏览点击、滑动、拖拽等真实反馈，并配套 DESIGN.md 指南供设计师与 AI 代理复用，另设「Try it with your AI agent」段落。成立仅 5 天即获 4,691★、单日 +434，热度分位 99；仓库语言标为 Python、未声明许可证（元数据为空），元数据与实际内容形态并不完全对应。",
+    "highlight_zh": "适合找交互参考或给 AI 代理提供界面模式语料的设计与前端人员；无许可证意味着缺少明确使用授权，商用与素材来源需另行确认，「2,400+ / 500+」亦为自述规模。"
+  },
+  "agegr/pi-web": {
+    "summary_zh": "pi 编码代理的本地浏览器界面，复用与 pi 相同的本地配置和会话文件，可在 Web 中浏览、恢复、分支与引用历史会话，查看上下文占用、成本与压缩详情，并浏览/上传项目文件、检查 Git diff、预览源码、Markdown、图片、音频、PDF 与 DOCX。支持 Git worktree 切换、Web 端管理模型密钥与插件技能，提供英/简中/繁中/韩/俄/阿六种界面，以及桌面安装包、npm、Docker 与远程访问。9,176★、单日 +252、MIT、TypeScript，成立约 279 天。",
+    "highlight_zh": "适合偏好浏览器操作 pi 会话、需要多语言界面与文件预览的开发者；远程访问与在线配置 API 密钥会扩大暴露面，需自行做好网络隔离与凭据保护。"
+  },
+  "emilkowalski/sonner": {
+    "summary_zh": "面向 React 的「有主见」Toast 通知组件，由 emilkowalski 维护，README 简短，仅给出安装命令并指向作者博客与文档站说明设计取舍。13,782★、单日 +80、MIT、TypeScript，成立约 1,402 天，是长期稳定的成熟小组件。",
+    "highlight_zh": "适合需要开箱即用、风格统一的 React 通知提示的前端项目；定制化文档主要集中在外部站点，接入前需确认与现有设计系统及 React 版本的兼容。"
+  },
+  "TanStack/table": {
+    "summary_zh": "headless（无样式）的表格与数据网格库，框架无关的核心提供 React、Vue、Solid、Svelte、Angular、Preact、Octane、Ember、Lit、Alpine 等绑定，由使用者自带 UI、组件与样式。支持排序、筛选、分组、聚合与行选择，轻量、可虚拟化且对服务端渲染友好，README 另附面向 AI 编码代理的入口。28,872★、单日 +51、MIT、TypeScript，成立约 3,718 天。",
+    "highlight_zh": "适合需要深度定制表格外观与行为的中大型前端项目；headless 意味着样式、无障碍与虚拟滚动需自行实现或搭配组件库，老项目升级前应核对 API 变更。"
+  },
+  "future-agi/future-agi": {
+    "summary_zh": "开源的 LLM 与 AI 智能体端到端评估、观测与优化平台，把 tracing、evals、simulations、datasets、gateway 与 guardrails 串成闭环，提供 Python、TypeScript、Java、Go、C 等 SDK 与自托管部署。可逐步追踪每次运行、对 Agent/LLM/代码做评估与实验、用场景与人设模拟真实用户，并通过 Epoch 与提示词优化定位修复方案，再用网关护栏保护线上流量。5,813★、单日 +1,180（当期涨幅居首）、Apache-2.0、Python，成立约 247 天。",
+    "highlight_zh": "适合要把智能体从「能跑」推进到「可评估、可回归」的团队；开放 issue 达 1,035 条且迭代很快，完整闭环依赖较多组件，建议先在一个评估场景验证再扩展。"
+  },
+  "OpenAPITools/openapi-generator": {
+    "summary_zh": "根据 OpenAPI 规范（v2/v3）自动生成 API 客户端 SDK、服务端桩代码、文档与配置的工具，由 Swagger Codegen 演进而来，提供 Maven Central 制品、可执行 JAR 与启动脚本等多种安装方式。26,935★、Apache-2.0、Java，成立约 3,150 天；当期依据 velocity 口径计算热度，未给出单日新增星标，开放 issue 达 5,123 条。",
+    "highlight_zh": "适合以 OpenAPI 契约为基线、需要多语言 SDK 与服务端脚手架的后端团队；模板覆盖面广但 issue 积压多，生成代码与规范边缘情况仍需人工复核并锁定生成器版本。"
+  },
+  "AFK-in-RL/tsubasa": {
+    "summary_zh": "面向劣质网络路径的 UDP 隧道与 VPN，用前向纠错重建丢包而非等待重传、并发使用多条路由、避开路径会丢弃的报文尺寸并做乱序重排，可承载单个应用的 UDP（如 WireGuard 对等端、游戏、QUIC）或整机 IP 流量；同团队另有在其之上加了网卡与桌面面板的 yamabiko。README 给出带丢包率的对比数据，但明确许可为 PolyForm Noncommercial License（非商用自由使用、source-available，GitHub 标识 NOASSERTION），且握手未经外部审查。838★、单日 +181、Go，成立约 14 天。",
+    "highlight_zh": "适合高丢包、UDP 受限链路下的实验与自研组网；仅限非商业用途、握手缺乏第三方安全审计，且作者自述性能数据来自自建测试路径，不宜直接用于敏感生产流量。"
+  },
+  "apache/paimon": {
+    "summary_zh": "Apache 旗下的实时湖仓表格式，配合 Flink 与 Spark 同时服务流批作业；Append 表与主键表共享版本化快照与基于 manifest 的文件管理，主键表采用 LSM 布局支持流式更新，Append 表可开启 Data Evolution 按行 ID 对齐列文件、仅更新选中列。前身是 Flink Table Store，架构借鉴 Iceberg；README 主要给协作与构建说明，功能细节需查官网文档。3,478★、Apache-2.0、Java，成立约 1,809 天；当期依据 velocity 口径统计热度。",
+    "highlight_zh": "适合已在 Flink/Spark 上构建流批一体湖仓的数据平台团队；主键表 LSM 合并与 Data Evolution 的运维参数较复杂，1,083 条开放 issue 提示需在目标引擎版本上充分验证。"
+  },
+  "joranemla/duckdb": {
+    "summary_zh": "个人仓库，README 自述为「adapted from a trending project」，内容与上游 DuckDB 高度相似：列式向量化执行、进程内运行免服务端、完整 SQL 与 Parquet/CSV/JSON 读取、单文件零配置，并给出 git clone 与 python -m duckdb --help 的快速开始。158★、单日 +95、Python、许可标识为 NOASSERTION，成立仅 5 天，社区规模与官方 DuckDB 相差悬殊。",
+    "highlight_zh": "只是与知名分析数据库同名的衍生/改写仓库，并非 duckdb/duckdb 官方项目；许可未明、来源与维护持续性存疑，生产使用应回到上游官方仓库核对。"
+  },
+  "future-agi/trajectdb": {
+    "summary_zh": "future-agi 团队开源的 Rust 单二进制轨迹数据库，以自研 ATQL（Agent Trajectory Query Language）扩展 ANSI PostgreSQL/ClickHouse SQL，支持 TRAJECTORY 模式匹配、SHOW TREE/TIMELINE、DIFF/REPLAY 等执行取证、BM25 与向量混合 RRF 检索，以及零 ETL 的 Parquet/Iceberg 联查。自述可嵌入式运行、以小于 215 KiB 的 WASM 跑在浏览器，或单节点 / S3/GCS 部署，附预编译二进制、Homebrew、Docker 与浏览器 IDE。181★、单日 +64、Apache-2.0、Rust，成立约 12 天。",
+    "highlight_zh": "与 future-agi 评估平台同源，适合研究智能体轨迹存储与回放的工程团队；「PB 级」「2,000 属性宽轨迹」等为自述指标，80 条开放 issue 且项目极新，建议先用小规模数据复现其基准。"
+  },
+  "nicklockwood/SwiftFormat": {
+    "summary_zh": "跨 macOS、Linux 与 Windows 的 Swift 代码格式化命令行工具与 Xcode 扩展，除空白调整外还能补删隐式 self、去掉冗余括号并纠正不符合 Swift 惯用写法的代码。支持 Xcode 构建阶段、SwiftPM 插件、AppleScript、VS Code/Sublime/Nova 插件、Git pre-commit hook、GitHub Actions、Danger、Bazel 与 Docker 等多种接入方式，并含规则与 lint 配置体系。8,979★、MIT、Swift，成立约 3,777 天；当期依据 velocity 口径统计热度。",
+    "highlight_zh": "适合需要统一 Swift 代码风格的团队与个人；自动化改写可能改变语义细节，建议在 CI 中锁定版本与配置并先对存量代码做差异检查。"
+  },
+  "fursonek/smooth": {
+    "summary_zh": "用 Rust 编写的 Windows 11 任务栏、开始菜单、主面板与窗口切换器替代程序，由 Windows 合成器直接绘制，自述无浏览器引擎、无后台服务、无账号，也不改系统文件、不注入其他程序、无需管理员权限。支持把应用、日期天气、内存/CPU/磁盘/网络、AI 额度、GitHub 活动、屏幕时间等做成可拖动重排的「岛」，带实时窗口预览、自动隐藏、媒体控制、剪贴板暂存、待办与自然语言日历；隐藏原任务栏前会先记录状态，另有守护进程与 smooth --restore 兜底。3,091★、GPL-3.0、Rust，成立仅 1 天。",
+    "highlight_zh": "适合想深度定制 Windows 11 桌面且看重可回退的尝鲜用户；上线一天即有 268 条开放 issue 与极高的 velocity 热度，替换系统级交互仍有兼容风险，主力机请先确认还原路径。"
+  },
+  "vapor/vapor": {
+    "summary_zh": "服务端 Swift 的 HTTP Web 框架，为网站、API 与云端项目提供表达力较强的基础，由社区长期维护；README 主要指向示例、社区与赞助信息，具体能力需查官方文档。26,225★、MIT、Swift，成立约 3,994 天；当期依据 velocity 口径统计热度，未给出单日新增星标。",
+    "highlight_zh": "适合已在 Swift 生态中、希望前后端统一语言的开发者；服务端 Swift 的部署环境与第三方库生态相对较小，选型前需确认目标平台与长期维护需求。"
+  },
+  "daedlock/hyperbox": {
+    "summary_zh": "Rust 编写的跨平台本地优先邮件客户端，覆盖 Linux（x86_64 与 aarch64 beta）、macOS（Apple silicon 与 Intel）与 Windows，主打无内嵌浏览器、GPU 绘制 HTML 邮件、离线读写与搜索，自述「点击到打开邮件 17 ms」，并支持自更新与命令行卸载。README 另列 CASA 安全审计与对比章节；macOS 版已签名但未公证，Windows arm64 仍为 beta。2,059★、GPL-3.0、Rust，成立约 26 天。",
+    "highlight_zh": "适合追求速度、离线可用与本地优先的 IMAP 邮件用户；17 ms 为作者自述口径，macOS 首次打开需手动放行、部分平台仍在 beta，敏感邮箱接入前应核查审计范围与本地存储保护。"
+  },
+  "FortoGraphy/prism-download-manager": {
+    "summary_zh": "基于 Rust + Tauri 的跨平台开源下载管理器，定位为 IDM 替代品，把每个下载拆成最多 32 条并行连接、动态分段并适配服务端连接数限制，数据直写最终文件、崩溃与休眠后可断点续传。支持浏览器扩展接管链接、视频与 MP3 抓取、种子与 Hugging Face 下载，以及深色/浅色界面、CLI 与代理入口。6,993★、单日 +223、MIT、Rust，成立约 72 天。",
+    "highlight_zh": "适合需要多线程加速与崩溃续传的下载用户；并发连接、视频抓取与种子下载须遵守目标站点条款与当地法规，基准数字为自述，浏览器扩展权限也需按需授予。"
+  }
+}
