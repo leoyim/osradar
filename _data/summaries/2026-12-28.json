@@ -1,0 +1,86 @@
+{
+  "thisnick/agent-wechat": {
+    "summary_zh": "不依赖官方客户端与 RPA 的开源微信客户端替代方案：以 Rust 直接对接微信协议，提供桌面应用、wx CLI、HTTP/WebSocket API 与 OpenClaw 插件，共用同一后端；覆盖私聊、群聊、原图视频、语音、文件与朋友圈等常用能力，可读写官方 Linux 版微信配置目录，并开放 wechat-protocol 协议库供 Rust、WebAssembly 与 Node.js 嵌入。2,447★、MIT、Rust，成立约 330 天。",
+    "highlight_zh": "适合需要把微信接入自动化流程或 AI 代理的开发者；属非官方协议客户端，存在账号风控与封禁风险，建议使用独立账号并控制操作频率。"
+  },
+  "virgiliojr94/book-to-skill": {
+    "summary_zh": "把技术书、文档目录或资料集合编译为结构化 Agent Skill 的工具：提取框架、决策规则、反模式与分章内容，供 Claude Code、Codex、Copilot CLI、OpenCode、OpenClaw 等代理按需加载与引用；支持本地文件与 MCP 远程搜索（Search & Read），可通过跨代理 skills CLI 一键安装。41,125★、MIT、Python，成立约 241 天。",
+    "highlight_zh": "适合把长文档转化为可查询技能的个人与团队；生成质量依赖原文档与模型，引用内容仍需回原文核对，项目近期热度增长较快、已有多方贡献。"
+  },
+  "alesha-pro/llm.asm": {
+    "summary_zh": "用纯 x86-64 NASM 与手写 NVIDIA Ampere SASS 实现的裸机 UEFI Ring-0 AI 操作系统与推理引擎：不依赖 Linux、CUDA、驱动与 libc，在单张 RTX 3090 上运行 Qwen4-35B-A3B（64K 上下文、约 22 GB 显存），内置 Tiny C 编译器与 RAM-FS，支持模型在 Ring-0 中编译并热重载 C 应用，附分屏帧缓冲界面与 GPU 监控。9,740★、未声明标准许可证、Assembly，成立约 33 天。",
+    "highlight_zh": "属于硬件与系统层前沿实验，自述性能与指令级细节需要在对应平台上复现验证；仅适用于指定 UEFI x86-64 + RTX 3090 环境，授权条款不明确。"
+  },
+  "context-dot-dev/blood-browser": {
+    "summary_zh": "用 Blood 语言从零实现的无头浏览器：单个 26 MB 文件内置 HTML 渲染、JavaScript 执行、文本/链接/JSON 提取、截图与 PDF 输出及批量爬取，兼容 Playwright、Puppeteer、Selenium 脚本，并内置 MCP 服务供 Claude Code、Codex、Cursor 调用；官方称 933 页爬取仅占用约 29 MB 内存。3,335★、MIT、JavaScript，成立 2 天。",
+    "highlight_zh": "项目极新、迭代高频（2 天内已发布十余个版本）；不支持音视频播放，重型 Web 应用较慢，且站点反爬仍可识别，建议先在隔离环境验证再评估生产使用。"
+  },
+  "opendatalab/MinerU": {
+    "summary_zh": "OpenDataLab 开源的文档解析与抽取工具：将 PDF、Word、PPT 等 Office 文档与扫描件转换为适合大模型使用的 Markdown/JSON，支持超长、超宽与折叠页校正、表格与公式识别、OCR、多语言检索；4.5 版核心包精简，提供 CLI、Python SDK、WebUI 与面向 Agent 的 MCP 服务，输出可引用页码与内容块。87,237★、自定义许可、Python，成立约 1,033 天。",
+    "highlight_zh": "适合 RAG 与文档数据管线；复杂版式、公式与扫描件仍需抽样核对，使用前请确认自定义许可证条款，并准备相应模型与 GPU 资源。"
+  },
+  "heygen-com/hyperframes": {
+    "summary_zh": "HeyGen 开源的 AI 视频编辑器与 HTML 转视频框架：用 HTML/CSS/JS 编写可逐帧修改的合成，适配 GSAP、CSS 动画、Lottie、Three.js、Anime.js 等动效库，输出确定性 MP4；可通过本地 CLI、Claude Code/Codex/Cursor 的 skills 使用，也可在 HyperFrames Studio 中用自然语言调整标题、剪辑与字幕。115,050★、Apache-2.0、TypeScript，成立约 293 天。",
+    "highlight_zh": "适合把模板化视频制作纳入自动化与 CI；渲染依赖浏览器环境与字体资源，商用素材、字体与肖像授权仍需自行确认。"
+  },
+  "tt-a1i/archify": {
+    "summary_zh": "面向 AI 代理的交互式图解与一页纸答案生成技能：支持 10 种图表类型、架构诊断、PR 变动讲解与 CI 漂移检查，把想法、文档或代码库转为可离线编辑的单文件 HTML 视觉稿；提供四种风格与明暗主题，可导出 PNG/WebP/JPG 长图或打印 PDF，并可接入 Claude Code、Codex、Cursor 等代理。114,690★、Apache-2.0、JavaScript，成立约 257 天。",
+    "highlight_zh": "适合需要可验证、可分享架构图解的工程团队；生成结论与代码引用应回源核对，接入私有仓库时注意代理的读取范围与权限控制。"
+  },
+  "dart-lang/sdk": {
+    "summary_zh": "Dart 官方 SDK 主仓库：包含 Dart VM、JS 与 Wasm 编译器、分析器与核心库；语言提供空安全、模式匹配等现代特性，可编译为 ARM、x64、RISC-V 原生代码或面向 Web 的 JavaScript、WebAssembly，配合热重载与 DevTools 提升开发效率。11,384★、BSD-3-Clause、Dart，仓库成立约 11.6 年。",
+    "highlight_zh": "面向 Flutter 与全栈 Dart 开发者；仓库是语言核心实现，参与贡献需遵循其流程，生产环境建议跟随稳定渠道并关注版本说明。"
+  },
+  "WhiskeySockets/Baileys": {
+    "summary_zh": "基于 Socket 与 TypeScript（含 Rust 核心）的 WhatsApp Web 非官方 API 库：仓库包含 baileys、baileys-core、baileys-voip、libsignal 与 protococktail 等包，支持多设备登录、消息收发与媒体处理，并提供文档站、面向 AI 代理的 llms.txt 与 MCP 文档检索。12,127★、MIT、TypeScript，成立约 1,810 天。",
+    "highlight_zh": "适合研究即时通讯协议与自建机器人；属非官方接口，存在账号封禁与协议变更风险，须遵守平台条款，不建议用于批量营销或垃圾消息。"
+  },
+  "servo/servo": {
+    "summary_zh": "Rust 编写的并行浏览器引擎原型，目标是为应用提供轻量、高性能的可嵌入 Web 技术栈；目前可在 64 位 macOS、Linux、Windows、OpenHarmony 与 Android 上构建运行，提供 Servo Book 文档、issue 追踪与 Zulip 社区。39,215★、MPL-2.0、Rust，成立约 14.9 年。",
+    "highlight_zh": "适合浏览器引擎、嵌入式 Web 与 Rust 系统编程研究；尚未覆盖主流浏览器的完整兼容性，实际站点需逐项实测。"
+  },
+  "apache/skywalking": {
+    "summary_zh": "Apache 顶级项目，面向微服务、云原生与容器架构的 APM 平台：提供端到端分布式追踪、服务拓扑、服务视角可观测性与指标日志分析，支持 Java、.NET、PHP、Node.js、Go、Rust、Python 等多语言探针，并引入基于 eBPF 的 Rover 代理监测 Kubernetes 工作负载。25,054★、Apache-2.0、Java，成立约 4,069 天。",
+    "highlight_zh": "适合大规模分布式系统的可观测性建设；自建集群需规划存储与采集资源，生产接入前建议先在灰度环境评估探针开销。"
+  },
+  "CMToolbox/WARP.yaml": {
+    "summary_zh": "把 Cloudflare WARP 包装为可直接导入 mihomo / Clash Meta 与小火箭的订阅链接：单文件 Cloudflare Worker 后端加管理面板，支持 AmneziaWG、MASQUE（H2/H3），可选 VPN Gate 住宅出口节点，绑定 KV 并设置管理员变量后即可一键部署到 Workers。1,573★、未声明许可证、JavaScript，成立 17 天。",
+    "highlight_zh": "仅建议在自有账号与合法合规场景下使用；依赖 Cloudflare 平台与第三方节点，账号条款与出口 IP 合规性需自行确认，仓库未声明许可证且仅 3 条 issue。"
+  },
+  "fastapi/fastapi": {
+    "summary_zh": "基于 Python 类型标注的高性能 Web API 框架：底层使用 Starlette 与 Pydantic，支持异步、依赖注入、WebSocket、SSE 与流式响应，自动生成 OpenAPI 文档与交互式文档页；仓库同时配套命令行框架 Typer。105,809★、MIT、Python，成立约 2,942 天。",
+    "highlight_zh": "适合构建现代 Python API 服务；跨大版本升级需留意 Pydantic 与相关依赖兼容性，生产环境建议锁定版本并配合测试。"
+  },
+  "Graylog2/graylog2-server": {
+    "summary_zh": "开源集中式日志管理平台 Graylog 的服务端：支持 GELF、syslog、Kafka、AMQP 等多种输入，提供日志采集、搜索分析、告警与仪表板，面向运维排障与安全日志（SIEM）场景。8,201★、未声明标准许可证（需核对仓库许可）、Java，成立约 6,068 天。",
+    "highlight_zh": "适合集中式日志与安全审计场景；部署资源开销较大，版本升级与商业插件边界需核对许可与兼容矩阵。"
+  },
+  "typeorm/typeorm": {
+    "summary_zh": "面向 TypeScript 与 JavaScript 的 ORM：同时支持 Active Record 与 Data Mapper 模式，覆盖 PostgreSQL、MySQL/MariaDB、SQLite、SQL Server、Oracle、MongoDB、SAP HANA、Google Spanner 等数据库，可在 Node.js、浏览器、React Native、Electron 等环境运行。36,741★、MIT、TypeScript，成立约 10.8 年。",
+    "highlight_zh": "适合快速搭建跨数据库的数据访问层；复杂关联查询与迁移脚本在生产前需充分测试，并留意大版本升级与历史 issue 的兼容提示。"
+  },
+  "anomalyco/darkline": {
+    "summary_zh": "本地优先的开源 PDF 阅读器、编辑器、CLI 与 MCP 服务：以 Rust 编写，支持 GPU/CPU 瓦片渲染、多标签与分屏、直接在 PDF 内容流中修改文字与图片、自动适配文本框；提供 macOS、Windows、Linux 安装包与零安装本地 WebAssembly 版，无账号、无上传、无内置 AI。1,969★、Apache-2.0、Rust，成立 25 天。",
+    "highlight_zh": "适合注重隐私的离线 PDF 处理与脚本化流程；项目仅 25 天且版本更新频繁，就地编辑前请备份原始文件。"
+  },
+  "dream-num/openworkspace": {
+    "summary_zh": "面向组织与 AI 代理的自托管协作工作区：整合文档/表格/演示（基于 Univer）、云盘、聊天、会议、邮件、日历、项目与自动化流程，提供 MCP 与 CLI，支持人与代理共享上下文和权限，可部署在自有基础设施。1,552★、Apache-2.0、TypeScript，成立 38 天。",
+    "highlight_zh": "适合希望内网自托管办公与代理协作的团队；仍处 v0.1.0-beta，会议与通讯依赖额外音视频组件，升级前需评估数据备份与权限模型。"
+  },
+  "GuangYiDing/OPPO-Pad-Mini-macOS-Release": {
+    "summary_zh": "面向 OPPO Pad Mini（OPD2515，8.8 英寸 2.5K 144Hz OLED）的 macOS 27.3 移植发布仓库：提供从零装机、纯内存启动、无损双系统部署与旧版升级脚本，适配触控、虚拟键盘、多指手势、刷新率与电源管理，并附实机截图与发布镜像。4,095★、未声明标准许可证、C++，成立 11 天。",
+    "highlight_zh": "仅适用于指定型号与自备设备；涉及非官方系统移植，存在版权、保修与设备变砖风险，请先通读教程、完整备份并遵守当地法律。"
+  },
+  "aliumutidiz/frame-rust": {
+    "summary_zh": "Rust 编写的 Windows/Linux 动态壁纸引擎：自行绘制 Wallpaper Engine 场景，支持 Live2D（Cubism 3/4/5）、视频、网页与应用，可直接读取 Steam 订阅内容；具备多显示器独立壁纸、播放列表、托盘控制与全屏暂停，无账号与遥测。2,438★、GPL-3.0、Rust，成立 14 天。",
+    "highlight_zh": "适合已有 Wallpaper Engine 素材、希望减少资源占用的用户尝试；项目迭代较快，Live2D 与部分场景兼容性需实测，素材版权请自行确认。"
+  },
+  "TargetZero1/paperbat": {
+    "summary_zh": "纯 Rust 实现的离线 PDF 编辑器：桌面端约 6.3 MB（Tauri + Leptos WASM），提供 36 条命令的 CLI 与 23 个工具、沙箱化的 MCP 服务，支持就地编辑 PDF、离线模板、PDF Spaces、批量任务，并提供 Scoop、Winget（PR 中）与 AppImage 等分发方式。1,141★、MIT、Rust，成立 18 天。",
+    "highlight_zh": "适合追求轻量与本地处理的用户；项目仅 18 天、功能面较宽，编辑前建议保留副本，给代理开放 MCP 或 CLI 时应限定可访问目录。"
+  },
+  "mofan6/Moect": {
+    "summary_zh": "Windows 微信 4.x 聊天记录导出、备份与离线归档工具：支持好友/群聊、朋友圈、头像、图片、GIF 表情、音视频、文件、链接、小程序及引用与合并转发，导出 HTML、JSON、JSONL、TXT、CSV、Markdown，具备批量任务、搜索、时间筛选与增量补导，并提供一键安装包。2,960★、GPL-3.0、Python，成立 58 天。",
+    "highlight_zh": "涉及个人聊天隐私，仅应导出本人账号数据并妥善保管文件；属非官方工具，微信升级可能导致失效，使用前请自行评估账号与合规风险。"
+  }
+}

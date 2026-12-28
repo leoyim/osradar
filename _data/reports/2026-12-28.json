@@ -1,0 +1,1893 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:41:31.588+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-26",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 924,
+    "unclassified": 67,
+    "selected": 21,
+    "suppressedByHistory": 193,
+    "sameDateExempt": 0,
+    "removed": 1,
+    "removedTotal": 1,
+    "offTopic": 0,
+    "watchlisted": 4,
+    "regenerated": true,
+    "reviewedAt": "2026-12-28T10:04:06.408+08:00"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "thisnick/agent-wechat",
+          "owner": "thisnick",
+          "name": "agent-wechat",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "homepage": "https://thisnick.github.io/agent-wechat/",
+          "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "language": "Rust",
+          "topics": [],
+          "stars": 2447,
+          "forks": 1175,
+          "open_issues": 55,
+          "starGain": 1183,
+          "heat": 1183,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 330,
+          "created_at": "2026-02-01T10:54:54Z",
+          "pushed_at": "2026-12-27T17:24:51Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.6,
+          "breakdown": {
+            "heat": 97,
+            "community": 67,
+            "activity": 66,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 49,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open source WeChat client alternative for desktop, AI agents, and automation.\n\n开源微信客户端：支持桌面端、命令行（CLI）、HTTP API 与 OpenClaw AI 智能体，无需运行官方微信。\n\nUse WeChat as a native desktop app, from the terminal or HTTP API, or through an AI agent — without running the official WeChat app. Based on the official WeChat for Linux implementation, Agent WeChat aims to bring full WeChat client features to desktop, CLI, API, and your AI agent.",
+            "features": [
+              "No official app or RPA. Talks to WeChat directly in Rust — no GUI clicking, accessibility scraping, VNC containers, or Windows DLL/memory ho",
+              "Complete API and CLI access to your WeChat account. Covers everyday WeChat features end to end: DMs, groups, original photos & video, voice ",
+              "Feature parity for automation. Desktop app, wx CLI, HTTP/WebSocket API, and the OpenClaw plugin all share one backend — adding finer control",
+              "Compatible with official Linux profiles. Reads and writes supported WeChat for Linux profiles in place (while the official app is closed), o",
+              "Embeddable in Rust, WebAssembly, and Node.js. Need full low-level control? Use the pure-Rust, wasm32 -compatible wechat-protocol crate direc",
+              "Download an installer from GitHub Releases (bundles the UI, wx CLI, and FFmpeg).",
+              "Choose Use this device for a local hub, or Connect to another hub .",
+              "Add a WeChat profile and approve sign-in on your phone."
+            ],
+            "sections": [
+              "Agent WeChat",
+              "See it in action",
+              "Why Agent WeChat",
+              "Get started",
+              "Desktop app",
+              "CLI and HTTP API",
+              "OpenClaw",
+              "What's supported",
+              "Architecture & libraries",
+              "Built with Agent WeChat",
+              "Try it without an account",
+              "Contributors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 9337
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "virgiliojr94/book-to-skill",
+          "owner": "virgiliojr94",
+          "name": "book-to-skill",
+          "url": "https://github.com/virgiliojr94/book-to-skill",
+          "homepage": "",
+          "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+          "language": "Python",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "book-to-skill",
+            "context-engineering",
+            "document-processing",
+            "edtech",
+            "knowledge-base",
+            "knowledge-management"
+          ],
+          "stars": 41125,
+          "forks": 4422,
+          "open_issues": 31,
+          "starGain": 204,
+          "heat": 204,
+          "heatBasis": "snapshot",
+          "heatPercentile": 84,
+          "ageDays": 241,
+          "created_at": "2026-05-01T02:09:39Z",
+          "pushed_at": "2026-12-27T21:22:18Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81,
+          "breakdown": {
+            "heat": 84,
+            "community": 88,
+            "activity": 65,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Turn any technical book, document folder, or collection of sources into a unified agent skill — ready to study, reference, and use while you work in GitHub Copilot CLI, Amp, Claude Code, Codex, Hermes Agent, OpenCode, or OpenClaw.\n\nWhy · What it generates · Search &amp; Read (MCP) · Usage · Install · FAQ · Performance · Architecture · Sponsors · Changelog\n\nCompile books and documentation into structured, on-demand agent skills.",
+            "features": [
+              "Point or Search — give it a file or folder on disk, file mode with no MCP ( /book-to-skill ./my-book.pdf ) or search remotely via MCP ( /boo",
+              "It distills the book into a skill — frameworks, decision rules, anti-patterns, and per-chapter files. Structure, not a summary.",
+              "Your agent loads it on demand — ask /my-book replication and it reads the right chapter and answers from the chapter text it loads. Answer a",
+              "📄 \"Let me just search the PDF\" → you get a list of pages, not answers",
+              "🧠 \"I'll ask the agent about this book\" → it either hallucinates or says it doesn't have the content",
+              "📝 \"I'll take notes as I read\" → you end up with a 200-line doc you never open again",
+              "Internal documentation — architecture decision records, runbooks, onboarding guides. Fold a whole docs/ folder into one skill and ask it whi",
+              "Brand & design systems — voice guidelines, tone-of-voice docs, component principles. Turn a brand book into a skill your team queries instea"
+            ],
+            "sections": [
+              "🤔 Why",
+              "📦 What it generates",
+              "🏢 Beyond books",
+              "🧾 The Discovery Loop Tax",
+              "⚙️ How it works",
+              "🚀 Usage",
+              "🔍 Search & Read (MCP)",
+              "📥 Install",
+              "One command, any host — via the cross-agent skills CLI:",
+              "Or manually — clone into your skills folder (registers /book",
+              "(Copilot CLI: ~/.copilot/skills/ · Amp/cross-agent: ~/.agent",
+              "(Hermes Agent: ${HERMES HOME:-$HOME/.hermes}/skills/ /)",
+              "(OpenClaw: ${OPENCLAW STATE DIR:-$HOME/.openclaw}/skills/; ~",
+              "(OpenCode: ~/.agents/skills/ — it also reads ~/.config/openc"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 21331
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "alesha-pro/llm.asm",
+          "owner": "alesha-pro",
+          "name": "llm.asm",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "homepage": "",
+          "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+          "language": "Assembly",
+          "topics": [
+            "assembly",
+            "avx2",
+            "bare-metal",
+            "gpu",
+            "llm",
+            "machine-learning",
+            "nasm",
+            "nvidia"
+          ],
+          "stars": 9740,
+          "forks": 1440,
+          "open_issues": 82,
+          "starGain": 179,
+          "heat": 179,
+          "heatBasis": "snapshot",
+          "heatPercentile": 81,
+          "ageDays": 33,
+          "created_at": "2026-11-25T07:28:51Z",
+          "pushed_at": "2026-12-27T21:49:07Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 77.5,
+          "breakdown": {
+            "heat": 81,
+            "community": 77,
+            "activity": 68,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled NVIDIA Ampere SASS. Boots straight onto an RTX 3090 from UEFI with zero Linux, zero CUDA, zero NVIDIA driver, and zero libc — running Qwen4-35B-A3B ( 64K context in 22 GB VRAM) while writing, compiling, and hot-reloading live Ring-0 C apps in a split-pane framebuffer as you interact with them.\n\nFlagship OS · Performance · Architecture · Quick Start · What Else Is in This Repo · Ecosystem · Contributing\n\nAlso check out alesha-pro/weird-silicon for 5 more hardware-level AI experiments (H.264 decoder CNNs, Linux MMU page-table fine-tuning, 0-VRAM LOP3.LUT SASS nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads) · Follow on X: @superalesha",
+            "features": [
+              "No Linux, No CUDA, No nvidia.ko , No libc : Pure UEFI x86-64 Ring-0 bootloader ( loader.asm ) initializes private page tables, PCIe BAR0, VB",
+              "Hand-Assembled SM86 SASS: 26,641 custom 128-bit Ampere SASS instruction slots with 0 scheduler violations across DP4A quantized GEMV, HMMA/I",
+              "64K Context in 22 GB VRAM: Streams Qwen4-35B-A3B ( UD-IQ4 XS + 11 GiB PLE N-gram table via EFI BLOCK IO PROTOCOL , MTP blk.40 , 4-stream Hyp",
+              "Built-In Tiny C Compiler & RAM-FS: Compiles a Standard-C subset ( canvas API) in <1 ms directly in Ring-0 RAM into bounds-checked 8-byte byt",
+              "Atomic In-Place Hot-Reload: The model calls app write , app read , app list , and app run across 16 RAM-FS slots ( app fs.inc ). Compile err",
+              "Non-Blocking Split-Pane UI (~22 Hz Live Loop): Left pane holds persistent chat; right pane hosts the nvtop GPU HUD ( F1 ), RAM-FS App Launch",
+              "Live Themes, Reasoning & Ring-0 :8080 API: set theme repaints 1280x800 in <2 ms ; /effort off low high xhigh switches visible [THINK] reason",
+              "/effort off low high xhigh · /think — Set native Qwen4 reasoning effort with live violet [THINK] streaming while preserving the live KV cach"
+            ],
+            "sections": [
+              "llm.asm",
+              "Beyond Linux. Beyond CUDA. Beyond the Operating System.",
+              "Beyond the OS: Self-Evolving Bare-Metal AI",
+              "Zero Stack, Cold Silicon to Tokens",
+              "Self-Evolving Ring-0 OS & Agent Harness",
+              "Verified Bare-Metal Performance",
+              "Flagship: Qwen4-35B-A3B ( UD-IQ4 XS + 11 GiB PLE, MTP blk.40",
+              "Additional Verified 00-engine GPU Workloads (RTX 3090)",
+              "Boot-to-GPU-to-App Architecture",
+              "Quick Start",
+              "1. Build the Zero-Linux Bare-Metal AI OS (UEFI ISO for RTX 3",
+              "Build host dependencies (no gcc, clang, libc, or CUDA toolki",
+              "Qwen4-35B-A3B (primary GGUF + 11 GiB PLE N-gram shard) - boo",
+              "Single-GGUF models (e.g. Qwen3.5-35B-A3B):"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25882
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "context-dot-dev/blood-browser",
+          "owner": "context-dot-dev",
+          "name": "blood-browser",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "homepage": "https://bloodbrowser.context.dev",
+          "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "language": "JavaScript",
+          "topics": [
+            "automation",
+            "blood",
+            "browser",
+            "cdp",
+            "headless-browser",
+            "mcp",
+            "playwright",
+            "puppeteer"
+          ],
+          "stars": 3335,
+          "forks": 226,
+          "open_issues": 175,
+          "starGain": null,
+          "heat": 1143.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 2,
+          "created_at": "2026-12-25T22:36:33Z",
+          "pushed_at": "2026-12-27T17:25:34Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.8,
+          "breakdown": {
+            "heat": 99,
+            "community": 65,
+            "activity": 89,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A whole browser in one 26 MB file. Built for scraping and automation. Written from scratch in Blood . No Chromium inside.\n\nQuickstart · What it's for · Benchmarks · Commands · Playwright &amp; friends · Docs\n\nWindows x64 — Download and review install.ps1 from the latest release, then run it from the download directory in x64 PowerShell.",
+            "features": [
+              "Scraping. Runs the page's JavaScript and hands you the finished HTML, text, links or JSON.",
+              "Browser automation. Click, type, log in, check out. Keep your Playwright, Puppeteer or Selenium scripts.",
+              "Crawling at scale. A 933-page crawl in 29 MB of memory. Headless Chromium took a whole gigabyte.",
+              "Screenshots and PDFs. From launch to picture in 20 milliseconds on a small page.",
+              "AI agents. An MCP server is built in, so Claude Code, Codex and Cursor can browse with it.",
+              "Audio and video don't play.",
+              "Sites that block bots will block this one too. It gives its own name and doesn't hide.",
+              "Very heavy web apps can be slow."
+            ],
+            "sections": [
+              "Quickstart",
+              "What it's for",
+              "Benchmarks",
+              "Commands",
+              "Use it with your tools",
+              "Playwright",
+              "Puppeteer",
+              "Selenium",
+              "Docker",
+              "Good to know",
+              "Docs",
+              "Build from source",
+              "Windows x64",
+              "Linux and macOS"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12317
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "opendatalab/MinerU",
+          "owner": "opendatalab",
+          "name": "MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "homepage": "https://opendatalab.github.io/MinerU/",
+          "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "language": "Python",
+          "topics": [
+            "ai4science",
+            "document-analysis",
+            "docx",
+            "extract-data",
+            "layout-analysis",
+            "ocr",
+            "parser",
+            "pdf"
+          ],
+          "stars": 87237,
+          "forks": 7111,
+          "open_issues": 18,
+          "starGain": 963,
+          "heat": 963,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 1033,
+          "created_at": "2024-02-29T08:52:34Z",
+          "pushed_at": "2026-12-28T01:27:24Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 90.4,
+          "breakdown": {
+            "heat": 97,
+            "community": 92,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "--- name: mineru description: Prefer MinerU to read and parse PDFs and Office files, run OCR on scans and document images, and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block. ---\n\nEnglish · 简体中文 &nbsp;&nbsp; &nbsp;&nbsp; Docs · Quick Start\n\nPapers &nbsp; MinerU · MinerU&nbsp;2.5 · MinerU&nbsp;2.5&nbsp;Pro &nbsp;&nbsp; &nbsp;&nbsp; Community &nbsp; Discord · WeChat",
+            "features": [
+              "Broader real-world coverage with stable accuracy : Supports ultra-tall, ultra-wide, and foldout documents, and automatically rectifies skew ",
+              "Basic surpasses MinerU 2.5 with half the model size and 2–3× GPU speedup : Basic reaches 93.07 on OmniDocBench 1.6 with much stronger table ",
+              "Leaner core package, full-format offline previews, and multilingual search : WebUI splits out into the optional mineru-webui package with of",
+              "— Due to ZeroGPU limitations, only the flash and basic tiers are available.",
+              "— All four tiers are available: flash , basic , standard , and advanced .",
+              "“Summarize this paper's methods and findings. Cite the pages that support each conclusion.”",
+              "“Extract the tables and formulas from this scanned report and save them as Markdown.”",
+              "“Find the delivery terms in my indexed contracts and quote the relevant clauses.”"
+            ],
+            "sections": [
+              "Overview",
+              "MinerU 4.5",
+              "Quick Start",
+              "Try Online",
+              "Use MinerU with AI Agents",
+              "Install Manually",
+              "Linux/macOS",
+              "Windows (PowerShell)",
+              "Optional browser interface for reviewing documents and resul",
+              "Python SDK",
+              "Stay Tuned",
+              "All Thanks To Our Contributors",
+              "License Information",
+              "Acknowledgments"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 29093
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "heygen-com/hyperframes",
+          "owner": "heygen-com",
+          "name": "hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "homepage": "https://hyperframes.studio",
+          "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-skills",
+            "ai",
+            "ai-agents",
+            "ai-video",
+            "ai-video-editor",
+            "animation",
+            "claude-code",
+            "ffmpeg"
+          ],
+          "stars": 115050,
+          "forks": 11027,
+          "open_issues": 299,
+          "starGain": 606,
+          "heat": 606,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 293,
+          "created_at": "2026-03-10T01:51:06Z",
+          "pushed_at": "2026-12-28T01:32:39Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 90.4,
+          "breakdown": {
+            "heat": 92,
+            "community": 95,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube\n\nHyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.\n\nUnderneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required.",
+            "features": [
+              "HTML-native: make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirem",
+              "Agent-friendly: agents already write HTML, and the CLI is non-interactive by default.",
+              "Deterministic: same input, same frames, same output. Built for CI, regression tests, and automated rendering.",
+              "No build step: an index.html composition plays as-is and can be previewed directly in the browser.",
+              "Adapter-based animation: bring GSAP, CSS animations, Lottie, Three.js, Anime.js, WAAPI, or a custom runtime.",
+              "Open source: Apache 2.0 license, with no per-render fees or commercial-use thresholds.",
+              "Quickstart",
+              "Showcase"
+            ],
+            "sections": [
+              "Four ways to use it",
+              "Made with HyperFrames",
+              "What you can make",
+              "Quick start for developers",
+              "Give your coding agent the skills (recommended)",
+              "or, with no picker (scripts, CI):",
+              "Agent skills marketplace",
+              "Agents that use .agents/plugins/marketplace.json:",
+              "add heygen-com/hyperframes as a marketplace, then install hy",
+              "Claude Code",
+              "Codex",
+              "By hand, with the CLI",
+              "Claude Code plugin updates",
+              "Standalone skills (including OpenCode)"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 39072
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "tt-a1i/archify",
+          "owner": "tt-a1i",
+          "name": "archify",
+          "url": "https://github.com/tt-a1i/archify",
+          "homepage": "https://archify.si",
+          "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "architecture-diagram",
+            "claude-code",
+            "claude-skills",
+            "code-analysis",
+            "codex",
+            "coding-agents"
+          ],
+          "stars": 114690,
+          "forks": 7897,
+          "open_issues": 403,
+          "starGain": 563,
+          "heat": 563,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 257,
+          "created_at": "2026-04-15T05:27:37Z",
+          "pushed_at": "2026-12-27T16:48:14Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.9,
+          "breakdown": {
+            "heat": 92,
+            "community": 94,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals with offline Shift+E Direct Edit.\n\nLive demos &nbsp;·&nbsp; Get started &nbsp;·&nbsp; Scenario guide &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어\n\nhttps://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542",
+            "features": [
+              "Conclusion first. The answer and its reasons lead; every panel takes one question.",
+              "Diagrams that explain. Steps sit beside the diagram they walk through and light its parts as you read. Click any node to open the full inter",
+              "Easy to check. Claims cite numbered sources; repository excerpts are pinned to a commit and open in a source card.",
+              "Easy to share. One HTML file with four styles and light or dark themes. Export a PNG, WebP or JPG long image, or print to PDF. Ask about any",
+              "Story decks & video. Add a guided walkthrough with a timeline and captions. Combine diagrams on a Stage page and step through them in presen",
+              "PR walkthrough & CI drift guard. Ask your agent to mark changes from a PR or branch in a local diagram pack. With your approval, it can atta",
+              "1 on GitHub Trending's weekly, all-language repository list. Ranking screenshot published by the creator on September 1, 2026, with all lang",
+              "Featured and interviewed by QbitAI. Project feature · The developer's story."
+            ],
+            "sections": [
+              "See Archify in action",
+              "❤️ Sponsors",
+              "Install, then describe your idea",
+              "Ask a question, get a one-page answer",
+              "Show what matters",
+              "Understand a real repository",
+              "Diagnose a repository",
+              "Walk through it as a story, or a pull request",
+              "Easy to extend. More ways to make it yours.",
+              "Download it. Open it. Explore it.",
+              "Community and recognition",
+              "Preview",
+              "Quick start",
+              "1. Install"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 47111
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "dart-lang/sdk",
+          "owner": "dart-lang",
+          "name": "sdk",
+          "url": "https://github.com/dart-lang/sdk",
+          "homepage": "https://dart.dev",
+          "description": "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.",
+          "language": "Dart",
+          "topics": [
+            "dart",
+            "language",
+            "programming-language",
+            "sdk"
+          ],
+          "stars": 11384,
+          "forks": 1968,
+          "open_issues": 8602,
+          "starGain": null,
+          "heat": 115.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 88,
+          "ageDays": 4243,
+          "created_at": "2015-05-16T14:14:58Z",
+          "pushed_at": "2026-12-27T20:49:36Z",
+          "license": "BSD-3-Clause",
+          "rating": 4.5,
+          "composite": 85.4,
+          "breakdown": {
+            "heat": 88,
+            "community": 78,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Approachable : Develop with a strongly typed programming language that is consistent, concise, and offers modern language features like null safety and patterns.\n\nPortable : Compile to ARM, x64, or RISC-V machine code for mobile, desktop, and backend. Compile to JavaScript or WebAssembly for the web.\n\nProductive : Make changes iteratively: use hot reload to see the result instantly in your running app. Diagnose app issues using DevTools.",
+            "features": [
+              "Approachable :",
+              "Portable :",
+              "Productive :",
+              "Dart Native : For programs targeting devices (mobile, desktop, server, and more),",
+              "Dart Web : For programs targeting the web, Dart Web includes both a development time"
+            ],
+            "sections": [
+              "Dart",
+              "An approachable, portable, and productive language for high-",
+              "License & patents",
+              "Using Dart",
+              "Contributing to Dart",
+              "Building Dart",
+              "Roadmap"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2948
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "WhiskeySockets/Baileys",
+          "owner": "WhiskeySockets",
+          "name": "Baileys",
+          "url": "https://github.com/WhiskeySockets/Baileys",
+          "homepage": "https://baileys.wiki/",
+          "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+          "language": "TypeScript",
+          "topics": [
+            "bun",
+            "deno",
+            "nodejs",
+            "reverse-engineering",
+            "typescript",
+            "websockets",
+            "whatsapp-web",
+            "ws"
+          ],
+          "stars": 12127,
+          "forks": 3642,
+          "open_issues": 151,
+          "starGain": 35,
+          "heat": 35,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 1810,
+          "created_at": "2022-01-12T20:38:14Z",
+          "pushed_at": "2026-12-28T01:23:12Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 78.3,
+          "breakdown": {
+            "heat": 74,
+            "community": 80,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Baileys is a TypeScript library (with a Rust core) for interacting with the WhatsApp Web API.\n\nThis repo hosts several packages: baileys , baileys-core , baileys-voip , libsignal and protococktail .\n\nJoin the WhiskeySockets Discord community via the link: https://whiskey.so/discord",
+            "features": [
+              "baileys.wiki/llms.txt: index of the documentation for AI agents.",
+              "baileys.wiki/mcp: MCP server that searches the documentation.",
+              "Sentinel Protocol Browser: free public browser for WhatsApp Web's protobuf messages and MEX queries, run by Polymorfa.",
+              "Project status: who maintains Baileys and how releases are made.",
+              "Run Baileys in production: self-hosting checklist and managed option."
+            ],
+            "sections": [
+              "Usage",
+              "Docs, Protocol Browser & AI Agents",
+              "Sponsor",
+              "Disclaimer",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4997
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "servo/servo",
+          "owner": "servo",
+          "name": "servo",
+          "url": "https://github.com/servo/servo",
+          "homepage": "https://servo.org",
+          "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
+          "language": "Rust",
+          "topics": [
+            "browser",
+            "rust",
+            "servo",
+            "web",
+            "webbrowser",
+            "webengine",
+            "webplatform"
+          ],
+          "stars": 39215,
+          "forks": 4016,
+          "open_issues": 3161,
+          "starGain": 16,
+          "heat": 16,
+          "heatBasis": "trending",
+          "heatPercentile": 65,
+          "ageDays": 5436,
+          "created_at": "2012-02-08T19:07:25Z",
+          "pushed_at": "2026-12-28T01:10:20Z",
+          "license": "MPL-2.0",
+          "rating": 4,
+          "composite": 77.4,
+          "breakdown": {
+            "heat": 65,
+            "community": 87,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 35,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Servo is a prototype web browser engine written in the Rust language. It is currently developed on 64-bit macOS, 64-bit Linux, 64-bit Windows, 64-bit OpenHarmony, and Android.\n\nServo welcomes contribution from everyone. Check out:\n\n- The Servo Book for documentation - servo.org for news and guides",
+            "features": [
+              "The Servo Book for documentation",
+              "servo.org for news and guides",
+              "Here in the Github Issues",
+              "On the Servo Zulip",
+              "In video calls advertised in the Servo Project repo.",
+              "Download and install Xcode and brew .",
+              "Install uv : curl -LsSf https://astral.sh/uv/install.sh sh",
+              "Install rustup : curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs sh"
+            ],
+            "sections": [
+              "The Servo Parallel Browser Engine Project",
+              "Getting started",
+              "macOS",
+              "Linux",
+              "Windows",
+              "Android",
+              "OpenHarmony"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4657
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ],
+      "removedInReview": 1
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "apache/skywalking",
+          "owner": "apache",
+          "name": "skywalking",
+          "url": "https://github.com/apache/skywalking",
+          "homepage": "https://skywalking.apache.org/",
+          "description": "APM, Application Performance Monitoring System",
+          "language": "Java",
+          "topics": [
+            "apm",
+            "dapper",
+            "distributed-tracing",
+            "ebpf",
+            "logging",
+            "metrics",
+            "observability",
+            "open-telemetry"
+          ],
+          "stars": 25054,
+          "forks": 6637,
+          "open_issues": 74,
+          "starGain": null,
+          "heat": 259.2,
+          "heatBasis": "velocity",
+          "heatPercentile": 94,
+          "ageDays": 4069,
+          "created_at": "2015-11-07T03:30:36Z",
+          "pushed_at": "2026-12-28T01:11:44Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.3,
+          "breakdown": {
+            "heat": 94,
+            "community": 86,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "SkyWalking : an APM (Application Performance Monitoring) system, especially designed for microservices, cloud native and container-based architectures.\n\nSkyWalking is an open-source APM system that provides monitoring, tracing and diagnosing capabilities for distributed systems in Cloud Native architectures.\n\nDistributed Tracing End-to-end distributed tracing. Service topology analysis, service-centric observability and APIs dashboards. Agents for your stack Java, .Net Core, PHP, NodeJS, Golang, Lua, Rust, C++, Client JavaScript and Python agents with active development and maintenance. eBPF early adoption Rover agent works as a monitor and profiler powered by eBPF to monitor Kubernetes deployments and diagnose CPU and network performance. Scaling 100+ billion telemetry data could be collected and analyzed from one SkyWalking cluster. Mature Telemetry Ecosystems Supported Metrics, Traces, and Logs from mature ecosystems are supported, e.g. Zipkin, OpenTelemetry, Prometheus, Zabbix, Fluentd Native APM Database BanyanDB, an observability database, created in 2022, aims to ingest, analyze and store telemetry/observability data. Consistent Metrics Aggregation SkyWalking native meter format and widely known metrics format (OpenTelemetry, Telegraf, Zabbix, e.g.) are processed through the same script pipeline. Log Management Pipeline Support log formatting, extract metrics, various sampling policies through script pipeline in high performance. Alerting and Telemetry Pipelines Suppor",
+            "features": [
+              "Distributed Tracing",
+              "End-to-end distributed tracing. Service topology analysis, service-centric observability and APIs dashboards.",
+              "Agents for your stack",
+              "Java, .Net Core, PHP, NodeJS, Golang, Lua, Rust, C++, Client JavaScript and Python agents with active development and maintenance.",
+              "eBPF early adoption",
+              "Rover agent works as a monitor and profiler powered by eBPF to monitor Kubernetes deployments and diagnose CPU and network performance.",
+              "100+ billion telemetry data could be collected and analyzed from one SkyWalking cluster.",
+              "Mature Telemetry Ecosystems Supported"
+            ],
+            "sections": [
+              "Abstract",
+              "Try SkyWalking",
+              "Documentation",
+              "Downloads",
+              "Compiling project",
+              "Code of conduct",
+              "Contact Us",
+              "Our Users",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 5002
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "CMToolbox/WARP.yaml",
+          "owner": "CMToolbox",
+          "name": "WARP.yaml",
+          "url": "https://github.com/CMToolbox/WARP.yaml",
+          "homepage": "https://deploy.workers.cloudflare.com/?url=https://github.com/CMToolbox/WARP.yaml",
+          "description": "把 Cloudflare WARP 变成可直接导入 mihomo / Clash Meta 与小火箭的订阅链接：单文件 Worker 后端 + 管理面板，支持 AmneziaWG、MASQUE(H2/H3) 与 VPN Gate 住宅落地节点，一键部署到 Cloudflare Workers。",
+          "language": "JavaScript",
+          "topics": [
+            "clash-meta",
+            "cloudflare-warp",
+            "cloudflare-workers",
+            "masque",
+            "mihomo",
+            "serverless",
+            "shadowrocket",
+            "warp"
+          ],
+          "stars": 1573,
+          "forks": 802,
+          "open_issues": 3,
+          "starGain": null,
+          "heat": 334,
+          "heatBasis": "velocity",
+          "heatPercentile": 96,
+          "ageDays": 17,
+          "created_at": "2026-12-11T08:06:16Z",
+          "pushed_at": "2026-12-27T21:25:38Z",
+          "license": "",
+          "rating": 4,
+          "composite": 79.4,
+          "breakdown": {
+            "heat": 96,
+            "community": 64,
+            "activity": 66,
+            "maturity": 70
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "把 Cloudflare WARP 变成一条能直接粘进 Mihomo / Clash Meta 的订阅链接。\n\n1. 设置变量并绑定 KV 命名空间： - 变量名称填写 ADMIN ，值则为你的管理员密码，后点击 保存 即可。 - 在 绑定 选项卡中选择 添加绑定 + KV 命名空间 添加绑定 ，然后选择一个已有的命名空间或创建一个新的命名空间进行绑定。 - 变量名称 填写 KV ，然后点击 添加绑定 即可。\n\n2. 点 Deploy ，等 1–2 分钟。完成后会给你 https://warp-yaml. .workers.dev 这样的地址。",
+            "features": [
+              "设置变量并绑定 KV 命名空间：",
+              "变量名称填写 ADMIN ，值则为你的管理员密码，后点击 保存 即可。",
+              "在 绑定 选项卡中选择 添加绑定 + KV 命名空间 添加绑定 ，然后选择一个已有的命名空间或创建一个新的命名空间进行绑定。",
+              "变量名称 填写 KV ，然后点击 添加绑定 即可。",
+              "点 Deploy ，等 1–2 分钟。完成后会给你 https://warp-yaml. .workers.dev 这样的地址。",
+              "访问 https://warp-yaml. .workers.dev 输入管理员密码即可登录后台。",
+              "部署 CF Worker：",
+              "在 CF Worker 控制台中创建一个新的 Worker。"
+            ],
+            "sections": [
+              "🛰️ Warp.yaml · 一键部署你自己的 WARP 订阅",
+              "🚀 一键部署",
+              "⚙️ Worker 手动部署",
+              "🛠 Pages 上传 部署方法",
+              "📖 使用教程",
+              "1. 打开并登录",
+              "2. 初始化（第一次必须做）",
+              "3. 复制订阅链接",
+              "4. 可选：换成住宅 IP 出口（🏠 落地选择）",
+              "❓ 常见问题",
+              "⚙️ 环境变量与绑定",
+              "一个文件的后端",
+              "订阅是怎么生成的",
+              "住宅落地（VPN Gate OpenVPN）"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 22244
+          },
+          "guard": {
+            "score": 1,
+            "signals": [
+              "noLicense"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "fastapi/fastapi",
+          "owner": "fastapi",
+          "name": "fastapi",
+          "url": "https://github.com/fastapi/fastapi",
+          "homepage": "https://fastapi.tiangolo.com/",
+          "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+          "language": "Python",
+          "topics": [
+            "api",
+            "async",
+            "fastapi",
+            "framework",
+            "json",
+            "json-schema",
+            "openapi",
+            "pydantic"
+          ],
+          "stars": 105809,
+          "forks": 10378,
+          "open_issues": 40,
+          "starGain": 65,
+          "heat": 65,
+          "heatBasis": "trending",
+          "heatPercentile": 66,
+          "ageDays": 2942,
+          "created_at": "2018-12-08T08:21:47Z",
+          "pushed_at": "2026-12-27T20:43:16Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 77.1,
+          "breakdown": {
+            "heat": 66,
+            "community": 94,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 70
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "FastAPI framework, high performance, easy to learn, fast to code, ready for production\n\nFastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints.\n\nFast : Very high performance, on par with NodeJS and Go (thanks to Starlette and Pydantic). One of the fastest Python frameworks available. Fast to code : Increase the speed to develop features by about 200% to 300%. Fewer bugs : Reduce about 40% of human (developer) induced errors. Intuitive : Great editor support. Completion everywhere. Less time debugging. Easy : Designed to be easy to use and learn. Less time reading docs. Short : Minimize code duplication. Multiple features from each parameter declaration. Fewer bugs. Robust : Get production-ready code. With automatic interactive documentation. Standards-based : Based on (and fully compatible with) the open standards for APIs: OpenAPI (previously known as Swagger) and JSON Schema.",
+            "features": [
+              "Fast : Very high performance, on par with NodeJS and Go (thanks to Starlette and Pydantic). One of the fastest Python frameworks available.",
+              "Fast to code : Increase the speed to develop features by about 200% to 300%.",
+              "Fewer bugs : Reduce about 40% of human (developer) induced errors.",
+              "Intuitive : Great editor support. Completion everywhere. Less time debugging.",
+              "Easy : Designed to be easy to use and learn. Less time reading docs.",
+              "Short : Minimize code duplication. Multiple features from each parameter declaration. Fewer bugs.",
+              "Robust : Get production-ready code. With automatic interactive documentation.",
+              "Standards-based : Based on (and fully compatible with) the open standards for APIs: OpenAPI (previously known as Swagger) and JSON Schema."
+            ],
+            "sections": [
+              "Sponsors",
+              "Keystone Sponsor",
+              "Gold Sponsors",
+              "Silver Sponsors",
+              "Opinions",
+              "FastAPI mini documentary",
+              "Typer , the FastAPI of CLIs",
+              "Requirements",
+              "Installation",
+              "Example",
+              "Create it",
+              "Run it",
+              "Check it",
+              "Interactive API docs"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 22344
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Graylog2/graylog2-server",
+          "owner": "Graylog2",
+          "name": "graylog2-server",
+          "url": "https://github.com/Graylog2/graylog2-server",
+          "homepage": "https://www.graylog.org",
+          "description": "Free and open log management",
+          "language": "Java",
+          "topics": [
+            "amqp",
+            "gelf",
+            "graylog",
+            "hacktoberfest",
+            "kafka",
+            "log-analysis",
+            "log-collector",
+            "log-management"
+          ],
+          "stars": 8201,
+          "forks": 1145,
+          "open_issues": 2102,
+          "starGain": null,
+          "heat": 68.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 75,
+          "ageDays": 6068,
+          "created_at": "2010-05-17T21:27:02Z",
+          "pushed_at": "2026-12-28T01:05:38Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 77.7,
+          "breakdown": {
+            "heat": 75,
+            "community": 75,
+            "activity": 80,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.markdown",
+            "excerpt": "Welcome! Graylog is a free and open log management platform.\n\nYou can read more about the project on our website and check out the documentation on the documentation site.\n\nFound a bug? Have an idea for an improvement? Feel free to add an issue.",
+            "features": [],
+            "sections": [
+              "Graylog",
+              "Issue Tracking",
+              "Contributing",
+              "Staying in Touch",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 1432
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "typeorm/typeorm",
+          "owner": "typeorm",
+          "name": "typeorm",
+          "url": "https://github.com/typeorm/typeorm",
+          "homepage": "http://typeorm.io",
+          "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
+          "language": "TypeScript",
+          "topics": [
+            "active-record",
+            "cockroachdb",
+            "data-mapper",
+            "database",
+            "hacktoberfest",
+            "javascript",
+            "mariadb",
+            "mysql"
+          ],
+          "stars": 36741,
+          "forks": 6756,
+          "open_issues": 848,
+          "starGain": 10,
+          "heat": 10,
+          "heatBasis": "trending",
+          "heatPercentile": 68,
+          "ageDays": 3955,
+          "created_at": "2016-02-29T07:41:14Z",
+          "pushed_at": "2026-12-26T21:29:05Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 77.1,
+          "breakdown": {
+            "heat": 68,
+            "community": 88,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 73,
+            "devops": 35,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "TypeORM is an ORM that can run in Node.js, Browser, Cordova, Ionic, React Native, NativeScript, Expo, and Electron platforms and can be used with TypeScript and JavaScript (ES2023). Its goal is to always support the latest JavaScript features and provide additional features that help you to develop any kind of application that uses databases - from small applications with a few tables to large-scale enterprise applications with multiple databases.\n\nTypeORM supports more databases than any other JS/TS ORM: Google Spanner, Microsoft SqlServer, MySQL/MariaDB, MongoDB, Oracle, Postgres, SAP HANA and SQLite, as well as derived databases and different drivers.\n\nTypeORM supports both Active Record and Data Mapper patterns, unlike all other JavaScript ORMs currently in existence, which means you can write high-quality, loosely coupled, scalable, maintainable applications in the most productive way.",
+            "features": [
+              "Supports both DataMapper and ActiveRecord (your choice).",
+              "Entities and columns.",
+              "Database-specific column types.",
+              "Entity manager.",
+              "Repositories and custom repositories.",
+              "Clean object-relational model.",
+              "Associations (relations).",
+              "Eager and lazy relations."
+            ],
+            "sections": [
+              "Features",
+              "Samples",
+              "Extensions",
+              "Contributing",
+              "Sponsors",
+              "Champion",
+              "Supporter",
+              "Community",
+              "Sponsor"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10697
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "anomalyco/darkline",
+          "owner": "anomalyco",
+          "name": "darkline",
+          "url": "https://github.com/anomalyco/darkline",
+          "homepage": "https://anoma.ly/darkline",
+          "description": "Darkline: a free, native PDF reader and editor",
+          "language": "Rust",
+          "topics": [],
+          "stars": 1969,
+          "forks": 99,
+          "open_issues": 59,
+          "starGain": null,
+          "heat": 334.1,
+          "heatBasis": "velocity",
+          "heatPercentile": 91,
+          "ageDays": 25,
+          "created_at": "2026-12-02T21:57:58Z",
+          "pushed_at": "2026-12-28T00:33:45Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.9,
+          "breakdown": {
+            "heat": 91,
+            "community": 60,
+            "activity": 71,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 47,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A free, open source, local-first PDF reader, editor, CLI, and MCP server built in Rust on Rune . No account. No subscription. No uploads. No built-in AI features.\n\nWebsite · Open in Browser · Download · Features · CLI &amp; MCP · Security\n\n- Website & direct installers: anoma.ly/darkline - All release binaries (macOS, Windows, Linux): GitHub Releases - Zero-install browser app (local WebAssembly, files stay on your device): anoma.ly/darkline/app",
+            "features": [
+              "Website & direct installers: anoma.ly/darkline",
+              "All release binaries (macOS, Windows, Linux): GitHub Releases",
+              "Zero-install browser app (local WebAssembly, files stay on your device): anoma.ly/darkline/app",
+              "macOS (universal Apple silicon & Intel): .dmg · .zip",
+              "Windows: x64 installer · ARM64 installer · x64 portable · ARM64 portable",
+              "Linux: x64 AppImage · ARM64 AppImage · x64 .deb · ARM64 .deb · x64 .rpm · ARM64 .rpm",
+              "Fast native rendering: GPU and CPU tile rendering ( READER GPU=0 for CPU tiles), horizontal or vertical tabs with tab groups, Split View, Re",
+              "Real in-place editing & markup: Edit original PDF text directly inside content streams, move/replace/copy images, add auto-fit text boxes, d"
+            ],
+            "sections": [
+              "Download & Install",
+              "Homebrew (macOS & Linux)",
+              "Terminal Install (App + darkline CLI, checksum-verified)",
+              "What Darkline Does",
+              "Build",
+              "Run",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5663
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "dream-num/openworkspace",
+          "owner": "dream-num",
+          "name": "openworkspace",
+          "url": "https://github.com/dream-num/openworkspace",
+          "homepage": "https://openworkspace.io/",
+          "description": "An agentic workspace for your organization. Office, Drive, Chat, Meet, Mail, Calendar, Projects, and automation in one place.",
+          "language": "TypeScript",
+          "topics": [
+            "aiops",
+            "all-in-one",
+            "chat",
+            "googleworkspace",
+            "llmops",
+            "mail",
+            "meet",
+            "meeting"
+          ],
+          "stars": 1552,
+          "forks": 156,
+          "open_issues": 80,
+          "starGain": null,
+          "heat": 210.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 81,
+          "ageDays": 38,
+          "created_at": "2026-11-20T07:08:58Z",
+          "pushed_at": "2026-12-28T01:38:35Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 75.8,
+          "breakdown": {
+            "heat": 81,
+            "community": 60,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Open Workspace brings Office, files, communication, meetings, and automation into one place. Your team and AI agents work together with shared context and permissions, on your own infrastructure.\n\nQuick&nbsp;start &nbsp;·&nbsp; Tour &nbsp;·&nbsp; MCP&nbsp;&amp;&nbsp;CLI &nbsp;·&nbsp; What's&nbsp;included &nbsp;·&nbsp; Docs\n\nFrom Workbench to Meet in 15 seconds. Open the email, check the slides in Drive, then join the call from Chat.",
+            "features": [
+              "Remote workspace client: ows login / logout / whoami , ows capabilities , ows (mapped directly from the server catalog), ows call , ows file",
+              "Server & host operations: ows start , ows install , ows service install , ows https init renew export trust enroll , ows firewall [rules sho",
+              "If the installer offers to download the optional meeting recording tools, press Enter to skip. You can add them later with pnpm recorder:ins",
+              "Open the Setup link printed in the terminal. Create your organization and first administrator account with a password or passkey. Keep this ",
+              "Open the Local address on this computer. It defaults to http://localhost:3010 and uses the next free port through 3030 if needed.",
+              "Check the Network address. Find the HTTPS URL under Network in the terminal. From source, use pnpm start --https --ip 192.168.1.20 --port 30",
+              "Trust the certificate on the host. For the server package, verify the fingerprint and trust the public root certificate. From source, use pn",
+              "Enroll each device. In Admin → Account → HTTPS and device trust → Private device enrollment , create a one-time QR code for each device. Sca"
+            ],
+            "sections": [
+              "Why we built this",
+              "A quick tour",
+              "Projects give people and agents shared context",
+              "Seven Office editors, powered by Univer",
+              "Visual cross-app workflows ( Flows )",
+              "Replaceable interface packs",
+              "People and AI agents under one roof",
+              "Review a reply in Chat",
+              "Follow up on unanswered email",
+              "Let your agent present slides in Meet",
+              "Unified context across your workspace",
+              "Data security and access control",
+              "MCP and CLI access",
+              "Build on Open Workspace"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 37870
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "owner": "GuangYiDing",
+          "name": "OPPO-Pad-Mini-macOS-Release",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+          "homepage": "",
+          "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "language": "C++",
+          "topics": [],
+          "stars": 4095,
+          "forks": 604,
+          "open_issues": 76,
+          "starGain": null,
+          "heat": 1069.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 11,
+          "created_at": "2026-12-16T14:12:21Z",
+          "pushed_at": "2026-12-28T00:03:58Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 97,
+            "community": 69,
+            "activity": 81,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "把 iPadOS 灵魂级触控交互，原汁原味注入满血桌面级原生 macOS 27.3 塞进一台 8.8 英寸 · 2.5K (1680×2520) · 144Hz OLED · 5.39mm 超薄旗舰小平板！\n\n横屏生产力形态（90° · 2520×1680 · 144Hz OLED） 屏幕内为实机无损 PNG 直出 · 查看原图 竖屏掌持形态（0° · 1680×2520 · 裸机无外设） 屏幕内为实机无损 PNG 直出 · 查看原图\n\nADSP 6 轴 IMU 四向自动旋屏动态演示 （实机帧缓冲直出：横屏 90° ↔ 竖屏 0° 零拷贝硬件直出 + 竖屏 Liquid Glass 虚拟键盘无缝适配）",
+            "features": [
+              "① 全新用户从零装机（0→1，构建 16.4 GiB 根盘 + 提取本机固件 + 本地构建镜像 + 首次 --init-data ） ：",
+              "② 日常零写盘纯内存启动 ：",
+              "③ 部署脱离电脑线无损双系统 ：",
+              "④ 存量用户从旧版无损升级（ v0.1.0 – v0.4.0 → 最新版，保留全部个人数据，512 GB / 256 GB 通用） ：",
+              "⑤ 一键采集现场、补齐触发操作并上报 GitHub Issue（100% 只读） ：",
+              "纯触控 + 主动笔的掌上 macOS 生态（无需外接键鼠） ：原生 5 点直触 + 解锁原生「系统设置 → 触控板」11 项多指手势（四指双击毫秒切换）；Liquid Glass 虚拟键盘（6KRO / 悬浮迷你 / 竖屏全宽 / 终端快捷键栏 / 长按变 2D 光标板）+ Ri",
+              "2.5K 144Hz OLED 视网膜屏 + 真息屏休眠 ： 60/90/120/144 Hz 动态热切、原生控制中心 OLED 亮度滑块、Display P3 广色域持久化 + True Tone + HBM，以及 DSI PHY v7.2 5-lane ULPS 真息屏（息屏",
+              "满血旗舰硬件 + 苹果生态 ：骁龙 8 Gen 5（8 核 Oryon + ARMv8 硬件加密）、Adreno 829 Metal（120 Hz 深度降温稳帧）、Iris 4 全格式含 AV1 10-bit 600 fps 硬解、UFS 4.0（ 73,648 IOPS / 1"
+            ],
+            "sections": [
+              "OPPO Pad Mini (OPD2515) · 原生 macOS 27.3 掌上生产力",
+              "「Apple 十年不肯造的终极形态，我们亲手把它变成了现实。」",
+              "AI Agent 一句话自动引导启动",
+              "核心亮点",
+              "全量适配硬件与功能 · 100% 实机直出截图画廊",
+              "1. 原生系统身份与旗舰算力基座（Snapdragon 8 Gen 5 · 8 核 Oryon · 10.31 GB L",
+              "2. BOE 8.8 英寸 2.5K 144Hz OLED 视网膜屏 + macOS 27.3 原生控制中心全联动",
+              "3. iPadOS 灵魂注入：Liquid Glass 多点虚拟键盘（横屏停靠 / 悬浮迷你 / 竖屏全宽三形态）",
+              "4. Goodix GT9966 原生 5 点直触 + 解锁原生 macOS 触控板 11 项手势 + 液态玻璃控制中心",
+              "5. 8.8 寸自定义 Liquid Glass 触控锁屏（PIN + 九宫格手势）+ 四向自动旋屏 + 桌面双系统切换",
+              "6. WCN7750 满血 Wi-Fi（38 信道全 DFS / 802.11ax / WPA3）+ 真·原生 AirD",
+              "7. 原生蓝牙（A2DP AAC + HFP 16kHz mSBC 通话麦）+ 双 TFA9866 扬声器 + 内置麦克",
+              "8. PMIC-GLINK 真实电池遥测（80% 护电池）+ 306 GiB 持久化 UFS 4.0 高速存储",
+              "硬件与系统能力适配总览表"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25379
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "aliumutidiz/frame-rust",
+          "owner": "aliumutidiz",
+          "name": "frame-rust",
+          "url": "https://github.com/aliumutidiz/frame-rust",
+          "homepage": "",
+          "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+          "language": "Rust",
+          "topics": [
+            "animated-wallpaper",
+            "cubism",
+            "desktop-app",
+            "desktop-wallpaper",
+            "directx12",
+            "dx12",
+            "live-wallpaper",
+            "live2d"
+          ],
+          "stars": 2438,
+          "forks": 107,
+          "open_issues": 12,
+          "starGain": 528,
+          "heat": 528,
+          "heatBasis": "snapshot",
+          "heatPercentile": 96,
+          "ageDays": 14,
+          "created_at": "2026-12-13T16:05:35Z",
+          "pushed_at": "2026-12-27T13:56:43Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 80.8,
+          "breakdown": {
+            "heat": 96,
+            "community": 62,
+            "activity": 70,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Live wallpapers for Windows and Linux, written in Rust. Your Wallpaper Engine scenes, videos, web pages, Live2D models and apps, running behind your desktop icons.\n\nPick a wallpaper, apply it, and it takes over the desktop. Scenes are drawn by frame-rust itself. Credits\n\nThe app · Features · Download · Linux · macOS · Performance · Build",
+            "features": [
+              "Light. Closing the window frees the whole interface; only the wallpaper and a tray icon stay. Wallpapers pause when a fullscreen or maximize",
+              "Plays what you already have. It reads your Wallpaper Engine subscriptions straight from Steam, and works without Wallpaper Engine for videos",
+              "Stays out of the way. On laptops with two GPUs, scenes and videos use the integrated one unless you ask otherwise.",
+              "Open and local. Free, GPL-3.0, no account and no telemetry.",
+              "Try on desktop: see a wallpaper on your real desktop first. Keep it, or it goes back by itself after a minute.",
+              "Several displays: a different wallpaper on each one, the same on all, or one stretched across them (stretching is Windows only).",
+              "Playlists: timed rotation, per display if you like, with Next Wallpaper and Next Playlist in the tray.",
+              "Your own music: play a song of yours with any wallpaper."
+            ],
+            "sections": [
+              "Why frame-rust",
+              "The app",
+              "Features",
+              "Wallpapers",
+              "On your desktop",
+              "Finding wallpapers",
+              "Now Playing",
+              "Download",
+              "Windows",
+              "Linux",
+              "Arch Linux",
+              "macOS",
+              "Do I need Wallpaper Engine?",
+              "Performance"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17732
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "TargetZero1/paperbat",
+          "owner": "TargetZero1",
+          "name": "paperbat",
+          "url": "https://github.com/TargetZero1/paperbat",
+          "homepage": "https://github.com/TargetZero1/paperbat/releases/latest",
+          "description": "Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server.",
+          "language": "Rust",
+          "topics": [
+            "adobe-acrobat",
+            "adobe-acrobat-alternative",
+            "cli",
+            "cross-platform",
+            "desktop-app",
+            "hayro",
+            "leptos",
+            "lopdf"
+          ],
+          "stars": 1141,
+          "forks": 85,
+          "open_issues": 12,
+          "starGain": null,
+          "heat": 231,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 18,
+          "created_at": "2026-12-09T19:52:19Z",
+          "pushed_at": "2026-12-27T22:30:16Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.1,
+          "breakdown": {
+            "heat": 92,
+            "community": 56,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 14,
+            "ai": 21,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Why Paperbat · Screenshots · Benchmarks · Install · Tools · Security · Build\n\nWindows Scoop (live) scoop bucket add paperbat https://github.com/TargetZero1/paperbat &amp;&amp; scoop install paperbat/paperbat Windows Winget (PR open) winget install TargetZero1.Paperbat Linux AppImageHub (live) or grab binaries straight from the latest GitHub release\n\nHome screen with pinned tools, offline templates, PDF Spaces, and recent files.",
+            "features": [],
+            "sections": [
+              "Edit the actual PDF",
+              "Everything stays on your machine",
+              "Built for people and scripts",
+              "Why I built it",
+              "Screenshots",
+              "Speed and footprint",
+              "Install",
+              "Package managers",
+              "Direct downloads ( v1.1.6 )",
+              "MCP setup for AI agents",
+              "Security and privacy",
+              "What's inside",
+              "38 desktop tools",
+              "23 MCP tools"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 19900
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "mofan6/Moect",
+          "owner": "mofan6",
+          "name": "Moect",
+          "url": "https://github.com/mofan6/Moect",
+          "homepage": "https://mofan6.github.io/moect/",
+          "description": "Windows 微信 4.x 聊天记录导出、备份与离线归档工具 · WeChat chat history exporter & backup. 支持好友/群聊、头像、图片、GIF 表情、音视频、文件、链接、小程序、引用回复和合并转发；支持 HTML、JSON、JSONL、TXT、CSV、Markdown 导出、批量任务、消息搜索及时间筛选，提供一键安装包。 防失联 QQ ②群 1141395094",
+          "language": "Python",
+          "topics": [
+            "archive",
+            "chat-archive",
+            "chat-backup",
+            "chat-export",
+            "chat-history",
+            "data-export",
+            "desktop",
+            "html-export"
+          ],
+          "stars": 2960,
+          "forks": 667,
+          "open_issues": 3,
+          "starGain": 229,
+          "heat": 229,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 58,
+          "created_at": "2026-10-31T10:45:53Z",
+          "pushed_at": "2026-12-27T06:30:57Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 80,
+          "breakdown": {
+            "heat": 92,
+            "community": 67,
+            "activity": 54,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 15,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "把好友和群聊、朋友圈、表情包与微信收藏留在自己的电脑里，随可用的头像、图片、视频和表情一起归档。导出的 HTML 可以离线阅读、搜索、按时间筛选，也可以展开合并转发。\n\n八种可记忆的主题色、深浅色外观与鸿蒙字体，以及熟悉的会话与任务布局。一次选择一个会话，或把多个会话一起保存下来。\n\n下载 Windows / Mac / Linux 版 · 可选插件 · Windows 指南 · Mac 指南 · Linux 指南 · 更新记录 · 反馈问题",
+            "features": [
+              "导出的 HTML 支持宽屏侧栏。搜索、筛选、翻页都放在左边，能一键收起。窗口变窄时自动切回顶栏和底栏，年报布局不变。",
+              "改进了多层合并转发的导出，修复部分明细为空、同名附件漏导的问题。上次没下载好的附件，等本地有了完整文件，可以点「增量」补导。",
+              "新增加载页，跟随亮暗模式和主题色。首页准备好后平滑展开，新手教程和公告依次显示，首次加载失败可以直接重试。",
+              "优化首次打开公告的动画，修复刷新后仍显示「暂无公告」、切换公告时偶尔显示旧图的问题。",
+              "下载 Moect 一键安装包，双击后选择安装位置及是否创建桌面快捷方式，再点击“安装”。开始菜单入口会自动创建；缺少 WebView2 时会自动准备运行环境，此时需要联网。",
+              "打开并登录电脑微信，然后启动 Moect，点击“连接微信”。也可以打开已有解密备份，或先体验虚构的演示数据。",
+              "点击会话查看记录，选择导出格式、时间范围及可选的压缩加密设置，创建任务。",
+              "导出完成后，在任务页面打开文件。单个会话的 HTML 直接进入对话，批量导出的 HTML 从总目录选择会话。宽屏可收起左侧工具栏，窄屏可收起顶栏。"
+            ],
+            "sections": [
+              "重要公告",
+              "2.1.1 更新",
+              "特性",
+              "快速开始",
+              "运行环境与数据",
+              "开发与构建",
+              "安装 Inno Setup 6.5+ 后生成一键安装包",
+              "许可证"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4804
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "category": "ai",
+      "lastPushed": "2026-12-26",
+      "times": 1
+    },
+    {
+      "full_name": "apache/seatunnel",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "microsoft/BitNet",
+      "category": "ai",
+      "lastPushed": "2026-12-03",
+      "times": 1
+    },
+    {
+      "full_name": "NB-Corp/gpt-with-taste",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "category": "ai",
+      "lastPushed": "2026-12-10",
+      "times": 1
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "category": "ai",
+      "lastPushed": "2026-11-30",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "owl-client/quest-toad-for-sql-server-8",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "ruthbhatia/navicat-for-postgresql-17",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "ankitro5s6392/bruno",
+      "category": "tools",
+      "score": 3.5
+    },
+    {
+      "full_name": "GreyBuildStone693/kile",
+      "category": "tools",
+      "score": 3.5
+    }
+  ]
+}
