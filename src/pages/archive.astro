@@ -18,41 +18,45 @@ const earliest = issues[issues.length - 1].date;
 const latest = issues[0].date;
 ---
 
-<Base title="归档 · 开源雷达" description="全部期次的 GitHub 热点日报，按日期倒序。">
+<Base title="情报档案 · OSRADAR 开源生态情报中心" description="全部期次的开源情报日报，按日期倒序归档。">
   <header class="cover">
     <div class="cover-main">
-      <p class="cover-kicker">全部期次</p>
-      <h1>归档</h1>
+      <p class="cover-kicker"><i class="live-dot" aria-hidden="true"></i>EDITION ARCHIVE // 情报档案</p>
+      <h1>情报档案</h1>
       <p class="cover-lede">
         每一期都保留独立永久链接。日报由同一套评分规则生成，条目与评分在构建时固化，不随后续数据变化。
       </p>
     </div>
     <aside class="cover-meta">
       <dl>
-        <div><dt>期数</dt><dd>{issues.length}</dd></div>
-        <div><dt>起始</dt><dd>{displayDate(earliest)}</dd></div>
-        <div><dt>最近</dt><dd>{displayDate(latest)}</dd></div>
+        <div><dt>期数 / EDITIONS</dt><dd class="mono">{issues.length}</dd></div>
+        <div><dt>起始 / SINCE</dt><dd class="mono">{displayDate(earliest)}</dd></div>
+        <div><dt>最近 / LATEST</dt><dd class="mono">{displayDate(latest)}</dd></div>
       </dl>
     </aside>
   </header>
 
   {
     byYear.map(({ year, items }) => (
-      <section>
+      <section class="archive-year">
         <div class="toc-head">
+          <span class="toc-year mono">YEAR</span>
           <h2>{year}</h2>
-          <span>{items.length} 期</span>
+          <span class="toc-count mono">{items.length} 期</span>
         </div>
-        {items.map(({ issue, no, jieQi }) => (
-          <a class="toc-row" href={`${base}posts/${issue.date}/`}>
-            <span class="toc-no">第 {String(no).padStart(2, '0')} 期</span>
-            <span class="toc-title">{displayDate(issue.date)}</span>
-            <span class="toc-date">{weekdayOf(issue.date)}</span>
-            {jieQi && <span class="toc-jieqi">{jieQi}</span>}
-            <span class="toc-lead" aria-hidden="true" />
-            <span class="toc-figs">{issue.stats.selected} 个项目</span>
-          </a>
-        ))}
+        <div class="toc-list">
+          {items.map(({ issue, no, jieQi }) => (
+            <a class="toc-row" href={`${base}posts/${issue.date}/`}>
+              <span class="toc-no mono">NO.{String(no).padStart(3, '0')}</span>
+              <span class="toc-title">{displayDate(issue.date)}</span>
+              <span class="toc-date mono">{weekdayOf(issue.date)}</span>
+              {jieQi && <span class="toc-jieqi mono">{jieQi}</span>}
+              <span class="toc-lead" aria-hidden="true" />
+              <span class="toc-figs mono">{issue.stats.selected} 个项目</span>
+              <span class="toc-arrow" aria-hidden="true">→</span>
+            </a>
+          ))}
+        </div>
       </section>
     ))
   }

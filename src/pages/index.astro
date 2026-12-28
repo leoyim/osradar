@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import HomeIntel from '../components/HomeIntel.astro';
 import IssueView from '../components/IssueView.astro';
 import { listDates, loadIssue, displayDate } from '../lib/load';
 
@@ -9,8 +10,9 @@ const issue = loadIssue(latest);
 ---
 
 <Base
-  title={`开源雷达 · ${displayDate(latest)} GitHub 热点日报`}
-  description={`${issue.date} 的 GitHub 热点日报：${issue.stats.candidates} 个候选，${issue.stats.selected} 个入选，按 ${issue.categories.length} 个方向归档并附中文摘要。`}
+  title={`OSRADAR · 开源生态情报中心 · ${displayDate(latest)} 情报日报`}
+  description={`${issue.date} 的开源生态情报日报：从 ${issue.stats.candidates} 个候选仓库中入选 ${issue.stats.selected} 个，按 ${issue.categories.length} 个技术方向归档，附中文摘要、趋势与详细解读。`}
 >
-  <IssueView issue={issue} issueNo={dates.length} latest />
+  <HomeIntel />
+  <IssueView issue={issue} issueNo={dates.length} latest compact />
 </Base>

@@ -46,12 +46,12 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
 ---
 
 <Base
-  title="风险提示 · 开源雷达"
-  description="开源雷达的风险记录：以可复核的公开事实为依据，说明哪些项目不进入榜单、为什么。"
+  title="风险提示 · OSRADAR 开源生态情报中心"
+  description="OSRADAR 的风险记录：以可复核的公开事实为依据，说明哪些项目不进入榜单、为什么。"
 >
   <header class="cover">
     <div class="cover-main">
-      <p class="cover-kicker">风险记录</p>
+      <p class="cover-kicker"><i class="live-dot is-alert" aria-hidden="true"></i>RISK &amp; INTEGRITY // 风险提示</p>
       <h1>风险提示</h1>
       <p class="cover-lede">
         日报每天从数百个候选里取 20 个左右（15–25 弹性），筛查放在归类之前。以下项目曾经进入候选、甚至已经在往期上过榜，
@@ -60,16 +60,16 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
     </div>
     <aside class="cover-meta">
       <dl>
-        <div><dt>累计移除</dt><dd>{entries.length}</dd></div>
-        <div><dt>已撤回</dt><dd>{entries.filter((e) => e.state === 'retracted').length}</dd></div>
-        <div><dt>涉及期次</dt><dd>{new Set(entries.flatMap(rowIssues)).size}</dd></div>
-        <div><dt>最近更新</dt><dd>{ledger.meta?.updated ? displayDate(ledger.meta.updated) : '—'}</dd></div>
+        <div><dt>累计移除 / TOTAL</dt><dd class="mono">{entries.length}</dd></div>
+        <div><dt>已撤回 / RETRACTED</dt><dd class="mono">{entries.filter((e) => e.state === 'retracted').length}</dd></div>
+        <div><dt>涉及期次 / EDITIONS</dt><dd class="mono">{new Set(entries.flatMap(rowIssues)).size}</dd></div>
+        <div><dt>最近更新 / UPDATED</dt><dd class="mono">{ledger.meta?.updated ? displayDate(ledger.meta.updated) : '—'}</dd></div>
       </dl>
     </aside>
   </header>
 
   <section class="policy">
-    <h2>判定标准</h2>
+    <h2>判定标准 <small class="mono">CRITERIA</small></h2>
     <p class="policy-lede">
       判定只使用可复核的公开事实：仓库元数据、README 原文、同批投放的时间与文本相关性。
       不对作者动机作推断，也不用「恶意」这类定性词——只陈述观察到了什么，以及这些观察为什么不足以支撑收录。
@@ -81,7 +81,7 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
           <li class={`tone-${c.tone}`}>
             <span class="cr-name">
               {c.name}
-              {countOf(c.key) > 0 && <i>{countOf(c.key)}</i>}
+              {countOf(c.key) > 0 && <i class="mono">{countOf(c.key)}</i>}
             </span>
             <span class="cr-note">{c.note}</span>
           </li>
@@ -93,9 +93,9 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
   {
     campaigns.map((c) => (
       <section class="campaign">
-        <p class="camp-kicker">同一批投放</p>
+        <p class="camp-kicker mono">同一批投放 / CAMPAIGN</p>
         <h2>{c.label}</h2>
-        <p class="camp-meta">
+        <p class="camp-meta mono">
           {c.window} · 共 {c.repos} 个仓库
         </p>
         <p class="camp-note">{c.note}</p>
@@ -109,22 +109,22 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
     ) : (
       <ol class="ledger">
         {entries.map((e, i) => (
-          /* id 由 removalSlug 生成，供统计页的索引直接跳到这一条的证据链 */
+          /* id 由 removalSlug 生成，供趋势监测页的索引直接跳到这一条的证据链 */
           <li class="row" id={removalSlug(e.full_name)}>
             <div class="row-head">
-              <span class="row-no">{String(i + 1).padStart(2, '0')}</span>
+              <span class="row-no mono">{String(i + 1).padStart(2, '0')}</span>
               <span class="row-name">{e.full_name}</span>
               <span class={`row-tag risk-${e.category ?? 'unknown'}`}>{e.categoryLabel ?? '风险项'}</span>
               {e.state === 'retracted' && <span class="row-tag is-alert">已撤回</span>}
               {e.snapshot?.stars != null && (
-                <span class="row-score">{e.snapshot.stars.toLocaleString()} stars</span>
+                <span class="row-score mono">{e.snapshot.stars.toLocaleString()} stars</span>
               )}
             </div>
 
             {e.description && <p class="row-desc">{e.description}</p>}
             <p class="row-verdict">{e.verdict}</p>
 
-            <div class="row-meta">
+            <div class="row-meta mono">
               <span>{e.snapshot?.forks != null ? `${e.snapshot.forks.toLocaleString()} forks` : ''}</span>
               <span>{e.snapshot?.license ? e.snapshot.license : '无许可证'}</span>
               {e.snapshot?.created_at && (
@@ -142,7 +142,7 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
               <ul>
                 {(e.evidence ?? []).map((ev) => (
                   <li>
-                    <span class="ev-type">{FAMILY_LABEL[ev.type] ?? ev.type}</span>
+                    <span class="ev-type mono">{FAMILY_LABEL[ev.type] ?? ev.type}</span>
                     <b>{ev.label}</b>
                     {ev.detail}
                   </li>
@@ -158,7 +158,7 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
   }
 
   <section class="policy closing">
-    <h2>关于这份名单</h2>
+    <h2>关于这份名单 <small class="mono">NOTE</small></h2>
     <p class="policy-lede">
       名单只说明「本站为什么没有收录它」，不构成对任何账号的定性结论。项目可能改名、转移、补齐源码与许可证，
       也可能只是恰好符合了某几条规则。若你认为某一条判定有误——事实记错、时间线不符、或该项目后来已作出改变——
@@ -172,17 +172,27 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
     margin: 34px 0 0;
   }
   .policy h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
     font-size: 1.05rem;
-    letter-spacing: 0.02em;
-    padding-bottom: 8px;
-    border-bottom: 2px solid var(--ink-rule);
+    letter-spacing: 0.04em;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text);
+  }
+  .policy h2 small {
+    font-size: 0.64rem;
+    letter-spacing: 0.16em;
+    color: var(--color-primary);
+    font-weight: 400;
   }
   .policy-lede {
-    color: var(--ink-2);
+    color: var(--color-muted);
     font-size: 0.9rem;
     line-height: 1.9;
-    margin-top: 12px;
-    max-width: 62ch;
+    margin-top: 14px;
+    max-width: 72ch;
   }
   .closing {
     margin-top: 46px;
@@ -190,108 +200,111 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
 
   .criteria {
     list-style: none;
-    margin: 16px 0 0;
-    border-top: 1px solid var(--rule);
+    margin: 18px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line-soft);
   }
   .criteria li {
     display: grid;
-    grid-template-columns: 168px 1fr;
+    grid-template-columns: 180px 1fr;
     gap: 18px;
-    padding: 12px 0;
-    border-bottom: 1px solid var(--rule);
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line-soft);
     align-items: baseline;
   }
-  /* 色阶映射：类名 → 色值，判定标准的色标与条目上的分类标签共用同一套 */
+  /* 色阶映射：判定标准的色标与条目上的分类标签共用同一套 */
   .tone-supply,
   .risk-supply-chain {
     --tone: var(--risk-supply);
     --tone-soft: var(--risk-supply-soft);
+    --tone-line: var(--risk-supply-line);
   }
   .tone-popularity,
   .risk-inflated-popularity {
     --tone: var(--risk-popularity);
     --tone-soft: var(--risk-popularity-soft);
+    --tone-line: var(--risk-popularity-line);
   }
   .tone-watch,
   .risk-unknown {
     --tone: var(--risk-watch);
     --tone-soft: var(--risk-watch-soft);
+    --tone-line: var(--risk-watch-line);
   }
   .cr-name {
     font-size: 0.9rem;
-    color: var(--ink);
+    color: var(--color-text);
     display: flex;
     align-items: baseline;
     gap: 8px;
   }
-  /* 色标：7px 见方，垂中点对齐，不参与文字基线 */
   .cr-name::before {
     content: '';
     align-self: center;
     flex: none;
-    width: 7px;
-    height: 7px;
-    background: var(--tone, var(--rule-strong));
+    width: 8px;
+    height: 8px;
+    background: var(--tone, var(--color-border));
   }
   .cr-name i {
     font-style: normal;
-    font-family: var(--mono);
-    font-size: 0.72rem;
-    color: var(--tone, var(--ink-3));
+    font-size: 0.7rem;
+    color: var(--tone, var(--color-muted));
   }
   .cr-note {
-    color: var(--ink-2);
+    color: var(--color-muted);
     font-size: 0.85rem;
     line-height: 1.8;
   }
 
-  /* 批次说明：把 12 条记录收敛成一件事，避免读者误以为是 12 个独立发现 */
   .campaign {
-    margin: 34px 0 0;
-    padding: 18px 20px;
-    background: var(--paper-2);
-    border-left: 3px solid var(--rule-strong);
+    margin: 30px 0 0;
+    padding: 16px 18px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-left: 3px solid var(--color-warning);
   }
   .camp-kicker {
-    font-family: var(--mono);
-    font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    color: var(--ink-3);
+    font-size: 0.64rem;
+    letter-spacing: 0.12em;
+    color: var(--color-warning);
   }
   .campaign h2 {
     font-size: 1rem;
     margin-top: 4px;
+    color: var(--color-text);
   }
   .camp-meta {
-    font-family: var(--mono);
-    font-size: 0.74rem;
-    color: var(--ink-3);
+    font-size: 0.7rem;
+    color: var(--color-muted);
     margin-top: 4px;
   }
   .camp-note {
-    color: var(--ink-2);
-    font-size: 0.85rem;
+    color: var(--color-muted);
+    font-size: 0.84rem;
     line-height: 1.85;
     margin-top: 8px;
-    max-width: 66ch;
+    max-width: 86ch;
   }
 
   .ledger {
     list-style: none;
     margin: 30px 0 0;
+    padding: 0;
   }
   .row {
     padding: 20px 0 22px;
-    border-top: 1px solid var(--rule);
-    /* 从统计页深链跳进来时，别让条目顶到书眉底下 */
-    scroll-margin-top: calc(var(--h-nav) + 20px);
+    border-top: 1px solid var(--line-soft);
+    scroll-margin-top: calc(var(--nav-h) + 24px);
   }
   .row:target {
-    background: var(--paper-2);
-    box-shadow: inset 3px 0 0 var(--accent);
+    background: var(--color-surface);
+    box-shadow: inset 3px 0 0 var(--color-primary);
+    padding-left: 14px;
+    padding-right: 14px;
   }
   .row:first-child {
-    border-top: 2px solid var(--ink-rule);
+    border-top: 1px solid var(--color-border);
   }
   .row-head {
     display: flex;
@@ -300,66 +313,62 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
     flex-wrap: wrap;
   }
   .row-no {
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    color: var(--ink-3);
-    min-width: 26px;
+    font-size: 0.74rem;
+    color: var(--color-muted);
+    min-width: 28px;
   }
   /* 只记名，不供跳转：不给这类项目导流 */
   .row-name {
     font-weight: 600;
     font-size: 1rem;
-    color: var(--ink);
+    color: var(--color-text);
+    overflow-wrap: anywhere;
   }
-  /* 分类标签：颜色随判定标准走——朱红=供应链、赭=热度、土黄=边界、灰=存疑 */
   .row-tag {
-    font-size: 0.72rem;
+    font-size: 0.7rem;
     letter-spacing: 0.02em;
-    color: var(--tone, var(--ink-3));
-    background: var(--tone-soft, var(--paper-2));
-    border: 1px solid var(--tone, var(--rule-strong));
-    border-radius: 4px;
-    padding: 0 7px;
+    color: var(--tone, var(--color-muted));
+    background: var(--tone-soft, var(--color-bg));
+    border: 1px solid var(--tone-line, var(--color-border));
+    border-radius: var(--radius-sm);
+    padding: 1px 7px;
   }
-  /* 状态标签不属风险，用专色，与红色分类标签区分开 */
   .row-tag.is-alert {
-    color: var(--accent);
-    border-color: var(--accent);
-    background: transparent;
+    color: var(--color-primary);
+    border-color: var(--primary-line);
+    background: var(--primary-soft);
   }
   .row-score {
     margin-left: auto;
-    font-family: var(--mono);
-    font-size: 0.74rem;
-    color: var(--ink-3);
+    font-size: 0.7rem;
+    color: var(--color-muted);
   }
   .row-desc {
-    color: var(--ink-3);
+    color: var(--color-muted);
     font-size: 0.82rem;
-    margin: 6px 0 0 36px;
+    margin: 6px 0 0 38px;
   }
   .row-verdict {
-    color: var(--ink);
+    color: var(--color-text);
     font-size: 0.92rem;
     line-height: 1.85;
-    margin: 8px 0 0 36px;
-    max-width: 66ch;
+    margin: 8px 0 0 38px;
+    max-width: 72ch;
   }
   .row-meta {
     display: flex;
-    gap: 14px;
+    gap: 16px;
     flex-wrap: wrap;
-    margin: 8px 0 0 36px;
-    font-family: var(--mono);
-    font-size: 0.74rem;
-    color: var(--ink-3);
+    margin: 8px 0 0 38px;
+    font-size: 0.7rem;
+    color: var(--color-muted);
   }
   .row-ev {
-    margin: 10px 0 0 36px;
+    margin: 10px 0 0 38px;
   }
   .row-ev summary {
     font-size: 0.8rem;
-    color: var(--accent);
+    color: var(--color-primary);
     cursor: pointer;
   }
   .row-ev ul {
@@ -369,43 +378,35 @@ const rowIssues = (e: RemovalEntry) => (e.issues ?? []).filter(Boolean);
   }
   .row-ev li {
     font-size: 0.83rem;
-    color: var(--ink-2);
+    color: var(--color-muted);
     line-height: 1.8;
-    padding: 7px 0 7px 14px;
-    border-left: 2px solid var(--rule);
-    margin-bottom: 7px;
+    padding: 8px 0 8px 14px;
+    border-left: 2px solid var(--line-soft);
+    margin-bottom: 8px;
   }
   .row-ev li b {
-    color: var(--ink);
+    color: var(--color-text);
     font-weight: 600;
     margin: 0 8px 0 0;
   }
   .ev-type {
     display: inline-block;
-    font-family: var(--mono);
-    font-size: 0.68rem;
-    color: var(--ink-3);
-    border: 1px solid var(--rule);
-    border-radius: 3px;
+    font-size: 0.64rem;
+    color: var(--color-muted);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-sm);
     padding: 0 5px;
     margin-right: 8px;
   }
   .row-advice {
-    margin: 10px 0 0 36px;
+    margin: 10px 0 0 38px;
     font-size: 0.82rem;
-    color: var(--ink-2);
-    background: var(--paper-2);
-    border-left: 3px solid var(--rule-strong);
-    padding: 8px 12px;
+    color: var(--color-text);
+    background: var(--color-bg);
+    border: 1px solid var(--line-soft);
+    border-left: 3px solid var(--color-warning);
+    padding: 9px 12px;
     line-height: 1.75;
-  }
-  .empty {
-    margin: 40px 0;
-    padding: 30px;
-    border: 1px dashed var(--rule);
-    text-align: center;
-    color: var(--ink-3);
-    font-size: 0.9rem;
   }
 
   @media (max-width: 640px) {

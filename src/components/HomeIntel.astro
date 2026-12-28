@@ -1,0 +1,304 @@
+---
+/**
+ * 首页情报中心：全部数值/图表/雷达/时间线均来自 intelOverview() 对真实 _data 的构建期聚合。
+ */
+import TrendChart from './TrendChart.astro';
+import RadarScope from './RadarScope.astro';
+import { intelOverview } from '../lib/intel';
+import { num } from '../lib/format';
+
+const base = import.meta.env.BASE_URL;
+const o = intelOverview();
+const pad = (n: number, len = 3) => String(n).padStart(len, '0');
+
+const slugOf = (fullName: string) => fullName.replace('/', '__');
+const gainOf = (it: { starGain?: number | null }) =>
+  typeof it.starGain === 'number' && it.starGain > 0 ? it.starGain : null;
+
+const maxRank = Math.max(
+  1,
+  ...o.ranking.map((it) => (gainOf(it) ? gainOf(it)! : Math.round(it.heat || 0)))
+);
+
+const KIND: Record<string, string> = {
+  edition: 'EDITION',
+  new: 'NEW',
+  hot: 'TREND',
+  alert: 'ALERT',
+};
+---
+
+<article class="intel-home">
+  <header class="intel-hero" aria-labelledby="home-title">
+    <div class="hero-copy">
+      <p class="hero-code">
+        <i class="live-dot" aria-hidden="true"></i>
+        <span>OSRADAR // OPEN SOURCE INTELLIGENCE CENTER</span>
+      </p>
+      <h1 id="home-title" class="hero-title">
+        <span class="hero-en">OPEN SOURCE<br />INTELLIGENCE</span>
+        <span class="hero-cn">开源生态情报中心</span>
+      </h1>
+      <p class="hero-lede">持续监测开源生态，发现技术趋势，追踪值得关注的项目。</p>
+      <p class="hero-tagline">DISCOVER <i>·</i> MONITOR <i>·</i> ANALYZE <i>·</i> TRACK</p>
+      <dl class="hero-coords">
+        <div><dt>EDITION</dt><dd class="mono">{pad(o.editions)}</dd></div>
+        <div><dt>LAST SYNC</dt><dd class="mono">{o.latestDate}</dd></div>
+        <div><dt>TRACKED</dt><dd class="mono">{num(o.tracked)}</dd></div>
+        <div>
+          <dt>STATUS</dt>
+          <dd class="is-ok"><i class="status-dot" aria-hidden="true"></i>ONLINE</dd>
+        </div>
+      </dl>
+      <div class="hero-actions">
+        <a class="hud-btn is-primary" href="#today">查看今日情报 <span aria-hidden="true">↓</span></a>
+        <a class="hud-btn" href={`${base}stats/`}>趋势监测 <span aria-hidden="true">→</span></a>
+        <a class="hud-btn" href={`${base}projects/`}>项目档案 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="hero-scope panel">
+      <div class="scope-head">
+        <span><b>SIGNAL MAP</b> / 今日方向分布</span>
+        <span class="live"><i class="status-dot" aria-hidden="true"></i>LIVE</span>
+      </div>
+      <RadarScope categories={o.categoriesToday} label="今日方向分布" />
+      <div class="scope-foot">
+        <span><b>{o.latest.stats.selected}</b> SIGNALS / {o.categoriesToday.length} BANDS</span>
+        <span class="mono">SCAN {o.latestDate.replaceAll('-', '.')}</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="intel-section intel-metrics" aria-labelledby="metrics-title">
+    <header class="sec-head">
+      <span class="sec-no mono" aria-hidden="true">01</span>
+      <h2 id="metrics-title">核心数据概览</h2>
+      <span class="sec-en mono" aria-hidden="true">CORE METRICS</span>
+      <span class="note mono">DATA {o.latestDate}</span>
+    </header>
+    <div class="metric-grid">
+      {
+        o.metrics.map((m) => (
+          <article class:list={['panel', 'metric-card', { 'has-link': Boolean(m.href) }]}>
+            <div class="metric-top">
+              <span class="metric-code mono">{m.code}</span>
+              <span class="metric-en mono">{m.en}</span>
+            </div>
+            <p class="metric-label">{m.label}</p>
+            <p class="metric-value mono">
+              {m.value}
+              {m.trend && (
+                <span class:list={['metric-trend', `is-${m.trend.dir}`]}>
+                  {m.trend.dir === 'up' ? '▲' : m.trend.dir === 'down' ? '▼' : '■'} {m.trend.text}
+                </span>
+              )}
+            </p>
+            <p class="metric-helper">{m.helper}</p>
+            {m.href && (
+              <a class="metric-link" href={`${base}${m.href}`} aria-label={`查看${m.label}详情`}></a>
+            )}
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="intel-section" aria-labelledby="trend-title">
+    <header class="sec-head">
+      <span class="sec-no mono" aria-hidden="true">02</span>
+      <h2 id="trend-title">趋势分析</h2>
+      <span class="sec-en mono" aria-hidden="true">TREND ANALYSIS</span>
+      <span class="note mono">自 {o.earliestDate} 起</span>
+    </header>
+
+    <div class="trend-grid">
+      <section class="panel chart-panel">
+        <header class="panel-head">
+          <span class="no mono">S-01</span>
+          <h3>每期规模趋势</h3>
+          <span class="panel-tag mono">近 {o.trend.length} 期</span>
+        </header>
+        <p class="panel-note">候选总量（左轴 · 灰绿）与入选条目（右轴 · 琥珀），按时间正序。</p>
+        <TrendChart
+          labels={o.trend.map((t) => t.label)}
+          series={[
+            {
+              name: '候选总量',
+              values: o.trend.map((t) => t.candidates),
+              tone: 'success',
+              axis: 'left',
+            },
+            {
+              name: '入选条目',
+              values: o.trend.map((t) => t.selected),
+              tone: 'primary',
+              axis: 'right',
+            },
+          ]}
+          ariaLabel={`近 ${o.trend.length} 期每期候选与入选规模趋势`}
+        />
+      </section>
+
+      <section class="panel dist-panel">
+        <header class="panel-head">
+          <span class="no mono">S-02</span>
+          <h3>分类分布</h3>
+          <span class="panel-tag mono">全期聚合</span>
+        </header>
+        <p class="panel-note">
+          全部 {o.editions} 期条目记录在 {o.categoryTotals.length} 个技术方向上的分布。
+        </p>
+        <div class="dist">
+          {
+            o.categoryTotals.map((c) => (
+              <div class="dist-row" title={`${c.label}：${num(c.count)} 条 · 占 ${c.share}%`}>
+                <span class="dist-key">{c.short}</span>
+                <span class="dist-track">
+                  <i style={`width:${Math.max(2, Math.round((c.count / o.categoryTotals[0].count) * 100))}%`} />
+                </span>
+                <span class="v mono">
+                  {c.count}
+                  <em>{c.share}%</em>
+                </span>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+    </div>
+
+    <section class="panel ranking-panel">
+      <header class="panel-head">
+        <span class="no mono">S-03</span>
+        <h3>增长排行</h3>
+        <span class="panel-tag mono">{o.latestDate} · TOP {o.ranking.length}</span>
+      </header>
+      <p class="panel-note">本期入选项目按真实日增星（无基线时按热度估算）排序，点击进入对应条目。</p>
+      <ol class="rank-list">
+        {
+          o.ranking.map((it, i) => {
+            const gain = gainOf(it);
+            const metric = gain ? gain : Math.round(it.heat || 0);
+            return (
+              <li>
+                <a
+                  class="rank-row"
+                  href={`${base}posts/${o.latestDate}/#repo-${slugOf(it.full_name)}`}
+                >
+                  <span class="idx mono">{pad(i + 1, 2)}</span>
+                  <span class="rank-main">
+                    <b>{it.full_name}</b>
+                    <small>{it.language || '未标注'} · 评分 {it.rating.toFixed(1)}</small>
+                  </span>
+                  <span class="rank-bar" aria-hidden="true">
+                    <i style={`width:${Math.max(4, Math.round((metric / maxRank) * 100))}%`} />
+                  </span>
+                  <span class="val mono">{gain ? `+${num(gain)}` : `≈ ${num(metric)}`}</span>
+                  <span class="rank-stars mono">{num(it.stars)} ★</span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ol>
+    </section>
+  </section>
+
+  <section class="intel-section" id="hot" aria-labelledby="hot-title">
+    <header class="sec-head">
+      <span class="sec-no mono" aria-hidden="true">03</span>
+      <h2 id="hot-title">热门项目</h2>
+      <span class="sec-en mono" aria-hidden="true">HOT PROJECTS</span>
+      <span class="note mono">{o.latestDate} · TOP {o.hot.length}</span>
+    </header>
+
+    <div class="hot-grid">
+      {
+        o.hot.map((it, i) => {
+          const slug = slugOf(it.full_name);
+          const gain = gainOf(it);
+          const blurb = it.summary_zh || it.highlight_zh || it.description || '暂无简介';
+          return (
+            <article class="hot-card panel">
+              <header class="hot-top">
+                <span class="hot-rank mono">#{pad(i + 1, 2)}</span>
+                <span class="hot-lang mono">{it.language || '未标注'}</span>
+                <span class="hot-rating mono">{it.rating.toFixed(1)} / 5</span>
+              </header>
+              <h3 class="hot-name">
+                <a href={`${base}projects/repo/${slug}/`}>
+                  {it.owner}<span>/</span>
+                  <b>{it.name}</b>
+                </a>
+              </h3>
+              <p class="hot-desc">{blurb}</p>
+              {(it.topics ?? []).length > 0 && (
+                <ul class="hot-topics">
+                  {it.topics!.slice(0, 4).map((t) => (
+                    <li>{t}</li>
+                  ))}
+                </ul>
+              )}
+              <footer class="hot-foot">
+                <div class="hot-metrics mono">
+                  <span><b>{num(it.stars)}</b> ★</span>
+                  {gain ? (
+                    <span class="is-up">+{num(gain)} / 日</span>
+                  ) : (
+                    <span>≈ {num(Math.round(it.heat))} / 天</span>
+                  )}
+                  {it.forks ? <span>{num(it.forks)} forks</span> : null}
+                </div>
+                <div class="hot-links">
+                  <a class="hot-file" href={`${base}projects/repo/${slug}/`}>项目档案 <span aria-hidden="true">→</span></a>
+                  <a href={it.url} target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </footer>
+            </article>
+          );
+        })
+      }
+    </div>
+  </section>
+
+  <section class="intel-section" id="timeline" aria-labelledby="timeline-title">
+    <header class="sec-head">
+      <span class="sec-no mono" aria-hidden="true">04</span>
+      <h2 id="timeline-title">情报时间线</h2>
+      <span class="sec-en mono" aria-hidden="true">INTELLIGENCE TIMELINE</span>
+      <span class="note mono">最近 {o.timeline.length} 期真实事件</span>
+    </header>
+
+    <ol class="timeline">
+      {
+        o.timeline.map((day) => (
+          <li class="tl-day">
+            <div class="tl-date">
+              <time datetime={day.date}>{day.date}</time>
+              <span class="mono">EDITION {pad(day.no)}</span>
+            </div>
+            <ul class="tl-events">
+              {day.events.map((ev) => (
+                <li class={`tl-event is-${ev.kind}`}>
+                  <span class="tl-kind mono">{KIND[ev.kind] ?? ev.kind}</span>
+                  <span class="tl-text">
+                    {ev.href ? (
+                      <a href={`${base}${ev.href}`}>{ev.text}</a>
+                    ) : (
+                      <b>{ev.text}</b>
+                    )}
+                    <small>{ev.sub}</small>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))
+      }
+    </ol>
+    <p class="section-foot">
+      <a class="hud-btn" href={`${base}archive/`}>查看全部 {o.editions} 期情报档案 <span aria-hidden="true">→</span></a>
+    </p>
+  </section>
+</article>

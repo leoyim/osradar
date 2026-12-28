@@ -31,11 +31,11 @@ const langs = langStats();
 const totals = catalogTotals();
 const isLang = Boolean(langName);
 
-const kicker = isLang ? '语言' : '全部项目';
-const heading = isLang ? langName : '项目索引';
+const kicker = isLang ? `LANGUAGE CHANNEL // ${langName}` : 'PROJECT ARCHIVE // 项目档案';
+const heading = isLang ? langName : '项目档案';
 const lede = isLang
-  ? `${langName} 项目共 ${total} 条，按最近上榜排序。同一仓库多次上榜只占一行，数据取最近一次出现的记录。点任意一行回到该仓库所在的那一期。`
-  : `把 ${totals.issues} 期日报里出现过的仓库摊平成一份目录，按最近上榜排序。同一仓库多次上榜只占一行，数据取最近一次出现的记录。可按语言收窄范围、按关键字即时检索与排序。`;
+  ? `${langName} 项目共 ${total} 条，按最近上榜排序。同一仓库多次上榜只占一行，数据取最近一次出现的记录。点任意一行回到该仓库所在的那一期，或进入项目档案查看完整画像。`
+  : `把 ${totals.issues} 期情报里出现过的仓库摊平成一份档案目录，按最近上榜排序。同一仓库多次上榜只占一行，数据取最近一次出现的记录。可按语言收窄范围、按关键字即时检索与排序，点「档案」查看单个项目的完整画像。`;
 
 const start = total === 0 ? 0 : (page - 1) * PAGE_SIZE + 1;
 const end = Math.min(total, start + items.length - 1);
@@ -43,16 +43,16 @@ const end = Math.min(total, start + items.length - 1);
 
 <header class="cover">
   <div class="cover-main">
-    <p class="cover-kicker">{kicker}</p>
+    <p class="cover-kicker"><i class="live-dot" aria-hidden="true"></i>{kicker}</p>
     <h1>{heading}</h1>
     <p class="cover-lede">{lede}</p>
   </div>
   <aside class="cover-meta">
     <dl>
-      <div><dt>条目</dt><dd>{total}</dd></div>
-      <div><dt>语言</dt><dd>{langs.length}</dd></div>
-      <div><dt>期次</dt><dd>{totals.issues}</dd></div>
-      <div><dt>起于</dt><dd>{totals.earliest.slice(5)}</dd></div>
+      <div><dt>条目 / REPOS</dt><dd class="mono">{total}</dd></div>
+      <div><dt>语言 / LANGS</dt><dd class="mono">{langs.length}</dd></div>
+      <div><dt>期次 / EDITIONS</dt><dd class="mono">{totals.issues}</dd></div>
+      <div><dt>起于 / SINCE</dt><dd class="mono">{totals.earliest.slice(5)}</dd></div>
     </dl>
   </aside>
 </header>
@@ -61,6 +61,7 @@ const end = Math.min(total, start + items.length - 1);
   {
     searchable && (
       <div class="filter-row proj-search-row">
+        <span class="filter-label mono">QUERY / 检索</span>
         <div class="proj-search">
           <svg viewBox="0 0 18 18" width="14" height="14" aria-hidden="true" focusable="false">
             <circle cx="7.3" cy="7.3" r="4.8" fill="none" stroke="currentColor" stroke-width="1.4" />
@@ -69,7 +70,7 @@ const end = Math.min(total, start + items.length - 1);
           <input
             type="search"
             data-proj-search
-            placeholder="搜索仓库、作者或描述..."
+            placeholder="搜索仓库、作者、描述、语言或话题…"
             aria-label="搜索项目"
             autocomplete="off"
             spellcheck="false"
@@ -81,8 +82,9 @@ const end = Math.min(total, start + items.length - 1);
       </div>
     )
   }
-  <div class="filter-row">
-    <div class="filter-chips">
+      <div class="filter-row">
+        <span class="filter-label mono">LANG / 语言筛选</span>
+        <div class="filter-chips">
       <a class="chip" href={allHref} aria-pressed={activeLang === null ? 'true' : 'false'}>
         全部 <span class="n">{totals.projects}</span>
       </a>
@@ -114,7 +116,16 @@ const end = Math.min(total, start + items.length - 1);
 </div>
 
 <div class="proj-list" data-proj-list>
-  {items.map((p, i) => <ProjectRow project={p} base={base} startHidden={searchable && i >= PAGE_SIZE} />)}
+  {
+    items.map((p, i) => (
+      <ProjectRow
+        project={p}
+        base={base}
+        number={(page - 1) * PAGE_SIZE + i + 1}
+        startHidden={searchable && i >= PAGE_SIZE}
+      />
+    ))
+  }
 </div>
 
 {

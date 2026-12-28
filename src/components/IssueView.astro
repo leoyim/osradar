@@ -1,6 +1,7 @@
 ---
 import RepoRow from './RepoRow.astro';
 import ReaderDialog from './ReaderDialog.astro';
+import RadarScope from './RadarScope.astro';
 import { seriesFor, displayDate, weekdayOf, neighborsOf } from '../lib/load';
 import { almanacOf, jieQiLine } from '../lib/almanac';
 import { interpretationOf, observationOf } from '../lib/interpretations';
@@ -11,14 +12,13 @@ interface Props {
   issue: Issue;
   issueNo: number;
   latest?: boolean;
+  /** 首页复用最新一期时使用紧凑版期次头（品牌首屏由 HomeIntel 承担） */
+  compact?: boolean;
 }
 
-const { issue, issueNo, latest = false } = Astro.props;
+const { issue, issueNo, latest = false, compact = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const { prev, next } = neighborsOf(issue.date);
-
-/** 章次用汉字数字：一 二 三。超过十期时退化为阿拉伯数字，不做花活 */
-const CN_NO = ['一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
 
 /** 站点自持角色展示名，仅用报告里出现过的角色键，避免与上游配置耦合。
  *  上游 roleScores 里带有 all:100（"不筛选"），这里排除，否则会多出一个空按钮。 */
@@ -64,26 +64,13 @@ const baselineNote =
 const wireItems = [...issue.categories.flatMap((c) => c.items)]
   .sort((a, b) => (b.starGain ?? 0) - (a.starGain ?? 0) || b.stars - a.stars)
   .slice(0, 8);
-/* 雷达光点：六个方向按固定坐标落位，count 为真实入选数 */
-const BLIP_POS: Array<[number, number, string]> = [
-  [31, 25, 'hot'],
-  [67, 21, 'left'],
-  [72, 53, 'left'],
-  [48, 76, ''],
-  [23, 61, ''],
-  [39, 44, ''],
-  [62, 80, 'left'],
-  [14, 42, ''],
-];
-const blips = issue.categories
-  .map((c, i) => ({
-    label: c.short ?? c.label,
-    count: c.items.length,
-    x: BLIP_POS[i % BLIP_POS.length][0],
-    y: BLIP_POS[i % BLIP_POS.length][1],
-    cls: BLIP_POS[i % BLIP_POS.length][2],
-  }))
-  .slice(0, BLIP_POS.length);
+/* 雷达光点：分类与数量全部来自真实数据，由 RadarScope 计算极坐标点位 */
+const radarCategories = issue.categories.map((c) => ({
+  id: c.id,
+  label: c.label,
+  short: c.short || c.label,
+  count: c.items.length,
+}));
 /* 观象台：农历拆月 / 日，方向分布条的百分比上限 */
 const lunarParts = almanac.lunarDate.split('月');
 const lunarMonth = `${lunarParts[0]}月`;
@@ -95,7 +82,7 @@ const dateShort = issue.date.slice(5).replace('-', '.');
 
 <article class="issue">
   <div class="wire" aria-label="今日电讯">
-    <span class="wire-label">电讯</span>
+    <span class="wire-label mono">今日电讯</span>
     <div class="wire-track">
       <div class="wire-set">
         {wireItems.map((it) => (
@@ -126,71 +113,101 @@ const dateShort = issue.date.slice(5).replace('-', '.');
     </div>
   </div>
 
-  <header class="front" aria-labelledby="cover-title">
-    <div class="fc-rail" aria-label="期号与日期">
-      <div class="rail-bottom">
-        <div class="rail-block">
-          <span>ISSUE</span>
-          <strong>{issueNoPad}</strong>
-          <small>
-            {almanac.ganzhiYear}年 · {almanac.lunarDate}
-          </small>
+  {
+    compact ? (
+      <header class="today-head" id="today">
+        <div class="today-main">
+          <p class="kicker">
+            <span class="seal-chip" aria-hidden="true">今日</span>
+            <span class="mono">TODAY'S INTELLIGENCE · 第 {issueNoPad} 期</span>
+          </p>
+          <h2>
+            <time datetime={issue.date}>{displayDate(issue.date)}</time>
+            <small class="mono">{issue.date} / {weekdayOf(issue.date)}</small>
+          </h2>
+          <p class="dek">
+            从 {issue.stats.candidates} 个候选仓库中按四项指标加权，每个方向上限 {perCat}
+            个{uneven ? `（${shortCats.map((c) => `${c.label} ${c.items.length} 个`).join('、')}候选不足）` : ''}，共 {total} 个项目，附中文精读摘要。
+          </p>
         </div>
-        <div class="rail-block">
-          <span>DATE</span>
-          <strong>{dateShort}</strong>
-          <small>
-            {issue.date} / {weekdayOf(issue.date)}
-          </small>
+        <div class="today-side">
+          <div class="hero-stats" aria-label="本期数据">
+            <div class="stat"><b>{issue.stats.candidates}</b><span>候选</span></div>
+            <div class="stat"><b>{total}</b><span>入选</span></div>
+            <div class="stat"><b>{issue.categories.length}</b><span>覆盖方向</span></div>
+            <div class="stat"><b>{issue.stats.suppressedByHistory}</b><span>去重拦截</span></div>
+          </div>
+          <div class="today-links">
+            <a class="hud-btn" href={`${base}posts/${issue.date}/`}>本期永久链接 <span aria-hidden="true">→</span></a>
+            <span class="today-baseline mono">
+              BASELINE {baselineDate} · {issue.baseline.heatBasis === 'snapshot' ? '真实日增' : '速度估算'}
+            </span>
+          </div>
         </div>
-        <div class="rail-block total">
-          <span>基线</span>
-          <strong>{baselineDate}</strong>
-          <small>对比基线</small>
+      </header>
+    ) : (
+      <header class="front" aria-labelledby="cover-title">
+        <div class="fc-rail" aria-label="期号与日期">
+          <div class="rail-bottom">
+            <div class="rail-block">
+              <span>EDITION</span>
+              <strong>{issueNoPad}</strong>
+              <small>
+                {almanac.ganzhiYear}年 · {almanac.lunarDate}
+              </small>
+            </div>
+            <div class="rail-block">
+              <span>DATE</span>
+              <strong>{dateShort}</strong>
+              <small>
+                {issue.date} / {weekdayOf(issue.date)}
+              </small>
+            </div>
+            <div class="rail-block total">
+              <span>BASELINE</span>
+              <strong>{baselineDate}</strong>
+              <small>对比基线</small>
+            </div>
+          </div>
         </div>
-      </div>
-    </div>
 
-    <div class="hero">
-      <p class="kicker">
-        <span class="seal-chip" aria-hidden="true">雷达</span>
-        <span>GitHub 热点日报 · 第 {issueNoPad} 期</span>
-      </p>
-      <h1 id="cover-title">
-        <time datetime={issue.date}>{displayDate(issue.date)}</time>
-      </h1>
-      <p class="dek">
-        从 {issue.stats.candidates} 个候选仓库中按四项指标加权，每个方向上限 {perCat}
-        个{uneven ? `（${shortCats.map((c) => `${c.label} ${c.items.length} 个`).join('、')}候选不足）` : ''}，共 {total} 个项目，附中文精读摘要。
-      </p>
-      <div class="hero-stats" aria-label="本期数据">
-        <div class="stat"><b>{issue.stats.candidates}</b><span>候选</span></div>
-        <div class="stat"><b>{total}</b><span>入选</span></div>
-        <div class="stat"><b>{issue.categories.length}</b><span>覆盖方向</span></div>
-        <div class="stat"><b>{issue.stats.suppressedByHistory}</b><span>去重拦截</span></div>
-      </div>
-    </div>
+        <div class="hero">
+          <p class="kicker">
+            <span class="seal-chip" aria-hidden="true">情报</span>
+            <span class="mono">DAILY INTELLIGENCE · 第 {issueNoPad} 期</span>
+          </p>
+          <h1 id="cover-title">
+            <time datetime={issue.date}>{displayDate(issue.date)}</time>
+          </h1>
+          <p class="dek">
+            从 {issue.stats.candidates} 个候选仓库中按四项指标加权，每个方向上限 {perCat}
+            个{uneven ? `（${shortCats.map((c) => `${c.label} ${c.items.length} 个`).join('、')}候选不足）` : ''}，共 {total} 个项目，附中文精读摘要。
+          </p>
+          <div class="hero-stats" aria-label="本期数据">
+            <div class="stat"><b>{issue.stats.candidates}</b><span>候选</span></div>
+            <div class="stat"><b>{total}</b><span>入选</span></div>
+            <div class="stat"><b>{issue.categories.length}</b><span>覆盖方向</span></div>
+            <div class="stat"><b>{issue.stats.suppressedByHistory}</b><span>去重拦截</span></div>
+          </div>
+        </div>
 
-    <div class="radar" role="img" aria-label={`今日 ${total} 条信号在 ${issue.categories.length} 个方向上的分布`}>
-      <div class="radar-top">
-        <span><b>SIGNAL MAP</b> / 今日分布</span>
-        <span class="live">LIVE</span>
-      </div>
-      <div class="scope" aria-hidden="true">
-        <div class="sweep"></div>
-        <div class="scope-center"></div>
-        {blips.map((b) => (
-          <span class:list={['blip', b.cls]} style={`left:${b.x}%;top:${b.y}%`}>
-            <b>{b.label}</b> {b.count}
-          </span>
-        ))}
-      </div>
-      <div class="radar-bottom">
-        <span><b>{total}</b> SIGNALS / {issue.categories.length} BANDS</span>
-        <span>SCAN {issue.date.replaceAll('-', ' ')}</span>
-      </div>
-    </div>
-  </header>
+        <div class="radar">
+          <div class="radar-top">
+            <span><b>SIGNAL MAP</b> / 今日分布</span>
+            <span class="live"><i class="status-dot" aria-hidden="true"></i>LIVE</span>
+          </div>
+          <RadarScope
+            categories={radarCategories}
+            label={`今日 ${total} 条信号在 ${issue.categories.length} 个方向上的分布`}
+          />
+          <div class="radar-bottom">
+            <span><b>{total}</b> SIGNALS / {issue.categories.length} BANDS</span>
+            <span class="mono">SCAN {issue.date.replaceAll('-', '.')}</span>
+          </div>
+        </div>
+      </header>
+    )
+  }
 
   <div class="controls">
     <div class="wrap">
@@ -257,9 +274,10 @@ const dateShort = issue.date.slice(5).replace('-', '.');
           <section class="cat" id={`cat-${cat.id}`} data-cat={cat.id}>
             <div class="sec-head">
               <span class="sec-no mono" aria-hidden="true">
-                {CN_NO[ci] ?? String(ci + 1)}
+                {String(ci + 1).padStart(2, '0')}
               </span>
               <h2>{cat.label}</h2>
+              <span class="sec-en mono" aria-hidden="true">BAND {String(ci + 1).padStart(2, '0')}</span>
               <span class="spacer"></span>
               <span class="note mono">
                 {cat.items.length} / 上限 {perCat}
@@ -288,9 +306,9 @@ const dateShort = issue.date.slice(5).replace('-', '.');
       }
     </div>
 
-    <aside class="aside" aria-label="观象台">
+    <aside class="aside" aria-label="读数面板">
       <section class="panel">
-        <h3>观象 · ALMANAC</h3>
+        <h3>历法读数 · ALMANAC</h3>
         <div class="almanac-top">
           <div class="lunar-day">{lunarDay}</div>
           <div class="lunar-meta">
@@ -350,6 +368,7 @@ const dateShort = issue.date.slice(5).replace('-', '.');
         <header class="cat-head rm-head">
           <span class="cat-no" aria-hidden="true">附</span>
           <h2>本期移除</h2>
+          <span class="sec-en mono" aria-hidden="true">ALERT LOG</span>
           <p class="cat-desc">
             筛查在归类之前执行，命中即不进入榜单。判定只依据可复核的公开事实，不对作者动机作推断。
           </p>
@@ -397,7 +416,7 @@ const dateShort = issue.date.slice(5).replace('-', '.');
       <section class="observation" id="observation">
         <div class="obs-rail">
           <p class="obs-kicker">
-            编者按<i>Editor's Note</i>
+            情报简报<i>INTELLIGENCE BRIEF</i>
           </p>
           <h2>本期观察</h2>
           <p class="obs-meta">

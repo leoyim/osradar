@@ -1,0 +1,103 @@
+---
+/**
+ * 情报雷达：点位完全由真实分类数据计算（角度均匀分布、半径按条目数开方缩放）。
+ * 不接收任何装饰性坐标；分类数为 0 时不渲染。
+ */
+interface Props {
+  categories: Array<{ id: string; label: string; short?: string; count: number }>;
+  label?: string;
+  showLegend?: boolean;
+}
+
+const { categories, label = '分类信号分布', showLegend = true } = Astro.props;
+const CX = 200;
+const CY = 200;
+const R = 172;
+
+const list = categories.filter((c) => c.count > 0 || categories.length > 0);
+const n = Math.max(list.length, 1);
+const max = Math.max(1, ...list.map((c) => c.count));
+
+const points = list.map((c, i) => {
+  const angle = ((-90 + (360 / n) * i) * Math.PI) / 180;
+  const cos = Math.cos(angle);
+  const sin = Math.sin(angle);
+  const r = list.length === 1 ? 96 : 54 + Math.sqrt(c.count / max) * 78;
+  const x = CX + cos * r;
+  const y = CY + sin * r;
+  const anchor = cos > 0.2 ? 'start' : cos < -0.2 ? 'end' : 'middle';
+  const lx = cos > 0.2 ? 10 : cos < -0.2 ? -10 : 0;
+  const ly = Math.abs(cos) <= 0.2 ? (sin >= 0 ? 17 : -10) : 4;
+  return {
+    id: c.id,
+    label: c.short || c.label,
+    count: c.count,
+    x: Number(x.toFixed(1)),
+    y: Number(y.toFixed(1)),
+    anchor,
+    lx,
+    ly,
+  };
+});
+
+const ticks = Array.from({ length: 36 }, (_, i) => {
+  const a = (i * 10 * Math.PI) / 180;
+  const r1 = R - (i % 9 === 0 ? 10 : 5);
+  return {
+    x1: Number((CX + Math.cos(a) * r1).toFixed(1)),
+    y1: Number((CY + Math.sin(a) * r1).toFixed(1)),
+    x2: Number((CX + Math.cos(a) * R).toFixed(1)),
+    y2: Number((CY + Math.sin(a) * R).toFixed(1)),
+  };
+});
+
+const sweepEdgeX = Number((CX + R * Math.sin(Math.PI / 4)).toFixed(1));
+const sweepEdgeY = Number((CY - R * Math.cos(Math.PI / 4)).toFixed(1));
+const summary = `${label}：${list.map((c) => `${c.short || c.label} ${c.count}`).join('，')}`;
+---
+
+{
+  list.length > 0 && (
+    <div class="radar-scope">
+      <svg class="radar-svg" viewBox="0 0 400 400" role="img" aria-label={summary}>
+        <g class="scope-reticle" aria-hidden="true">
+          <circle cx={CX} cy={CY} r={R} class="scope-ring" />
+          <circle cx={CX} cy={CY} r={R * 0.66} class="scope-ring is-soft" />
+          <circle cx={CX} cy={CY} r={R * 0.33} class="scope-ring is-soft" />
+          <line x1={CX - R} y1={CY} x2={CX + R} y2={CY} class="scope-axis" />
+          <line x1={CX} y1={CY - R} x2={CX} y2={CY + R} class="scope-axis" />
+          <line x1={CX - R * 0.707} y1={CY - R * 0.707} x2={CX + R * 0.707} y2={CY + R * 0.707} class="scope-axis is-soft" />
+          <line x1={CX - R * 0.707} y1={CY + R * 0.707} x2={CX + R * 0.707} y2={CY - R * 0.707} class="scope-axis is-soft" />
+          {ticks.map((t) => (
+            <line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} class="scope-tick" />
+          ))}
+        </g>
+        <g class="scope-rotor" aria-hidden="true">
+          <path d={`M${CX} ${CY} L${CX} ${CY - R} A${R} ${R} 0 0 1 ${sweepEdgeX} ${sweepEdgeY} Z`} class="scope-sweep" />
+          <line x1={CX} y1={CY} x2={CX} y2={CY - R} class="scope-needle" />
+        </g>
+        <circle cx={CX} cy={CY} r="2.4" class="scope-core" aria-hidden="true" />
+        {points.map((p) => (
+          <g class="scope-blip" transform={`translate(${p.x} ${p.y})`}>
+            <circle r="9" class="blip-pulse" aria-hidden="true" />
+            <circle r="3.4" class="blip-dot" aria-hidden="true" />
+            <text x={p.lx} y={p.ly} text-anchor={p.anchor} class="blip-label">
+              {p.label} <tspan>{p.count}</tspan>
+            </text>
+          </g>
+        ))}
+      </svg>
+      {showLegend && (
+        <ul class="radar-legend" aria-label="分类读数">
+          {list.map((c) => (
+            <li>
+              <i class="legend-dot" aria-hidden="true" />
+              <span>{c.short || c.label}</span>
+              <b>{c.count}</b>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}

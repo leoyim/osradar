@@ -19,7 +19,7 @@ const slug = item.full_name.replace('/', '__');
 <dialog class="reader" id={`read-${slug}`} aria-labelledby={`read-${slug}-title`}>
   <div class="sheet">
     <div class="reader-head">
-      <span class="reader-kicker">详细解读</span>
+      <span class="reader-kicker mono">详细解读 / ANALYST NOTE</span>
       <h2 class="reader-title mono" id={`read-${slug}-title`}>{item.full_name}</h2>
       <a class="reader-close" href={`#repo-${slug}`} data-read-close aria-label="关闭详细解读">×</a>
     </div>

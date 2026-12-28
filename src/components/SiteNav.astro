@@ -1,87 +1,97 @@
 ﻿---
-import { PALETTES } from '../lib/palettes';
+import { listDates } from '../lib/load';
 
 const base = import.meta.env.BASE_URL;
 const path = Astro.url.pathname;
+const dates = listDates();
+const latest = dates[0];
+const editionNo = String(dates.length).padStart(3, '0');
+const repoUrl = 'https://github.com/leoyim/github-opensource-radar';
 
-/* short 是窄屏的一字牌：与书眉控件同一副尺寸，七枚并排仍放得下 */
 const links = [
   {
     href: base,
-    label: '最新一期',
-    short: '新',
+    code: '01',
+    label: '情报中心',
+    en: 'INTEL',
     match: (p: string) => p === base || p === `${base}index.html`,
   },
-  { href: `${base}archive/`, label: '归档', short: '档', match: (p: string) => p.startsWith(`${base}archive`) },
-  { href: `${base}projects/`, label: '项目索引', short: '索', match: (p: string) => p.startsWith(`${base}projects`) },
-  { href: `${base}stats/`, label: '长期观察', short: '察', match: (p: string) => p.startsWith(`${base}stats`) },
-  { href: `${base}removed/`, label: '风险提示', short: '险', match: (p: string) => p.startsWith(`${base}removed`) },
+  { href: `${base}archive/`, code: '02', label: '情报档案', en: 'ARCHIVE', match: (p: string) => p.startsWith(`${base}archive`) },
+  { href: `${base}projects/`, code: '03', label: '项目档案', en: 'DOSSIER', match: (p: string) => p.startsWith(`${base}projects`) },
+  { href: `${base}stats/`, code: '04', label: '趋势监测', en: 'TRENDS', match: (p: string) => p.startsWith(`${base}stats`) },
+  { href: `${base}removed/`, code: '05', label: '风险提示', en: 'RISK', match: (p: string) => p.startsWith(`${base}removed`) },
 ];
 ---
 
 <header class="nav">
   <div class="nav-inner">
-    <a class="brand" href={base}>
-      <!-- 外圈显示整页阅读进度：状态指示，不是动画，减弱动效时依然成立 -->
-      <svg class="brand-mark" width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-        <circle class="ring-track" cx="10" cy="10" r="8.2" stroke="currentColor" stroke-width="1.2" />
+    <a class="brand" href={base} aria-label="OSRADAR 开源生态情报中心 · 返回首页">
+      <!-- 外圈随整页滚动显示阅读进度：状态指示，不是装饰动画 -->
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle class="ring-track" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.3" />
         <circle
           class="ring-progress"
-          cx="10"
-          cy="10"
-          r="8.2"
+          cx="12"
+          cy="12"
+          r="10"
           pathLength="100"
           stroke="currentColor"
-          stroke-width="1.2"
-          stroke-linecap="butt"></circle>
-        <circle cx="10" cy="10" r="4.6" stroke="currentColor" stroke-width="1" opacity=".45" />
-        <circle cx="10" cy="10" r="1.3" fill="currentColor" />
-        <path d="M10 10 L16.4 4.4" stroke="currentColor" stroke-width="1" />
+          stroke-width="1.5"></circle>
+        <circle cx="12" cy="12" r="5.4" stroke="currentColor" stroke-width="1" opacity=".4" />
+        <path d="M12 12 L19.5 4.5" stroke="currentColor" stroke-width="1.2" />
+        <circle cx="12" cy="12" r="1.6" fill="currentColor" />
       </svg>
-      <span>开源雷达</span>
-      <span class="brand-sub">OpenSource Radar</span>
+      <span class="brand-text">
+        <b class="brand-name">OSRADAR</b>
+        <span class="brand-sub">OPEN SOURCE INTELLIGENCE CENTER</span>
+      </span>
     </a>
-    <nav class="nav-links">
+
+    <nav class="nav-links" aria-label="主导航">
       {
         links.map((l) => (
-          <a href={l.href} aria-current={l.match(path) ? 'page' : undefined} aria-label={l.label}>
+          <a
+            href={l.href}
+            aria-current={l.match(path) ? 'page' : undefined}
+            aria-label={l.label}
+          >
+            <span class="nav-code" aria-hidden="true">{l.code}</span>
             <span class="nav-label">{l.label}</span>
-            <span class="nav-short" aria-hidden="true">{l.short}</span>
+            <span class="nav-en" aria-hidden="true">{l.en}</span>
           </a>
         ))
       }
-      <!-- 配色下拉：自绘 listbox，每行整行铺各自色板色，当前项盖「当前」章 -->
-      <div class="palette-select" data-palette-picker>
-        <button
-          type="button"
-          class="palette-trigger"
-          data-palette-trigger
-          aria-haspopup="listbox"
-          aria-expanded="false"
-          aria-label="选择中国风配色"
-        >
-          <span class="palette-dot" data-palette-dot aria-hidden="true"></span>
-          <span data-palette-name>青瓷雅韵</span>
-          <span class="palette-caret" aria-hidden="true"></span>
-        </button>
-        <ul class="palette-menu" role="listbox" data-palette-menu aria-label="中国风配色" hidden>
-          {
-            PALETTES.map((p) => (
-              <li
-                role="option"
-                aria-selected={p.id === 'celadon' ? 'true' : 'false'}
-                data-palette-option={p.id}
-                tabindex="-1"
-                style={`--sw:${p.swatch};`}
-              >
-                {p.name}
-              </li>
-            ))
-          }
-        </ul>
-      </div>
-      <!-- 墨印：日 / 月表示「点了会到的那一段时间」 -->
-      <button class="seal-btn" data-theme-toggle aria-label="切换到夜读" title="昼夜">月</button>
     </nav>
+
+    <div class="nav-actions">
+      <a class="nav-search" href={`${base}projects/`} data-search-open aria-label="全局搜索：检索开源情报">
+        <svg viewBox="0 0 18 18" width="15" height="15" aria-hidden="true" focusable="false">
+          <circle cx="7.4" cy="7.4" r="4.7" fill="none" stroke="currentColor" stroke-width="1.4" />
+          <path d="M11 11 L15.6 15.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+        </svg>
+        <span class="nav-search-text">搜索情报</span>
+        <kbd aria-hidden="true">/</kbd>
+      </a>
+      <span class="nav-status" title={`数据更新至 ${latest} · 第 ${editionNo} 期`}>
+        <i class="status-dot" aria-hidden="true"></i>
+        <span class="status-text">ONLINE</span>
+        <span class="status-date mono">{latest.slice(5).replace('-', '.')}</span>
+      </span>
+      <a
+        class="nav-repo"
+        href={repoUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="站点源码仓库（GitHub）"
+        title="站点源码仓库"
+      >
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            d="M8 0.4a7.6 7.6 0 0 0-2.4 14.8c.38.07.52-.16.52-.37v-1.3c-2.12.46-2.57-1.02-2.57-1.02-.35-.88-.85-1.12-.85-1.12-.69-.47.05-.46.05-.46.76.05 1.17.79 1.17.79.68 1.16 1.78.83 2.22.63.07-.49.27-.83.48-1.02-1.69-.19-3.47-.85-3.47-3.76 0-.83.3-1.51.79-2.04-.08-.19-.34-.97.07-2.01 0 0 .64-.2 2.09.78a7.2 7.2 0 0 1 3.8 0c1.45-.98 2.09-.78 2.09-.78.42 1.04.15 1.82.08 2.01.49.53.79 1.21.79 2.04 0 2.92-1.78 3.57-3.48 3.76.27.24.52.7.52 1.41v2.09c0 .2.14.44.52.37A7.6 7.6 0 0 0 8 .4Z"
+          />
+        </svg>
+      </a>
+    </div>
   </div>
 </header>

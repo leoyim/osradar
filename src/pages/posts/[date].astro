@@ -15,8 +15,8 @@ const { issue, issueNo } = Astro.props;
 ---
 
 <Base
-  title={`${issue.date} · 开源雷达`}
-  description={`${issue.date} 的 GitHub 热点日报：${issue.stats.selected} 个入选项目，${issue.categories.length} 个方向，附中文精读摘要。`}
+  title={`${issue.date} · 第 ${issueNo} 期 · OSRADAR 开源生态情报中心`}
+  description={`${issue.date} 的开源生态情报日报：${issue.stats.selected} 个入选项目，${issue.categories.length} 个技术方向，附中文精读摘要与趋势。`}
 >
   <IssueView issue={issue} issueNo={issueNo} />
 </Base>

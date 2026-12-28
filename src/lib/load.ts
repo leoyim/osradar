@@ -86,8 +86,11 @@ export function loadIssue(date: string): Issue {
   return issue;
 }
 
+let allIssuesCache: Issue[] | null = null;
+
 export function loadAllIssues(): Issue[] {
-  return listDates().map(loadIssue);
+  if (!allIssuesCache) allIssuesCache = listDates().map(loadIssue);
+  return allIssuesCache;
 }
 
 export function loadSeries(slug: string): SeriesPoint[] {

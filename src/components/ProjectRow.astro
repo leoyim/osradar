@@ -1,6 +1,6 @@
 ---
 /**
- * 项目索引里的一行：排名 / 头像 / 名称简介 / 语言 / 星标与涨星 / 评分 / 期次。
+ * 项目档案库里的一行：排名 / 头像 / 名称简介 / 语言 / 星标与涨星 / 评分 / 期次 / 档案入口。
  * 语言、涨星、评分各自成列，便于横向比对；data-* 供搜索与三维排序使用。
  */
 import { avatarOf } from '../lib/load';
@@ -10,11 +10,13 @@ import type { Project } from '../lib/projects';
 interface Props {
   project: Project;
   base: string;
+  /** 目录序号（全站累计），缺省回退期内排名 */
+  number?: number;
   /** 索引页搜索模式：第 PAGE_SIZE 条之后先隐藏，交给前端过滤 */
   startHidden?: boolean;
 }
 
-const { project: p, base, startHidden = false } = Astro.props;
+const { project: p, base, number, startHidden = false } = Astro.props;
 const avatar = avatarOf(p.owner);
 const slug = p.full_name.replace('/', '__');
 const href = `${base}posts/${p.date}/#repo-${slug}`;
@@ -35,10 +37,9 @@ const haystack = [
   .toLowerCase();
 ---
 
-<a
+<article
   class="proj"
   id={`proj-${slug}`}
-  href={href}
   data-search={haystack}
   data-rating={p.rating}
   data-stars={p.stars}
@@ -46,7 +47,7 @@ const haystack = [
   data-date={p.date}
   hidden={startHidden || undefined}
 >
-  <span class="proj-no">{String(p.rank).padStart(2, '0')}</span>
+  <span class="proj-no mono">{String(number ?? p.rank).padStart(3, '0')}</span>
 
   <span class="proj-mark">
     <span>{p.owner.slice(0, 1)}</span>
@@ -55,8 +56,8 @@ const haystack = [
         <img
           src={avatar}
           alt=""
-          width="68"
-          height="68"
+          width="52"
+          height="52"
           loading="lazy"
           decoding="async"
           referrerpolicy="no-referrer"
@@ -66,7 +67,7 @@ const haystack = [
     }
   </span>
 
-  <span class="proj-body">
+  <a class="proj-main" href={href}>
     <span class="proj-line">
       <span class="proj-name">
         <span class="proj-owner">{p.owner} /</span>
@@ -74,12 +75,12 @@ const haystack = [
       </span>
     </span>
     {blurb && <span class="proj-zh">{blurb}</span>}
-  </span>
+  </a>
 
   <span class="proj-metrics">
-    <span class="proj-lang">{p.language || '未标注'}</span>
+    <span class="proj-lang mono">{p.language || '未标注'}</span>
 
-    <span class="proj-nums">
+    <span class="proj-nums mono">
       <b>{num(p.stars)}</b>
       {
         gain ? (
@@ -90,11 +91,15 @@ const haystack = [
       }
     </span>
 
-    <span class="proj-score">{p.rating.toFixed(1)}</span>
+    <span class="proj-score mono">{p.rating.toFixed(1)}</span>
 
-    <span class="proj-tail">
+    <span class="proj-tail mono">
       <span>{day}</span>
       {p.times > 1 && <span class="proj-times">×{p.times}</span>}
     </span>
+
+    <a class="proj-file" href={`${base}projects/repo/${slug}/`} aria-label={`查看 ${p.full_name} 的项目档案`}>
+      档案 <span aria-hidden="true">→</span>
+    </a>
   </span>
-</a>
+</article>

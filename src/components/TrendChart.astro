@@ -1,0 +1,331 @@
+---
+/**
+ * 可交互趋势图（构建期 SVG + 原生脚本 hover/键盘读数）。
+ * 支持左右双轴，独立归一各轴；不使用任何图表库。
+ */
+interface ChartSeries {
+  name: string;
+  values: number[];
+  tone?: 'primary' | 'success' | 'danger' | 'muted';
+  axis?: 'left' | 'right';
+}
+
+interface Props {
+  labels: string[];
+  series: ChartSeries[];
+  height?: number;
+  ariaLabel?: string;
+}
+
+const { labels, series, height = 240, ariaLabel } = Astro.props;
+
+const W = 760;
+const H = height;
+const hasRight = series.some((s) => s.axis === 'right');
+const M = { l: 48, r: hasRight ? 46 : 16, t: 18, b: 30 };
+const plotW = W - M.l - M.r;
+const plotH = H - M.t - M.b;
+const n = labels.length;
+
+/** 取整到「可读刻度」：5 等分网格，刻度步长落在 1/2/2.5/5/10 × 10^n */
+const niceStep = (raw: number): number => {
+  if (!Number.isFinite(raw) || raw <= 0) return 1;
+  const p = Math.pow(10, Math.floor(Math.log10(raw)));
+  const f = raw / p;
+  const cands = raw < 10 ? [1, 2, 3, 4, 5, 10] : [1, 2, 2.5, 5, 10];
+  let m = cands[cands.length - 1];
+  for (const c of cands) {
+    if (f <= c) {
+      m = c;
+      break;
+    }
+  }
+  const step = m * p;
+  return step < 1 ? 1 : step;
+};
+
+const maxOf = (axis: 'left' | 'right'): number => {
+  const vals = series
+    .filter((s) => (s.axis || 'left') === axis)
+    .flatMap((s) => s.values);
+  const raw = vals.length ? Math.max(...vals, 0) : 0;
+  if (raw <= 0) return 1;
+  return niceStep(raw / 5) * 5;
+};
+
+const maxLeft = maxOf('left');
+const maxRight = hasRight ? maxOf('right') : 1;
+
+const xAt = (i: number): number =>
+  n <= 1 ? M.l + plotW / 2 : M.l + (i / (n - 1)) * plotW;
+const yAt = (v: number, axis: 'left' | 'right'): number => {
+  const max = axis === 'right' ? maxRight : maxLeft;
+  return M.t + plotH - Math.max(0, Math.min(1, v / max)) * plotH;
+};
+
+const TONES: Record<string, string> = {
+  primary: 'var(--color-primary)',
+  success: 'var(--color-success)',
+  danger: 'var(--color-danger)',
+  muted: 'var(--color-muted)',
+};
+
+const compSeries = series.map((s) => {
+  const tone = s.tone || 'primary';
+  const axis = s.axis || 'left';
+  const coords = s.values.map((v, i) => ({
+    x: Number(xAt(i).toFixed(1)),
+    y: Number(yAt(v, axis).toFixed(1)),
+  }));
+  const line = coords.map((c, i) => `${i === 0 ? 'M' : 'L'}${c.x} ${c.y}`).join(' ');
+  const base = M.t + plotH;
+  const area =
+    coords.length >= 2
+      ? `${line} L${coords[coords.length - 1].x} ${base} L${coords[0].x} ${base} Z`
+      : '';
+  return {
+    ...s,
+    tone,
+    axis,
+    color: TONES[tone] || TONES.primary,
+    coords,
+    line,
+    area,
+  };
+});
+
+const ticks = [0, 0.2, 0.4, 0.6, 0.8, 1];
+const tickY = (t: number) => M.t + plotH - t * plotH;
+const fmtTick = (v: number): string => {
+  if (v >= 1000000) return `${(v / 1000000).toFixed(v % 1000000 === 0 ? 0 : 1)}M`;
+  if (v >= 1000) return `${(v / 1000).toFixed(v % 1000 === 0 ? 0 : 1)}k`;
+  return String(Math.round(v));
+};
+
+const step = Math.max(1, Math.ceil(n / 12));
+const labelIntervals = n >= 7 ? 6 : Math.max(1, n - 1);
+const xLabelIdx =
+  n <= 1
+    ? [0]
+    : Array.from(new Set(Array.from({ length: labelIntervals + 1 }, (_, i) => Math.round((i * (n - 1)) / labelIntervals))));
+const xTickIdx = labels.map((_, i) => i).filter((i) => i % step === 0 || i === n - 1);
+
+const payload = {
+  labels,
+  xs: labels.map((_, i) => Number((xAt(i) / W).toFixed(4))),
+  series: compSeries.map((s) => ({
+    name: s.name,
+    tone: s.tone,
+    values: s.values,
+  })),
+};
+const summary =
+  ariaLabel ||
+  `趋势图：${labels.length} 个时间点，${compSeries.map((s) => `${s.name}（最新 ${s.values[s.values.length - 1] ?? '-'}）`).join('、')}`;
+---
+
+<div class="chart-wrap" data-trend-chart tabindex="0" role="group" aria-label={`${summary}；悬停或使用左右方向键查看逐点数值`}>
+  <div class="chart-scroll">
+    <svg
+      class="chart-svg"
+      viewBox={`0 0 ${W} ${H}`}
+      role="img"
+      aria-label={summary}
+      data-payload={JSON.stringify(payload)}
+      style={`min-width:${Math.min(640, W)}px`}
+    >
+      <g class="chart-grid" aria-hidden="true">
+        {
+          ticks.map((t) => (
+            <>
+              <line x1={M.l} y1={tickY(t)} x2={W - M.r} y2={tickY(t)} class:list={['chart-grid-line', { 'is-base': t === 0 }]} />
+              <text x={M.l - 8} y={tickY(t) + 3.5} text-anchor="end" class="chart-tick">
+                {fmtTick(maxLeft * t)}
+              </text>
+              {hasRight && (
+                <text x={W - M.r + 8} y={tickY(t) + 3.5} text-anchor="start" class="chart-tick">
+                  {fmtTick(maxRight * t)}
+                </text>
+              )}
+            </>
+          ))
+        }
+        {
+          xTickIdx.map((i) => (
+            <line x1={xAt(i)} y1={M.t + plotH} x2={xAt(i)} y2={M.t + plotH + 4} class="chart-grid-line" />
+          ))
+        }
+        {
+          xLabelIdx.map((i) => (
+            <text x={xAt(i)} y={H - 10} text-anchor={i === 0 ? 'start' : i === n - 1 ? 'end' : 'middle'} class="chart-tick">
+              {labels[i]}
+            </text>
+          ))
+        }
+      </g>
+      {
+        compSeries.map((s, si) => (
+          <>
+            {si === 0 && s.area && (
+              <path d={s.area} fill={s.color} opacity="0.09" aria-hidden="true" />
+            )}
+            {s.line && (
+              <path
+                d={s.line}
+                fill="none"
+                stroke={s.color}
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              />
+            )}
+            {s.coords.length === 1 && (
+              <circle cx={s.coords[0].x} cy={s.coords[0].y} r="3" fill={s.color} aria-hidden="true" />
+            )}
+            {s.coords.length > 1 && (
+              <circle
+                cx={s.coords[s.coords.length - 1].x}
+                cy={s.coords[s.coords.length - 1].y}
+                r="3"
+                fill={s.color}
+                aria-hidden="true"
+              />
+            )}
+          </>
+        ))
+      }
+      <line
+        x1={M.l}
+        y1={M.t}
+        x2={M.l}
+        y2={M.t + plotH}
+        class="chart-axis-line"
+        data-crosshair
+        opacity="0"
+        aria-hidden="true"
+      />
+    </svg>
+  </div>
+  <div class="chart-legend">
+    {
+      compSeries.map((s) => (
+        <span class="chart-legend-item">
+          <i style={`background:${s.color}`} aria-hidden="true" />
+          {s.name}
+          {s.axis === 'right' && <em>右轴</em>}
+        </span>
+      ))
+    }
+  </div>
+  <div class="chart-tip" data-chart-tip hidden></div>
+</div>
+
+<script>
+  const initCharts = () => {
+    document.querySelectorAll<HTMLElement>('[data-trend-chart]').forEach((root) => {
+      if (root.dataset.ready === '1') return;
+      root.dataset.ready = '1';
+
+      const svg = root.querySelector<SVGSVGElement>('svg.chart-svg');
+      const tip = root.querySelector<HTMLElement>('[data-chart-tip]');
+      const cross = root.querySelector<SVGLineElement>('[data-crosshair]');
+      if (!svg || !tip) return;
+
+      let data: {
+        labels: string[];
+        xs: number[];
+        series: Array<{ name: string; tone: string; values: number[] }>;
+      };
+      try {
+        data = JSON.parse(svg.dataset.payload || '{}');
+      } catch {
+        return;
+      }
+      const total = data.labels?.length || 0;
+      if (!total) return;
+
+      let active = -1;
+
+      const hide = () => {
+        tip.hidden = true;
+        cross?.setAttribute('opacity', '0');
+        active = -1;
+      };
+
+      const show = (idx: number) => {
+        const i = Math.max(0, Math.min(total - 1, idx));
+        active = i;
+        tip.replaceChildren();
+
+        const head = document.createElement('span');
+        head.className = 'tip-label';
+        head.textContent = data.labels[i];
+        tip.appendChild(head);
+
+        data.series.forEach((s) => {
+          const row = document.createElement('span');
+          row.className = 'tip-row';
+          row.dataset.tone = s.tone || 'primary';
+          const name = document.createElement('em');
+          name.textContent = s.name;
+          const val = document.createElement('b');
+          val.textContent = Number(s.values[i] ?? 0).toLocaleString('en-US');
+          row.append(name, val);
+          tip.appendChild(row);
+        });
+
+        const svgRect = svg.getBoundingClientRect();
+        const wrapRect = root.getBoundingClientRect();
+        const xInSvg = data.xs[i] * svgRect.width;
+        const svgLeftInWrap = svgRect.left - wrapRect.left;
+        const rawLeft = svgLeftInWrap + xInSvg;
+        const half = 70;
+        const minLeft = Math.min(half, wrapRect.width / 2);
+        const maxLeft = Math.max(wrapRect.width - half, wrapRect.width / 2);
+        tip.style.left = `${Math.max(minLeft, Math.min(maxLeft, rawLeft))}px`;
+        tip.hidden = false;
+
+        cross?.setAttribute('x1', String(data.xs[i] * 760));
+        cross?.setAttribute('x2', String(data.xs[i] * 760));
+        cross?.setAttribute('opacity', '1');
+      };
+
+      const idxFromClientX = (clientX: number): number => {
+        const rect = svg.getBoundingClientRect();
+        if (!rect.width) return 0;
+        const frac = (clientX - rect.left) / rect.width;
+        let best = 0;
+        let dist = Infinity;
+        data.xs.forEach((x, i) => {
+          const d = Math.abs(x - frac);
+          if (d < dist) {
+            dist = d;
+            best = i;
+          }
+        });
+        return best;
+      };
+
+      svg.addEventListener('pointermove', (e) => show(idxFromClientX(e.clientX)));
+      svg.addEventListener('pointerleave', hide);
+      svg.addEventListener('pointerdown', (e) => show(idxFromClientX(e.clientX)));
+      root.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+          e.preventDefault();
+          const base = active < 0 ? total - 1 : active;
+          show(e.key === 'ArrowRight' ? Math.min(total - 1, base + 1) : Math.max(0, base - 1));
+        } else if (e.key === 'Escape') {
+          hide();
+        }
+      });
+      root.addEventListener('focus', () => {
+        if (active < 0) show(total - 1);
+      });
+      root.addEventListener('blur', hide);
+    });
+  };
+
+  initCharts();
+  document.addEventListener('astro:page-load', initCharts);
+</script>
