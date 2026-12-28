@@ -19,8 +19,8 @@ const base = import.meta.env.BASE_URL;
 const sinceDate = listDates().at(-1) ?? '';
 
 // 反馈直达新建 issue，省去用户自己找仓库入口
-const issueNewUrl = 'https://github.com/leoyim/github-opensource-radar/issues/new';
-const repoUrl = 'https://github.com/leoyim/github-opensource-radar';
+const issueNewUrl = 'https://github.com/leoyim/osradar/issues/new';
+const repoUrl = 'https://github.com/leoyim/osradar';
 
 // 只有配置了真实站点地址才输出 canonical / og:url，避免本地构建产出占位域名
 const hasRealSite = Boolean(Astro.site) && !/example\.github\.io/.test(Astro.site!.href);

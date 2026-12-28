@@ -1,6 +1,6 @@
 # OSRadar 改版前审计（Phase 1）
 
-> 审计对象：`github-opensource-radar`（站点品牌 `OSRADAR` / `osradar.leoyim.cn`）
+> 审计对象：`leoyim/osradar`（原 `github-opensource-radar`；站点品牌 `OSRADAR` / `osradar.leoyim.cn`）
 > 审计时间：2026-12-28　数据快照：`_data/reports/2026-10-23.json` → `2026-12-25.json`（57 期）
 
 ## 1. 技术栈分析

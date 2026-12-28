@@ -179,7 +179,7 @@ npm run build      # 产出 dist/
 
 ## 部署
 
-仓库：`github-opensource-radar`（公开）。推送到 `main` 后由 GitHub Actions 构建并发布到 GitHub Pages。
+仓库：`osradar`（<https://github.com/leoyim/osradar>，公开）。推送到 `main` 后由 GitHub Actions 构建并发布到 GitHub Pages。
 
 站点地址：**https://osradar.leoyim.cn**（自定义域名，根路径部署，`base` 恒为 `/`）。
 
