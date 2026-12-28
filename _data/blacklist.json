@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-24",
+    "updated": "2026-12-28",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 161,
-    "publicCount": 88,
+    "count": 165,
+    "publicCount": 92,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -114,9 +114,9 @@
       {
         "id": "star-farm-2026-12",
         "label": "「刷星」流量造假（12 月）",
-        "window": "2026-12-03 — 2026-12-23",
-        "repos": 5,
-        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。 12-23 期归集第 3 个条目 PopostAI/popost：仓库成立 34 天、8,907 星而仅 3 条未结 issue；抽样 94 个近期点星账号中 55 个注册于 35 天内、44 个注册于 3 天内、69 个名下无公开仓库，多个账号集中在 12-22 至 12-23 出现且命名带有平台后缀；近期 100 条事件中 95 条为点星。"
+        "window": "2026-12-03 — 2026-12-28",
+        "repos": 6,
+        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。 12-23 期归集第 3 个条目 PopostAI/popost：仓库成立 34 天、8,907 星而仅 3 条未结 issue；抽样 94 个近期点星账号中 55 个注册于 35 天内、44 个注册于 3 天内、69 个名下无公开仓库，多个账号集中在 12-22 至 12-23 出现且命名带有平台后缀；近期 100 条事件中 95 条为点星。 12-28 期归集第 6 个条目 Zen-Labs-Corp/hatamoto：仓库成立 62 天、2,524 星而 fork 达 1,066（fork/星标约 42%）、watcher 仅 6；抽样 28 个点星账号中 11 个（39.3%）注册于近 30 天内、9 个零仓库、11 个为批量后缀命名；最新 100 个 fork 的账号抽样中 35% 为近 30 天内注册、28% 同类命名，多个账号同时出现在点星与 fork 名单；该仓库曾于 11-24 期入选，本次一并回溯撤下。"
       },
       {
         "id": "off-topic-internal",
@@ -124,6 +124,13 @@
         "window": "2026-12 —",
         "repos": 15,
         "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。"
+      },
+      {
+        "id": "installer-wave-2026-12",
+        "label": "音频软件「落地页引流」批量投放（12 月）",
+        "window": "2026-12-22 — 2026-12-24",
+        "repos": 3,
+        "note": "三个账号在 2026-12-22 22:44:35Z—22:44:39Z 的 4 秒窗口内先后创建，分别以三款商业音频插件（Air Music Tech 的 Strike 2、Vacuum Pro、Xpand!2）的 Windows 版本为标题。三个仓库的创建与更新时间逐秒对应，提交历史各 9 条且信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生；目录结构一致，均为 docs/ 落地页（约 2.6—2.8 KB 的 index.html 与 app/dom/site 三个打包脚本）、README.md（约 3.7—3.9 KB）、LICENSE（724 B）、CHANGELOG.md 与 assets/ 下同一组预览图（两个仓库的深色与浅色按钮 SVG 均为 439,660 字节），另附 files/、cmd/、lib/、bin/ 等目录下 700—1,900 字节的占位文件，语言标注混杂 Go、Rust、Ruby、TypeScript，无可运行实现与构建链；README 版式一致，首屏为「Open Install Guide」按钮指向仓库自身的 GitHub Pages，正文为固定六段模板，并注明与厂商无关；落地页脚本声明安装地址在运行时解析、不写入仓库。三个仓库星标 222 / 214 / 220，fork 与 issue 均为 0，watcher 为 0，近期 100 条公开事件全部为点星事件，抽样账号命名呈现投放特征（如 code-proxy-slow01、CommitTeam47、codeforgesun8262）。申报的 20 个主题词中混入 control-systems、drones、elt、etl、pixhawk、workflow-orchestration 等与正文无关的方向词。判定只依据可复核的公开事实，不对作者动机作推断；此类项目不作为推荐内容，也不展示其下载入口。"
       }
     ]
   },
@@ -11087,6 +11094,279 @@
           "codex",
           "content-creation",
           "content-repurposing"
+        ]
+      }
+    },
+    {
+      "full_name": "murphy7207/air-music-tech-strike-2",
+      "owner": "murphy7207",
+      "name": "air-music-tech-strike-2",
+      "url": "https://github.com/murphy7207/air-music-tech-strike-2",
+      "description": "Air Music Tech 商业音频插件的 Windows 版页面",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "firstSeen": "2026-12-25",
+      "removedAt": "2026-12-25",
+      "issues": [
+        "2026-12-25"
+      ],
+      "score": 12.5,
+      "evidence": [
+        {
+          "type": "correlation",
+          "label": "与同批仓库在同一秒窗口创建",
+          "detail": "仓库创建于 2026-12-22T22:44:35Z，与本次一并归集的另两个仓库（air-music-tech-strike-2、air-music-tech-vacuum-pro、air-music-tech-xpand-2）的创建时间相差不超过 4 秒。"
+        },
+        {
+          "type": "metadata",
+          "label": "三仓提交历史逐条对应",
+          "detail": "三个仓库各有 9 条提交，提交信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生。"
+        },
+        {
+          "type": "metadata",
+          "label": "文件结构与素材高度一致",
+          "detail": "三个仓库的目录均为 docs/ 落地页、README、LICENSE（724 B）、CHANGELOG 与 assets/；深色与浅色按钮 SVG 各 439,660 字节且逐字节一致；files/、cmd/、lib/、bin/ 下为 700—1,900 字节的占位源文件，语言标注在 Go、Rust、Ruby、TypeScript 间混用，无法对应可运行实现或构建链。"
+        },
+        {
+          "type": "content",
+          "label": "README 为统一模板的落地页导流",
+          "detail": "README 全文约 3.7—3.9 KB，首屏为「Open Install Guide」按钮，指向仓库自身的 GitHub Pages；正文为「The user / Opening question / On the workflow / Hot takes / Closing question / Notes」六段固定结构，未提供安装步骤、源码说明或可复核的技术细节，并注明与厂商无关。落地页脚本中安装地址在运行时解析、不写入仓库。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与社区互动严重背离",
+          "detail": "222 星标但 fork、issue、watcher 均为 0；近期 100 条公开事件全部为点星事件，抽样账号中可见 code-proxy-slow01、CommitTeam47、codeforgesun8262 等命名方式相近的账号。"
+        },
+        {
+          "type": "metadata",
+          "label": "主题词中混入无关方向词",
+          "detail": "申报 20 个主题词，其中 control-systems、drones、elt、etl、pixhawk、autonomous-quadcoptor、workflow-orchestration 等与音频插件正文无关，属机械拼接。"
+        }
+      ],
+      "verdict": "仓库以商业音频插件的 Windows 版本为标题，实际内容为指向自制落地页的导流页面，源码目录仅有占位文件，缺少可审阅的实现与构建链；与同批另外两个仓库在创建时间、提交记录、素材与文案上高度一致，星标增长与社区互动明显不匹配。按本站对「落地页引流」投放与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解该商业插件的试用信息，建议通过厂商官方渠道获取；此类仅提供落地页与安装入口的仓库不提供可审阅的源码，不建议按其页面提示安装或执行任何文件。",
+      "snapshot": {
+        "stars": 222,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T22:44:35Z",
+        "pushed_at": "2026-12-25T01:41:33Z",
+        "topics": [
+          "air-music-tech-desktop",
+          "air-music-tech-pc",
+          "air-music-tech-2026"
+        ]
+      },
+      "campaign": "installer-wave-2026-12"
+    },
+    {
+      "full_name": "Kuznetsovmegan/air-music-tech-vacuum-pro",
+      "owner": "Kuznetsovmegan",
+      "name": "air-music-tech-vacuum-pro",
+      "url": "https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro",
+      "description": "Air Music Tech 商业音频插件的 Windows 版页面",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "firstSeen": "2026-12-25",
+      "removedAt": "2026-12-25",
+      "issues": [
+        "2026-12-25"
+      ],
+      "score": 12.5,
+      "evidence": [
+        {
+          "type": "correlation",
+          "label": "与同批仓库在同一秒窗口创建",
+          "detail": "仓库创建于 2026-12-22T22:44:35Z，与本次一并归集的另两个仓库（air-music-tech-strike-2、air-music-tech-vacuum-pro、air-music-tech-xpand-2）的创建时间相差不超过 4 秒。"
+        },
+        {
+          "type": "metadata",
+          "label": "三仓提交历史逐条对应",
+          "detail": "三个仓库各有 9 条提交，提交信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生。"
+        },
+        {
+          "type": "metadata",
+          "label": "文件结构与素材高度一致",
+          "detail": "三个仓库的目录均为 docs/ 落地页、README、LICENSE（724 B）、CHANGELOG 与 assets/；深色与浅色按钮 SVG 各 439,660 字节且逐字节一致；files/、cmd/、lib/、bin/ 下为 700—1,900 字节的占位源文件，语言标注在 Go、Rust、Ruby、TypeScript 间混用，无法对应可运行实现或构建链。"
+        },
+        {
+          "type": "content",
+          "label": "README 为统一模板的落地页导流",
+          "detail": "README 全文约 3.7—3.9 KB，首屏为「Open Install Guide」按钮，指向仓库自身的 GitHub Pages；正文为「The user / Opening question / On the workflow / Hot takes / Closing question / Notes」六段固定结构，未提供安装步骤、源码说明或可复核的技术细节，并注明与厂商无关。落地页脚本中安装地址在运行时解析、不写入仓库。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与社区互动严重背离",
+          "detail": "214 星标但 fork、issue、watcher 均为 0；近期 100 条公开事件全部为点星事件，抽样账号中可见 code-proxy-slow01、CommitTeam47、codeforgesun8262 等命名方式相近的账号。"
+        },
+        {
+          "type": "metadata",
+          "label": "主题词中混入无关方向词",
+          "detail": "申报 20 个主题词，其中 control-systems、drones、elt、etl、pixhawk、autonomous-quadcoptor、workflow-orchestration 等与音频插件正文无关，属机械拼接。"
+        }
+      ],
+      "verdict": "仓库以商业音频插件的 Windows 版本为标题，实际内容为指向自制落地页的导流页面，源码目录仅有占位文件，缺少可审阅的实现与构建链；与同批另外两个仓库在创建时间、提交记录、素材与文案上高度一致，星标增长与社区互动明显不匹配。按本站对「落地页引流」投放与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解该商业插件的试用信息，建议通过厂商官方渠道获取；此类仅提供落地页与安装入口的仓库不提供可审阅的源码，不建议按其页面提示安装或执行任何文件。",
+      "snapshot": {
+        "stars": 214,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T22:44:35Z",
+        "pushed_at": "2026-12-25T01:39:47Z",
+        "topics": [
+          "air-music-tech-desktop",
+          "air-music-tech-pc",
+          "air-music-tech-2026"
+        ]
+      },
+      "campaign": "installer-wave-2026-12"
+    },
+    {
+      "full_name": "makarovartem20/air-music-tech-xpand-2",
+      "owner": "makarovartem20",
+      "name": "air-music-tech-xpand-2",
+      "url": "https://github.com/makarovartem20/air-music-tech-xpand-2",
+      "description": "Air Music Tech 商业音频插件的 Windows 版页面",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "firstSeen": "2026-12-25",
+      "removedAt": "2026-12-25",
+      "issues": [
+        "2026-12-25"
+      ],
+      "score": 10.5,
+      "evidence": [
+        {
+          "type": "correlation",
+          "label": "与同批仓库在同一秒窗口创建",
+          "detail": "仓库创建于 2026-12-22T22:44:39Z，与本次一并归集的另两个仓库（air-music-tech-strike-2、air-music-tech-vacuum-pro、air-music-tech-xpand-2）的创建时间相差不超过 4 秒。"
+        },
+        {
+          "type": "metadata",
+          "label": "三仓提交历史逐条对应",
+          "detail": "三个仓库各有 9 条提交，提交信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生。"
+        },
+        {
+          "type": "metadata",
+          "label": "文件结构与素材高度一致",
+          "detail": "三个仓库的目录均为 docs/ 落地页、README、LICENSE（724 B）、CHANGELOG 与 assets/；深色与浅色按钮 SVG 各 439,660 字节且逐字节一致；files/、cmd/、lib/、bin/ 下为 700—1,900 字节的占位源文件，语言标注在 Go、Rust、Ruby、TypeScript 间混用，无法对应可运行实现或构建链。"
+        },
+        {
+          "type": "content",
+          "label": "README 为统一模板的落地页导流",
+          "detail": "README 全文约 3.7—3.9 KB，首屏为「Open Install Guide」按钮，指向仓库自身的 GitHub Pages；正文为「The user / Opening question / On the workflow / Hot takes / Closing question / Notes」六段固定结构，未提供安装步骤、源码说明或可复核的技术细节，并注明与厂商无关。落地页脚本中安装地址在运行时解析、不写入仓库。"
+        },
+        {
+          "type": "metadata",
+          "label": "星标与社区互动严重背离",
+          "detail": "220 星标但 fork、issue、watcher 均为 0；近期 100 条公开事件全部为点星事件，抽样账号中可见 code-proxy-slow01、CommitTeam47、codeforgesun8262 等命名方式相近的账号。"
+        },
+        {
+          "type": "metadata",
+          "label": "主题词中混入无关方向词",
+          "detail": "申报 20 个主题词，其中 control-systems、drones、elt、etl、pixhawk、autonomous-quadcoptor、workflow-orchestration 等与音频插件正文无关，属机械拼接。"
+        }
+      ],
+      "verdict": "仓库以商业音频插件的 Windows 版本为标题，实际内容为指向自制落地页的导流页面，源码目录仅有占位文件，缺少可审阅的实现与构建链；与同批另外两个仓库在创建时间、提交记录、素材与文案上高度一致，星标增长与社区互动明显不匹配。按本站对「落地页引流」投放与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解该商业插件的试用信息，建议通过厂商官方渠道获取；此类仅提供落地页与安装入口的仓库不提供可审阅的源码，不建议按其页面提示安装或执行任何文件。",
+      "snapshot": {
+        "stars": 220,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T22:44:39Z",
+        "pushed_at": "2026-12-25T01:50:48Z",
+        "topics": [
+          "air-music-tech-desktop",
+          "air-music-tech-pc",
+          "air-music-tech-2026"
+        ]
+      },
+      "campaign": "installer-wave-2026-12"
+    },
+    {
+      "full_name": "Zen-Labs-Corp/hatamoto",
+      "owner": "Zen-Labs-Corp",
+      "name": "hatamoto",
+      "url": "https://github.com/Zen-Labs-Corp/hatamoto",
+      "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics",
+      "language": "Go",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "frontend",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-11-24",
+      "removedAt": "2026-12-28",
+      "issues": [
+        "2026-11-24",
+        "2026-12-28"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目主体是可审阅的真实工程",
+          "detail": "仓库是 Go 编写的自托管 CMS，README 约 19 KB，涵盖内容类型构建器、本地化、SEO、媒体库、REST API 与 MCP 服务，配合 Postgres 与 Wasm 插件系统；已有 1,000 余条合并记录、数十个发布版本与多平台资产，主体代码与文档可独立审阅。判定热度是否可信，需要结合社区互动与账号画像而非仅看功能描述。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库成立 62 天，fork / 星标比明显偏离常见区间",
+          "detail": "创建于 2026-10-27，目前 2,524 星、1,066 fork（fork/星标约 42%），watcher 仅 6；同量表内其它活跃项目的 fork/星标多在 7%–11%（如 archify 6.9%、hyperframes 9.6%、book-to-skill 10.7%）。仓库为 Go 单一二进制部署，文档未要求通过 fork 使用，fork 规模与使用方式不匹配。"
+        },
+        {
+          "type": "correlation",
+          "label": "点星账号抽样中近四成为近一月新注册账号",
+          "detail": "对最近 100 条公开事件中的 28 个点星账号逐一查询：11 个注册于 2026-11-28 之后（近 30 天内，占 39.3%），其中 7 个注册于近 7 天内（最早为 0 天）；9 个名下 0 个公开仓库、0 粉丝（占 32.1%）；11 个（39.3%）使用「词+数字+平台后缀」的批量生成式命名（-oss、-stack、-beep、-droid、-gif、-coder、-spec、-cloud、-star、-jpg、-byte、-ops）。"
+        },
+        {
+          "type": "correlation",
+          "label": "近期 fork 账号与点星账号同源、画像一致",
+          "detail": "最新 100 个 fork 均创建于 2026-12-20 至 12-27，日期分布为 12-20 2 个、12-21 25 个、12-22 19 个、12-23 14 个、12-24 13 个、12-25 12 个、12-26 8 个、12-27 7 个；抽样其中 60 个 fork 账号，21 个（35%）注册于近 30 天内、15 个（25%）近 7 天内、17 个（28%）为同类批量后缀命名。近期 5 条 fork 事件的账号中，hzhahmedhzh1-beep、tonnichatterjee459-byte、jpal61810-star 同时出现在仓库的点星账号名单内。"
+        },
+        {
+          "type": "metadata",
+          "label": "社区互动结构较单一",
+          "detail": "贡献者列表前 10 名中 9 人仅 1 次提交；最新 30 条议题记录中 26 条为项目自身账号发起的 Pull Request、仅 4 条 issue；最近 100 条公开事件为 28 条点星、38 条 Pull Request、8 条推送、6 条删除、5 条 fork、5 条 issue、3 条创建、4 条评审评论等，缺少外部使用者参与讨论的迹象。"
+        }
+      ],
+      "verdict": "项目本身是可审阅、持续发布的 Go 自托管 CMS 工程，具备完整文档、发布与贡献记录。本期复核显示其热度增长呈现较集中的账号特征：近期点星与 fork 账号中约三分之一为近一月新注册账号，部分账号同时完成点星与 fork，命名方式也高度相近；同时 fork/星标比约 42%、watcher 仅 6、议题以项目自身提交的 Pull Request 为主，与同量级活跃项目的社区结构差异较大。按本站对刷星、刷量的判定口径，本期撤下该条目的推荐并不再收录；其工程内容可另行查阅，相关热度数据暂不采信。",
+      "advice": "若关注自托管 CMS，可直接查阅项目的公开文档、发布说明与代码，并结合其他有持续社区反馈的方案（如 Strapi、Directus、Ghost 等）对比评估；衡量社区活跃度时，建议以真实 issue、外部贡献与发布节奏为准，而非星标或 fork 数量。",
+      "snapshot": {
+        "stars": 2524,
+        "forks": 1066,
+        "open_issues": 86,
+        "license": "Apache-2.0",
+        "created_at": "2026-10-27T03:50:28Z",
+        "pushed_at": "2026-12-28T01:28:46Z",
+        "topics": [
+          "aeo",
+          "api",
+          "cms",
+          "extism",
+          "geo",
+          "go",
+          "golang",
+          "headless-cms"
         ]
       }
     }

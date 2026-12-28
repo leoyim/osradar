@@ -1,0 +1,1828 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T09:46:29.113+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-24",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 931,
+    "unclassified": 61,
+    "selected": 20,
+    "suppressedByHistory": 212,
+    "sameDateExempt": 0,
+    "removed": 2,
+    "removedTotal": 2,
+    "offTopic": 0,
+    "watchlisted": 6,
+    "regenerated": true,
+    "reviewedAt": "2026-12-25T09:56:34.590+08:00"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "pingdotgg/t3code",
+          "owner": "pingdotgg",
+          "name": "t3code",
+          "url": "https://github.com/pingdotgg/t3code",
+          "homepage": "https://t3.codes",
+          "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "language": "TypeScript",
+          "topics": [
+            "agent-orchestration",
+            "agents",
+            "ai",
+            "chatgpt",
+            "claude",
+            "claude-code",
+            "code",
+            "vibe-coding"
+          ],
+          "stars": 111049,
+          "forks": 18359,
+          "open_issues": 2686,
+          "starGain": 1051,
+          "heat": 1051,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 319,
+          "created_at": "2026-02-08T23:46:22Z",
+          "pushed_at": "2026-12-25T01:46:13Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 94.9,
+          "breakdown": {
+            "heat": 99,
+            "community": 96,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then approve the next step from your phone.\n\nIt works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and any ACP agent. If an agent is set up on your computer, T3 Code can control it.\n\n- Your subscriptions. T3 Code does not resell tokens. It drives the agents you are already signed in to. - Every agent in one place. Change models in the middle of a thread. Let Claude hand a task to Codex. - Desktop, web, and phone. One server, and every client shows the same threads. There are apps for iOS and Android. - Remote ready. Run agents on any machine. Connect over your local network, Tailscale, or T3 Connect. - Git built in. Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button. - Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug. - Open. Source code is MIT licensed. If you don't like something, fork it under your own branding (see Trademarks and forks).",
+            "features": [
+              "Your subscriptions. T3 Code does not resell tokens. It drives the agents you are already signed in to.",
+              "Every agent in one place. Change models in the middle of a thread. Let Claude hand a task to Codex.",
+              "Desktop, web, and phone. One server, and every client shows the same threads. There are apps for iOS and Android.",
+              "Remote ready. Run agents on any machine. Connect over your local network, Tailscale, or T3 Connect.",
+              "Git built in. Each thread can work in its own worktree. Review the diff, then commit, push, and open a pull request with one button.",
+              "Fast. Performance is a feature here. We measure it, and we treat a dropped frame as a bug.",
+              "Open. Source code is MIT licensed. If you don't like something, fork it under your own branding (see Trademarks and forks).",
+              "Install and first run"
+            ],
+            "sections": [
+              "What you get",
+              "Install",
+              "Desktop app",
+              "Command line",
+              "Phone",
+              "Sign in to an agent",
+              "\"Wait, what are you selling me?\"",
+              "Documentation",
+              "Contributing",
+              "License",
+              "Trademarks and forks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6782
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "kalil0321/reverse-api-engineer",
+          "owner": "kalil0321",
+          "name": "reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "homepage": "https://reverseapi.dev",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "language": "Python",
+          "topics": [],
+          "stars": 10071,
+          "forks": 944,
+          "open_issues": 6,
+          "starGain": 986,
+          "heat": 986,
+          "heatBasis": "trending",
+          "heatPercentile": 98,
+          "ageDays": 366,
+          "created_at": "2025-12-23T14:04:45Z",
+          "pushed_at": "2026-12-24T21:03:44Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 76,
+            "activity": 60,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 43,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "1. You give it a website and a goal (\"fetch all Apple jobs\"). 2. A browser visits the site, either driven by you or by an AI agent. 3. Network traffic is captured to a HAR file. 4. Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C , PHP, Ruby, C, or PowerShell.\n\nNo more manually opening DevTools, copying cURL commands, and gluing together a client.\n\nWatch RAE Desktop turn an Airbnb search into a Python client that returns 18 New York City stays with prices and ratings.",
+            "features": [
+              "You give it a website and a goal (\"fetch all Apple jobs\").",
+              "A browser visits the site, either driven by you or by an AI agent.",
+              "Network traffic is captured to a HAR file.",
+              "Your configured model reads the traffic and writes a working API client in Python, JavaScript, TypeScript, Go, Java, C , PHP, Ruby, C, or Po",
+              "rae : a separate Chrome with a profile of its own, in ~/.reverse-api/chrome . Sites you sign in to stay signed in for the next capture.",
+              "mine : a new window of your own Chrome, already signed in. rae attaches to that window's tabs and to the popups they open, not to your other",
+              "chrome-mcp (default for new configs; an existing config.json keeps its provider): drives your real Chrome so you keep existing sessions/cook",
+              "auto : Playwright MCP, records a HAR and needs no Chrome setup."
+            ],
+            "sections": [
+              "Reverse API Engineer",
+              "How it works",
+              "RAE Desktop preview",
+              "Install",
+              "Use it from your coding agent",
+              "Quick start",
+              "Browser opens. Navigate, interact, close when done.",
+              "→ ./scripts/apple jobs api/ (api client.py, README.md, examp",
+              "Configuration",
+              "Isolated runs",
+              "CLI",
+              "agent --json schema",
+              "Exit codes",
+              "Debugging agent failures"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 27486
+          },
+          "guard": {
+            "score": 3,
+            "signals": [
+              "nameRotation"
+            ]
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "awslabs/aidlc-workflows",
+          "owner": "awslabs",
+          "name": "aidlc-workflows",
+          "url": "https://github.com/awslabs/aidlc-workflows",
+          "homepage": "https://awslabs.github.io/aidlc-workflows/",
+          "description": "AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+          "language": "TypeScript",
+          "topics": [],
+          "stars": 7318,
+          "forks": 1281,
+          "open_issues": 444,
+          "starGain": 415,
+          "heat": 415,
+          "heatBasis": "trending",
+          "heatPercentile": 91,
+          "ageDays": 406,
+          "created_at": "2025-11-13T22:05:08Z",
+          "pushed_at": "2026-12-25T01:45:35Z",
+          "license": "MIT-0",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 91,
+            "community": 75,
+            "activity": 75,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "AI-DLC (AI-Driven Development Life Cycle) turns AI coding assistants into structured, verifiable software-delivery workflows. One harness-neutral core runs natively in Claude Code, Kiro CLI, Kiro IDE, Codex CLI, Cursor, opencode, and GitHub Copilot.\n\nThe Quick Start below installs the latest stable AI-DLC release.\n\ncurl -fsSL https://github.com/awslabs/aidlc-workflows/releases/latest/download/install.sh sh",
+            "features": [
+              "5 phases and 33 stages from initialization through operation",
+              "14 agents: 11 domain experts, 2 reviewers, and an adaptive composer",
+              "11 workflow profiles for features, bug fixes, infrastructure, security,",
+              "Human approval gates and source-bound review evidence",
+              "145-event audit trail plus persistent state, team knowledge, and learned rules",
+              "The same deterministic engine across every supported harness",
+              "core/ - hand-authored, harness-neutral methodology and engine",
+              "core/tools/ - the aidlc- .ts engine and authoring tools"
+            ],
+            "sections": [
+              "AI-DLC - one core, many harnesses",
+              "Quick Start",
+              "1. Install AI-DLC",
+              "2. Configure a project",
+              "3. Start a workflow",
+              "Pick your harness",
+              "Recommended Model",
+              "Why AI-DLC",
+              "Documentation",
+              "Repository Layout",
+              "Development",
+              "Troubleshooting",
+              "References"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11253
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Thysrael/Horizon",
+          "owner": "Thysrael",
+          "name": "Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "homepage": "https://www.horizon1123.top",
+          "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "language": "Python",
+          "topics": [
+            "aggregator",
+            "feishu-bot",
+            "llm",
+            "mcp",
+            "news",
+            "openclaw",
+            "personal-assistant",
+            "python"
+          ],
+          "stars": 16993,
+          "forks": 2458,
+          "open_issues": 10,
+          "starGain": 361,
+          "heat": 361,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 308,
+          "created_at": "2026-02-20T08:22:45Z",
+          "pushed_at": "2026-12-24T12:58:41Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.6,
+          "breakdown": {
+            "heat": 90,
+            "community": 82,
+            "activity": 60,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 42,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. 构建你专属的 AI 新闻雷达\n\n📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Group · 简体中文 · 日本語\n\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.",
+            "features": [
+              "v2.0.0 — Custom Processing Profiles",
+              "📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.",
+              "🎯 Decide What's Worth Reading — Define custom 0–10 rubrics with profiles, set individual score cutoffs, and merge repeated coverage per pro",
+              "🧩 Give Every Read the Right Treatment — Customize summaries, background, solutions, or takeaways with plain Markdown prompts and JSON block",
+              "💬 Go Beyond the Headline — Pull in past-briefing context ( history search ), web background, and community discussion where they add clarit",
+              "⚖️ Make Room for All Your Interests — Cap total digest length and per-category or per-profile quotas so one noisy topic doesn't crowd out th",
+              "📬 Read Where You Already Are — Generate multilingual Markdown briefings, publish to GitHub Pages, or push to email, WeChat, and webhooks.",
+              "api key env is the name of an environment variable, not the secret itself. Put the real key in .env (e.g. OPENAI API KEY=sk-your-key ). For "
+            ],
+            "sections": [
+              "Screenshots",
+              "What's New",
+              "Why Horizon?",
+              "One Briefing, Different Ways to Read",
+              "How It Works",
+              "Supported Sources",
+              "Delivery Channels",
+              "Quick Start",
+              "Option A: Set Up with an AI Assistant (Agent Skill)",
+              "Option B: CLI in 3 Steps",
+              "Optional: build with comma-separated extras before the first",
+              "Run",
+              "OpenBB financial-news source",
+              "If openbb pulls packages without prebuilt wheels on your mac"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 25839
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "xerj-org/xerj",
+          "owner": "xerj-org",
+          "name": "xerj",
+          "url": "https://github.com/xerj-org/xerj",
+          "homepage": "https://xerj.org",
+          "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+          "language": "Rust",
+          "topics": [
+            "agent-memory",
+            "ai-agents",
+            "bm25",
+            "claude-code",
+            "cli",
+            "code-search",
+            "cursor",
+            "database"
+          ],
+          "stars": 27996,
+          "forks": 1353,
+          "open_issues": 64,
+          "starGain": null,
+          "heat": 1620,
+          "heatBasis": "velocity",
+          "heatPercentile": 99,
+          "ageDays": 178,
+          "created_at": "2026-06-30T04:32:45Z",
+          "pushed_at": "2026-12-25T00:29:41Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.5,
+          "breakdown": {
+            "heat": 99,
+            "community": 83,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 63,
+            "devops": 56,
+            "ai": 100,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English 简体中文 日本語 العربية Español 한국어 فارسی Türkçe Русский\n\nXERJ Query-1.5 · XERJ Query-1 · Blog post · Release rc.107 · llms.txt · Docs · Donate\n\nFrom rc.106 the release model bundle serves XERJ Query-1.5 in place of Query-1 (new in rc.101): the same / facts API and the same kind of program over your facts, but it reads every fact in the namespace, three independently trained copies vote, and a trained decline decides what is served. On a test written after the model was frozen (298 questions over 13 sources published 1-8 Dec 2026, judged blind) it served 13 wrong answers where Query-1 served 47, with 70 right outcomes against 60; on XERJ Score v2 it scores 102.66 where Query-1 scores 94.54 (Opus 5.5 = 100). It is not better everywhere: questions outside the counting operations, some test splits, and the first question on a very large namespace (52 s against 0.73 s at about 115,000 facts) go to Query-1, which the rc.106 binary still serves from the rc.105 bundle. Every number and limit: docs/XERJ QUERY 1 5.md. The rest of this section is Query-1 as measured on rc.101.",
+            "features": [
+              "Reference coding: index the OSS projects nearest your problem and retrieve how they solved",
+              "Codebase Q&A and RAG: index a repo, ask for the mechanism, get the passage with file:line",
+              "Security audits: index a target tree and query for sink patterns, secrets and dangerous",
+              "Log and incident analysis: mixed formats become typed indices with the aggregations you",
+              "Agent long-term memory: / memory/{namespace} stores what an agent learns and recalls it",
+              "\"Read https://xerj.org/llms.txt, set XERJ up as your search backend, index ./docs , and",
+              "\"Run xerj autoindex map and tell me what is in this data (types, counts and the gotchas",
+              "\"Use XERJ's / memory/notes API as your long-term memory for this project: store what you"
+            ],
+            "sections": [
+              "XERJ Query-1.5, the facts model of rc.106",
+              "Try it with the model",
+              "The engine underneath",
+              "Join the community",
+              "The measured reason: reference coding",
+              "Feed it any folder",
+              "What people point it at",
+              "How the prompt works",
+              "Install by hand",
+              "Verifying signed release binaries",
+              "Index a folder",
+              "Search it",
+              "what did it find?",
+              "full-text"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 62796
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "TencentCloud/Octop",
+          "owner": "TencentCloud",
+          "name": "Octop",
+          "url": "https://github.com/TencentCloud/Octop",
+          "homepage": "https://octop.cloud",
+          "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agent-memory",
+            "agentic-ai",
+            "docker",
+            "harness",
+            "knowledge-base",
+            "local-first",
+            "long-term-memory"
+          ],
+          "stars": 13979,
+          "forks": 1969,
+          "open_issues": 744,
+          "starGain": null,
+          "heat": 830.6,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 170,
+          "created_at": "2026-07-08T12:54:20Z",
+          "pushed_at": "2026-12-25T01:34:31Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 80,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A smarter, self-hosted AI assistant — multi-user, multi-agent.\n\nHighlights · Overview · Core Technology · Features · Roadmap · Quick Start · Contents\n\nOctop is an open-source, self-hosted AI assistant. It's not just a tool — it's a digital life form that can operate in parallel. Through its multi-agent architecture, it builds an intelligent environment that is both independent and collaborative for teams, families, and individuals. Best of all, it runs entirely on your machine — the fully self-hosted design means privacy is never a compromise, while single-process startup makes the powerful web console, CLI, and IM integrations readily accessible.",
+            "features": [
+              "Personal assistant — let a dedicated agent write weekly reports, organize notes, and manage your schedule; memory persists with the workspac",
+              "Family sharing — one admin account, the whole household; assign different agents and experts per member; share experts and knowledge bases w",
+              "Team helper — AgentTeams or parallel agents, bridging Feishu / DingTalk / WeCom / WeChat to route tasks into group chats.",
+              "Developer boost — delegate coding tasks to OpenCode / Claude Code via ACP, or troubleshoot from the terminal with AI assistance.",
+              "Web automation — use Browser AI+ and remote desktop for forms, screenshots, and GUI apps.",
+              "Scheduled tasks — configure cron in natural language so the agent pushes or runs jobs on time every day.",
+              "Octop Harness — Agent runtime: model routing, tools, skills, and conversation checkpointing.",
+              "Octop Gateway — multi-platform IM channel bridge that normalizes incoming messages into a single processing pipeline."
+            ],
+            "sections": [
+              "✨ Highlights",
+              "📌 Overview",
+              "🧠 Core Technology",
+              "🤔 Features",
+              "Server & auth",
+              "Experts",
+              "Channels & automation",
+              "Surfaces",
+              "Themes",
+              "Knowledge & plugins",
+              "ACP (Agent Client Protocol)",
+              "🧭 Roadmap",
+              "🚀 Quick Start",
+              "Prerequisites"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 32932
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "affaan-m/ECC",
+          "owner": "affaan-m",
+          "name": "ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "homepage": "https://ecc.tools",
+          "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+          "language": "JavaScript",
+          "topics": [
+            "ai-agents",
+            "anthropic",
+            "claude",
+            "claude-code",
+            "developer-tools",
+            "llm",
+            "mcp",
+            "productivity"
+          ],
+          "stars": 328175,
+          "forks": 47845,
+          "open_issues": 256,
+          "starGain": 530,
+          "heat": 530,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 341,
+          "created_at": "2026-01-18T00:51:51Z",
+          "pushed_at": "2026-12-23T12:51:01Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 91.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 100,
+            "activity": 63,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 55,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Language: English العربية Português (Brasil) 简体中文 繁體中文 日本語 한국어 Türkçe Русский Tiếng Việt ไทย Deutsch Español Українська Polski বাংলা Italiano Français\n\nUse the guided setup or native plugin commands. Both install the same ecc@ecc plugin. Choose one and do not stack a full manual Claude install on top.\n\nECC Pro + GitHub App Install free · Private repos from $19/seat/mo Sponsor ECC Fund the open-source project Community Discord · Q&amp;A · Show and Tell",
+            "features": [
+              "Install Node.js 18 or newer, Git, and Claude Code.",
+              "Open PowerShell from the Windows Start menu.",
+              "Confirm that each prerequisite is available:",
+              "Run the guided installer:",
+              "For a typical personal setup, choose Global user , choose Standard hooks, and confirm.",
+              "Start a new Claude Code session and run /plugin list to verify that ecc@ecc is enabled.",
+              "Recommended default: run the guided Claude plugin setup above",
+              "Also supported for Claude Code: use the native plugin commands"
+            ],
+            "sections": [
+              "Install with Claude Code",
+              "ECC",
+              "Install ECC",
+              "Recommended: universal guided setup",
+              "Pick one path only (per harness)",
+              "Claude Code details",
+              "Codex App and CLI",
+              "Qoder CLI and IDE",
+              "Devin",
+              "Other agents and editors",
+              "Advanced Install Options",
+              "Low-context / no-hooks path",
+              "Find the right components first",
+              "Just agents"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 120620
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "farion1231/cc-switch",
+          "owner": "farion1231",
+          "name": "cc-switch",
+          "url": "https://github.com/farion1231/cc-switch",
+          "homepage": "https://ccswitch.io",
+          "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+          "language": "Rust",
+          "topics": [
+            "ai-tools",
+            "claude-code",
+            "codex",
+            "deepseek-harness",
+            "desktop-app",
+            "grok",
+            "grokbuild",
+            "hermes"
+          ],
+          "stars": 163807,
+          "forks": 10614,
+          "open_issues": 822,
+          "starGain": 309,
+          "heat": 309,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 507,
+          "created_at": "2025-08-04T14:16:16Z",
+          "pushed_at": "2026-12-24T14:14:26Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.5,
+          "breakdown": {
+            "heat": 89,
+            "community": 96,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Switch API providers in one click and manage MCP, Skills, and Prompts in one place — no more hand-editing JSON / TOML / YAML config files.\n\nEnglish 简体中文 繁體中文 日本語 한국어 Türkçe Русский Deutsch Changelog\n\nDownload · Quick Start · Features · FAQ · User Manual",
+            "features": [
+              "One App, Nineteen Tools — Claude Code, Claude Desktop, Codex, Gemini CLI, Grok Build, OpenCode, OpenClaw, Hermes, Pi, MiniMax Code, Kimi Cod",
+              "No More Manual Editing — 90+ provider presets including AWS Bedrock, NVIDIA NIM, and community relays",
+              "Direct, Routing, or Aggregation — Your Choice — Direct connects the tool straight to the provider; Routing forwards requests through your ma",
+              "Centralized MCP, Skills & Prompts — Add MCP servers and Skills once, then choose which tools to sync them to; prompts are maintained separat",
+              "Sessions You Can Read — Turns each tool's session logs into a reading view: what each turn did, which files changed, and which step failed, ",
+              "Usage & Quotas at a Glance — Track token usage and spending even without local routing; remaining subscription quota and account balances sh",
+              "Cross-Platform — Native desktop app for Windows, macOS, and Linux, built with Tauri 2",
+              "Windows : Windows 10 and above"
+            ],
+            "sections": [
+              "CC Switch",
+              "The All-in-One Manager for Claude Code, Claude Desktop, Code",
+              "🌐 The Only Official Website: ccswitch.io",
+              "❤️Sponsor",
+              "Why CC Switch?",
+              "Screenshots",
+              "Download & Installation",
+              "System Requirements",
+              "Windows Users",
+              "macOS Users",
+              "Arch Linux Users",
+              "Linux Users",
+              "Quick Start",
+              "Basic Usage"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 75106
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "twbs/bootstrap",
+          "owner": "twbs",
+          "name": "bootstrap",
+          "url": "https://github.com/twbs/bootstrap",
+          "homepage": "https://getbootstrap.com",
+          "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+          "language": "JavaScript",
+          "topics": [
+            "bootstrap",
+            "css",
+            "css-framework",
+            "html",
+            "javascript",
+            "sass",
+            "scss"
+          ],
+          "stars": 175659,
+          "forks": 78583,
+          "open_issues": 347,
+          "starGain": 88,
+          "heat": 88,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 5627,
+          "created_at": "2011-07-29T21:19:00Z",
+          "pushed_at": "2026-12-24T08:30:28Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 88.5,
+          "breakdown": {
+            "heat": 87,
+            "community": 99,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Sleek, intuitive, and powerful front-end framework for faster and easier web development. Explore Bootstrap docs » Report bug · Request feature · Blog\n\nOur default branch is for development of our Bootstrap 6 release. Head to the v5-dev branch to view the readme, documentation, and source code for Bootstrap 5.\n\n- Quick start - Status - What’s included - Bugs and feature requests - Documentation - Contributing - Community - Versioning - Creators - Thanks - Copyright and license",
+            "features": [
+              "Quick start",
+              "Status",
+              "What’s included",
+              "Bugs and feature requests",
+              "Documentation",
+              "Contributing",
+              "Community",
+              "Versioning"
+            ],
+            "sections": [
+              "Bootstrap 6",
+              "Table of contents",
+              "Quick start",
+              "Status",
+              "What’s included",
+              "Bugs and feature requests",
+              "Documentation",
+              "Running documentation locally",
+              "Documentation for previous releases",
+              "Contributing",
+              "Community",
+              "Versioning",
+              "Creators",
+              "Mark Otto"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12476
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "microsoft/playwright",
+          "owner": "microsoft",
+          "name": "playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "homepage": "https://playwright.dev",
+          "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+          "language": "TypeScript",
+          "topics": [
+            "automation",
+            "chrome",
+            "chromium",
+            "e2e-testing",
+            "electron",
+            "end-to-end-testing",
+            "firefox",
+            "javascript"
+          ],
+          "stars": 103357,
+          "forks": 7294,
+          "open_issues": 33,
+          "starGain": 85,
+          "heat": 85,
+          "heatBasis": "trending",
+          "heatPercentile": 86,
+          "ageDays": 2596,
+          "created_at": "2019-11-15T18:32:42Z",
+          "pushed_at": "2026-12-25T01:43:20Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86,
+          "breakdown": {
+            "heat": 86,
+            "community": 93,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Playwright is a framework for web automation and testing. It drives Chromium, Firefox, and WebKit with a single API — in your tests, in your scripts, and as a tool for AI agents.\n\nPlaywright Test is a full-featured test runner built for end-to-end testing. It runs tests across Chromium, Firefox, and WebKit with full browser isolation, auto-waiting, and web-first assertions.\n\ntest('has title', async ({ page }) = { await page.goto('https://playwright.dev/'); await expect(page).toHaveTitle(/Playwright/); });",
+            "features": [
+              "heading \"todos\" [level=1]",
+              "textbox \"What needs to be done?\" [ref=e5]",
+              "checkbox \"Toggle Todo\" [ref=e10]",
+              "text: \"Buy groceries\"",
+              "Documentation",
+              "API reference",
+              "MCP server",
+              "CLI for coding agents"
+            ],
+            "sections": [
+              "🎭 Playwright",
+              "Documentation API reference",
+              "Get Started",
+              "Playwright Test",
+              "Install",
+              "Write a test",
+              "Run tests",
+              "Key capabilities",
+              "Playwright CLI",
+              "Install",
+              "Usage",
+              "Session monitoring",
+              "Playwright MCP",
+              "Setup"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 11264
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "elvisc06/antigravity-context-viewer",
+          "owner": "elvisc06",
+          "name": "antigravity-context-viewer",
+          "url": "https://github.com/elvisc06/antigravity-context-viewer",
+          "homepage": "https://github.com/elviscjn-cjn/antigravity-context-viewer/releases/latest",
+          "description": "Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).",
+          "language": "JavaScript",
+          "topics": [
+            "antigravity",
+            "antigravity-cli",
+            "antigravity-extension",
+            "antigravity-i18n",
+            "antigravity-ide",
+            "antigravity-plugin",
+            "antigravity-plugins",
+            "context-window"
+          ],
+          "stars": 3818,
+          "forks": 216,
+          "open_issues": 7,
+          "starGain": 232,
+          "heat": 232,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 431,
+          "created_at": "2025-10-20T12:53:36Z",
+          "pushed_at": "2026-12-25T01:45:55Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.9,
+          "breakdown": {
+            "heat": 96,
+            "community": 66,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Español · Français · Deutsch · Português (Brasil) · Italiano Русский · Українська · العربية · हिन्दी · Bahasa Indonesia · Tiếng Việt · ไทย · Türkçe · Nederlands · Polski · Norsk bokmål\n\nAll screenshots are 1:1 live captures from the desktop client using fictional accounts and workspaces. Open any image for a larger view.\n\nCheck the five-minute cache timer, titlebar live telemetry capsule (context %, TTFT, streaming t/s, 5H/7D rings), and headroom below the 97% mark. Rearrange and resize cards freely in the 12-card Full Studio, drill down into skills, rules, MCP schemas, and source files via the WizTree Context Inspector treemap, inspect request steps or ranges in Request Ledger, track multi-agent work in the Astro squad view, and copy a local handoff prompt for your next chat.",
+            "features": [
+              "Context & Proxy Boundaries : Actual context capacity depends on model, client, and server limits—not every model can expand indefinitely. Pe",
+              "21 Built-In Panel & Extension Languages : Both the desktop panel and VS Code extension include 21 UI languages (简体中文, 繁體中文, English, 日本語, 한국",
+              "Client Localization & Attribution : The desktop UI switches cleanly between Simplified Chinese and Original English , built on Antigravity-C",
+              "Antigravity 2.34.0–2.40.0+ Compatibility : Supports 2.34.0 loadHubWindowUrl , 2.39.0 merged permissions & 5H rolling limits, and 2.40.0 dual",
+              "macOS ElectronAsarIntegrity & Code Signing : node cli.js check verifies signatures and ASAR integrity. On signed .app bundles, use the Offic",
+              "CDP Non-Destructive Runtime Localization : Runtime localization via Native Plugin Sidecar, watch , or chinese:enable --live operates strictl",
+              "macOS Single Dock Icon + LaunchAgent Mode : To keep only the official Antigravity icon in the Dock, run node cli.js launcher:remove then nod",
+              "Manual Install : Download antigravity-context-viewer plugin.zip from GitHub Releases, extract the context-viewer folder into ~/.gemini/confi"
+            ],
+            "sections": [
+              "Feature tour",
+              "01 Trace a request to its source",
+              "02 Check your pace before the next reset",
+              "03 Go from a busy day to a single session",
+              "04 Read token activity across all five periods",
+              "05 Work directly from a reply",
+              "06 Set up your workspace and external models",
+              "07 Discuss, Open Issues & Track PRs Without Leaving Antigrav",
+              "Architecture and configuration",
+              "Scope, Platform Compatibility & UI Languages",
+              "One-Click Install for AI Agents",
+              "Option A (Recommended): Official native plugin (no app.asar ",
+              "Option B: Persistent ASAR installation + update recovery gua",
+              "Fully quit all Antigravity windows (including system tray) a"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 36795
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "Renhuai123/ziwei-doushu",
+          "owner": "Renhuai123",
+          "name": "ziwei-doushu",
+          "url": "https://github.com/Renhuai123/ziwei-doushu",
+          "homepage": "https://ouranic.cn/?from=gh-about",
+          "description": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+          "language": "TypeScript",
+          "topics": [
+            "bazi",
+            "chinese-astrology",
+            "divination",
+            "fortune-telling",
+            "nextjs",
+            "open-source",
+            "purple-star-astrology",
+            "typescript"
+          ],
+          "stars": 21785,
+          "forks": 4226,
+          "open_issues": 16,
+          "starGain": 96,
+          "heat": 96,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 238,
+          "created_at": "2026-05-01T05:09:59Z",
+          "pushed_at": "2026-12-23T10:22:30Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 89,
+            "community": 84,
+            "activity": 54,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "课堂校读 · GPT-6.2 Astra · Kimi K3.1 Pro · DeepSeek V4.1 Flash\n\n课堂录像 录像帧数 字幕句数 三家独立记录 分段对读 校订笔记 17&nbsp;集 1,604,675 23,282 51&nbsp;份 613&nbsp;段 26,337&nbsp;条\n\n版本 发布 收录范围 命盘 本命 大限 流年 原始数据 压缩后 v3.0 2026-05 1924–1983&nbsp;年 518,400 样本 — 5.5&nbsp;GB v4.0 2026-10 1950–2026&nbsp;年 674,976 ● ○ ○ 约&nbsp;57&nbsp;GB 161&nbsp;MB v5.0 2026-12 1950–2050&nbsp;年 885,360 ● ○ ○ 68.52&nbsp;GB 332&nbsp;MB v6.0 2026-12 1900–2099&nbsp;年 516,984 ● ● ● 1.790&nbsp;TB 30.16&nbsp;GB 最终版 2026-12 六十甲子 518,400 ● ● ● 2.362&nbsp;TB 38.58&nbsp;GB",
+            "features": [
+              "每集摘要共 344 条，附视频时间。",
+              "图文笔记配有 193 幅示意图和 26 张重绘命盘。重绘可能有误，引用时请对照课堂原文。",
+              "整理记录、脚本和早期提示词说明了当时如何对齐字幕、板书和画面。",
+              "笔记有误 请在待核清单点「补充线索」，写明听到了什么，或哪一笔看得更清楚。其他条目也可以直接反馈，附上集数和时间即可。",
+              "排盘有差异 请附能复现问题的示例、所选设置和预期结果。公开讨论时请隐去个人信息。",
+              "提交修正 欢迎补充测试、文档或排盘依据。修改排盘规则时，请一并附上可核对的出处，详见贡献指南。",
+              "12 月 14 日 复核当时的 196 条疑问，确认 122 条。余下 74 条的校订见本轮更新。",
+              "12 月 13 日 发布 v6.0，收录 1900–2099 年的 516,984 张盘。"
+            ],
+            "sections": [
+              "紫微斗数 · 开源排盘引擎",
+              "算法是公开的传统智慧，不应该被锁在围墙里",
+              "一、项目背景与现状",
+              "二、研究方法与工程实现",
+              "1. 「命宫在这里」，究竟是哪一格？",
+              "2. 从一段录像到一条可查的笔记",
+              "3. 同一个出生时刻，为什么排出两张盘？",
+              "4. 查一张盘，需要下载哪些文件？",
+              "三、项目成果",
+              "2.362 TB 的数据里有什么？",
+              "本轮更新（2026-12-15）",
+              "跟着课堂读",
+              "数据集与离线查询",
+              "按日期查一张盘"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 118862
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "pydantic/monty",
+          "owner": "pydantic",
+          "name": "monty",
+          "url": "https://github.com/pydantic/monty",
+          "homepage": "https://pydantic.dev/docs/monty/",
+          "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+          "language": "Rust",
+          "topics": [
+            "python",
+            "rust",
+            "sandbox",
+            "sandboxing"
+          ],
+          "stars": 9873,
+          "forks": 585,
+          "open_issues": 320,
+          "starGain": 118,
+          "heat": 118,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 1307,
+          "created_at": "2023-05-28T11:13:38Z",
+          "pushed_at": "2026-12-24T22:37:33Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 85.2,
+          "breakdown": {
+            "heat": 92,
+            "community": 75,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Monty A secure Python sandbox, written in Rust, for code written by AI.\n\nMonty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code. It comes in two forms: OSS Monty , the MIT licensed Python 3.15 sandbox you install as a package, and Agent Sandboxes , the same sandbox hosted in Pydantic Logfire.\n\nA new OSS Monty sandbox takes under 1ms from a running pool (Agent Sandboxes: about 20ms , over the network) compared to around 1500ms for a sandbox service.",
+            "features": [
+              "Introduction with the latency measurements",
+              "Comparison to alternatives: Docker, Pyodide, WASI,",
+              "Getting started with Python,",
+              "Security model, [resource",
+              "docs/ : the source of the documentation site",
+              "Contributing: how to contribute to Monty and which contributions we currently accept",
+              "Pydantic AI - Type-safe",
+              "Pydantic Logfire - AI-first,"
+            ],
+            "sections": [
+              "Install",
+              "Example",
+              "Documentation",
+              "Part of the Pydantic Stack"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5170
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Reukix/Reloc2",
+          "owner": "Reukix",
+          "name": "Reloc2",
+          "url": "https://github.com/Reukix/Reloc2",
+          "homepage": "",
+          "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+          "language": "Go",
+          "topics": [],
+          "stars": 587,
+          "forks": 161,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 201.3,
+          "heatBasis": "velocity",
+          "heatPercentile": 97,
+          "ageDays": 2,
+          "created_at": "2026-12-22T21:23:53Z",
+          "pushed_at": "2026-12-24T17:18:42Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 77.6,
+          "breakdown": {
+            "heat": 97,
+            "community": 53,
+            "activity": 71,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "基于 CVE-2026-114015 畸形叶证书绕过 与 Apple 网络定位（ /clls/wloc ）响应改写 的独立 Go 代理工具，纯标准库实现，无第三方依赖。\n\n- HTTP CONNECT 代理 （默认 0.0.0.0:8463 ）：仅对 5 个 Apple 定位域名执行 MITM，其余流量直接隧道透传； - Web 选点页与设置 API （默认 0.0.0.0:8464 ）：地图选点、地点搜索、精度与随机扰动、查询与清除； - 零客户端证书 ：iPhone 无需安装 CA 描述文件，无需代理工具开启 MITM； - 多端兼容 ：支持 Wi‑Fi 手动代理、Surge / Loon / Egern / Stash / Shadowrocket / Quantumult X 分流（含 Tailscale），以及 Linux 透明模式。\n\n- 仅修改 Wi‑Fi / 基站网络定位 （ gs-loc 返回值）， 不是 GPS 硬件定位 ；室外 GPS 信号强时仍会回到真实位置。 - 该工具利用系统证书解析漏洞进行 MITM，不是“破解证书固定”；已修复系统无法通过配置绕过。 - 仅拦截下列 5 个域名，且仅改写 /clls/wloc 的 HTTP 200 响应，其余路径原样透传：",
+            "features": [
+              "HTTP CONNECT 代理 （默认 0.0.0.0:8463 ）：仅对 5 个 Apple 定位域名执行 MITM，其余流量直接隧道透传；",
+              "Web 选点页与设置 API （默认 0.0.0.0:8464 ）：地图选点、地点搜索、精度与随机扰动、查询与清除；",
+              "零客户端证书 ：iPhone 无需安装 CA 描述文件，无需代理工具开启 MITM；",
+              "多端兼容 ：支持 Wi‑Fi 手动代理、Surge / Loon / Egern / Stash / Shadowrocket / Quantumult X 分流（含 Tailscale），以及 Linux 透明模式。",
+              "仅修改 Wi‑Fi / 基站网络定位 （ gs-loc 返回值）， 不是 GPS 硬件定位 ；室外 GPS 信号强时仍会回到真实位置。",
+              "该工具利用系统证书解析漏洞进行 MITM，不是“破解证书固定”；已修复系统无法通过配置绕过。",
+              "仅拦截下列 5 个域名，且仅改写 /clls/wloc 的 HTTP 200 响应，其余路径原样透传：",
+              "0.0.0.0:8463 ：代理端口（透明模式下为 TLS 监听端口）"
+            ],
+            "sections": [
+              "Reloc (SSL By Pass)",
+              "适用范围",
+              "快速开始",
+              "使用方式",
+              "方式一：iPhone Wi‑Fi 手动代理",
+              "方式二：代理软件分流 + Tailscale（推荐，支持蜂窝网络）",
+              "方式三：透明模式 / ARP 欺骗（Linux）",
+              "命令行参数",
+              "设置 API 与状态文件",
+              "工作原理",
+              "测试与实测",
+              "常见问题",
+              "项目结构",
+              "注意事项与限制"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10397
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "pola-rs/polars",
+          "owner": "pola-rs",
+          "name": "polars",
+          "url": "https://github.com/pola-rs/polars",
+          "homepage": "https://docs.polars.io",
+          "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+          "language": "Rust",
+          "topics": [
+            "arrow",
+            "dataframe",
+            "dataframe-library",
+            "dataframes",
+            "out-of-core",
+            "polars",
+            "python",
+            "rust"
+          ],
+          "stars": 40896,
+          "forks": 3345,
+          "open_issues": 3044,
+          "starGain": 22,
+          "heat": 22,
+          "heatBasis": "trending",
+          "heatPercentile": 75,
+          "ageDays": 2416,
+          "created_at": "2020-05-13T19:45:33Z",
+          "pushed_at": "2026-12-24T17:15:15Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.4,
+          "breakdown": {
+            "heat": 75,
+            "community": 87,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 71,
+            "devops": 41,
+            "ai": 47,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Polars is an analytical query engine written in Rust. Write your queries with the DataFrame API, in SQL, or mix both: they run through the same optimizer and the same engine. It is designed to be fast, easy to use and expressive. Key features are:\n\n- Fast : written from the ground up in Rust with multi-threaded, vectorized (SIMD) execution - Spill to disk : Operations that exceed available RAM can spill to disk - Expressive API : compose complex queries with powerful expressions - Extensible : extend Polars natively with custom code through I/O and Expression plugins - GPU support : optionally accelerate queries on NVIDIA GPUs - Interoperable : uses the Apache Arrow Columnar Format for zero-copy data sharing\n\nTo learn more, read the user guide or install this skill in your coding agent.",
+            "features": [
+              "Fast : written from the ground up in Rust with multi-threaded, vectorized (SIMD) execution",
+              "Spill to disk : Operations that exceed available RAM can spill to disk",
+              "Expressive API : compose complex queries with powerful expressions",
+              "Extensible : extend Polars natively with custom code through",
+              "GPU support : optionally accelerate queries on NVIDIA GPUs",
+              "Interoperable : uses the",
+              "Install the latest Rust compiler",
+              "Install maturin: pip install maturin"
+            ],
+            "sections": [
+              "Polars: Extremely fast Query Engine for DataFrames and SQL",
+              "Polars in action",
+              "DataFrame API",
+              "SQL",
+              "Mix both",
+              "Performance",
+              "Installation",
+              "Python",
+              "Contributing",
+              "Distributed Polars",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7202
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ],
+      "removedInReview": 2
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "khang99kl/ai-pentest",
+          "owner": "khang99kl",
+          "name": "ai-pentest",
+          "url": "https://github.com/khang99kl/ai-pentest",
+          "homepage": "https://khang99kl.github.io/ai-pentest/",
+          "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+          "language": "Python",
+          "topics": [
+            "ai-pentest",
+            "ai-security",
+            "cli",
+            "owasp",
+            "penetration-testing",
+            "python",
+            "security-audit",
+            "security-tools"
+          ],
+          "stars": 1172,
+          "forks": 14,
+          "open_issues": 2,
+          "starGain": null,
+          "heat": 401.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 91,
+          "ageDays": 3,
+          "created_at": "2026-12-22T00:14:01Z",
+          "pushed_at": "2026-12-22T03:42:54Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 76.3,
+          "breakdown": {
+            "heat": 91,
+            "community": 52,
+            "activity": 57,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 55,
+            "backend": 40,
+            "devops": 83,
+            "ai": 47,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🔥 最强 AI渗透 · Web 安全评估 — 自测 100% 通过 · 实时最新版 + 内测版（免费）\n\n- 一站式覆盖 ：被动检查 / SPA·JS AST / 参数 fuzzing / OpenAPI / 越权 / XSS·DOMXSS / OAuth / 竞态 / WS / 缓存 / 限速 / 账号池 全链路 - 验证与重放 ：自带 verify/replay 模块，误报可复核 - 报告齐全 ：HTML / JSON / DOCX / SARIF / PDF 一次导出 - 实时最新版 ：主线每日推送，Releases 永远最新（v3.4.2 → 滚动） - 内测版（免费） ：更强预置 + 私有探针集，群内成员可试用；公开版同样可用\n\nAI渗透 是一套 Python Web 安全评估工具包（ShopSec Editable Edition）：面向 你拥有或已获书面授权 的资产，做被动检查、SPA/JS 端点枚举（tree-sitter AST）、参数 fuzzing、OpenAPI/Schema 测试、验证/重放与多格式报告（HTML/JSON/DOCX/SARIF/PDF）。",
+            "features": [
+              "一站式覆盖 ：被动检查 / SPA·JS AST / 参数 fuzzing / OpenAPI / 越权 / XSS·DOMXSS / OAuth / 竞态 / WS / 缓存 / 限速 / 账号池 全链路",
+              "验证与重放 ：自带 verify/replay 模块，误报可复核",
+              "报告齐全 ：HTML / JSON / DOCX / SARIF / PDF 一次导出",
+              "实时最新版 ：主线每日推送，Releases 永远最新（v3.4.2 → 滚动）",
+              "内测版（免费） ：更强预置 + 私有探针集，群内成员可试用；公开版同样可用",
+              "被动检查 / SPA / JS AST 分析 / API 矩阵 / 越权(authz) / XSS / DOMXSS / OAuth / 竞态(race) / WS / 缓存 / 限速(throttle) / 账号池 / 报告导出（SARIF / DOCX / PDF）",
+              "自带验证与重放模块，输出 HTML / JSON / DOCX / SARIF / PDF 报告",
+              "仅限对 你拥有或已获得书面授权 的目标使用。"
+            ],
+            "sections": [
+              "AI渗透｜面向授权的 Web 安全评估工具包",
+              "🏆 为什么称最强 AI渗透（自测口径）",
+              "📊 配套证明（项目自测 · v3.4.2）",
+              "它是什么",
+              "模块一览",
+              "界面预览",
+              "快速开始",
+              "使用须知 / Disclaimer",
+              "常见问题",
+              "许可"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2587
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "yetone/alma",
+          "owner": "yetone",
+          "name": "alma",
+          "url": "https://github.com/yetone/alma",
+          "homepage": "https://alma.now",
+          "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "language": "Go",
+          "topics": [],
+          "stars": 1443,
+          "forks": 266,
+          "open_issues": 13,
+          "starGain": null,
+          "heat": 494.8,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 1,
+          "created_at": "2026-12-24T12:09:19Z",
+          "pushed_at": "2026-12-25T01:31:50Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.3,
+          "breakdown": {
+            "heat": 98,
+            "community": 60,
+            "activity": 83,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Alma is an AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex and pi agent as a chat, tells you which one needs you, and lets you answer from your desk or your phone. It also has its own agent with every major model provider, skills, MCP, a built-in browser and local memory.\n\nRequirements: Go (version in desktop-native/go.mod ), Node.js 22+, pnpm 10.\n\npnpm install pnpm build:server bin/server.mjs, the alma-server bundle cd desktop-native && go run . the desktop app; it starts alma-server on 23001+",
+            "features": [],
+            "sections": [
+              "Alma",
+              "Repository layout",
+              "Building",
+              "Tests",
+              "Contributing",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 2483
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "localsend/localsend",
+          "owner": "localsend",
+          "name": "localsend",
+          "url": "https://github.com/localsend/localsend",
+          "homepage": "https://localsend.org",
+          "description": "An open-source cross-platform alternative to AirDrop",
+          "language": "Dart",
+          "topics": [
+            "dart",
+            "file-sharing",
+            "flutter",
+            "flutter-apps"
+          ],
+          "stars": 106095,
+          "forks": 6243,
+          "open_issues": 1200,
+          "starGain": 258,
+          "heat": 258,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 1470,
+          "created_at": "2022-12-16T00:46:07Z",
+          "pushed_at": "2026-12-14T16:11:33Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 93,
+            "activity": 23,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "[Homepage][homepage] • [Discord][discord] • [GitHub][github] • [Codeberg][codeberg]\n\nLocalSend is a free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection.\n\n- About - Sponsors - Screenshots - Download - How It Works - Dependency Hierarchy - Getting Started - Command Line Interface - Contributing - Translation - Bug Fixes and Improvements - Troubleshooting - Building - Android - iOS - macOS - Windows - Linux",
+            "features": [
+              "About",
+              "Sponsors",
+              "Screenshots",
+              "Download",
+              "How It Works",
+              "Dependency Hierarchy",
+              "Getting Started",
+              "Command Line Interface"
+            ],
+            "sections": [
+              "LocalSend",
+              "About",
+              "Sponsors",
+              "Screenshots",
+              "Download",
+              "Setup",
+              "How It Works",
+              "Dependency Hierarchy",
+              "Getting Started",
+              "Command Line Interface",
+              "Contributing",
+              "Translation",
+              "Bug Fixes and Improvements",
+              "Troubleshooting"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 14263
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Setups-Works/getfoss",
+          "owner": "Setups-Works",
+          "name": "getfoss",
+          "url": "https://github.com/Setups-Works/getfoss",
+          "homepage": "https://getfoss.space",
+          "description": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub API",
+          "language": "TypeScript",
+          "topics": [
+            "app-store",
+            "foss",
+            "github-api",
+            "nextjs",
+            "open-source"
+          ],
+          "stars": 1115,
+          "forks": 64,
+          "open_issues": 19,
+          "starGain": null,
+          "heat": 228.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 18,
+          "created_at": "2026-12-07T05:56:17Z",
+          "pushed_at": "2026-12-24T12:55:04Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81,
+          "breakdown": {
+            "heat": 95,
+            "community": 55,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 70,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Discover and download free, open-source apps for Android, iOS, Windows, macOS, Linux and the web , all in one place. Every download links straight to the developer's own GitHub release. No accounts needed.\n\nVisit getfoss.space &nbsp;·&nbsp; Submit your app &nbsp;·&nbsp; Report a bug &nbsp;·&nbsp; Contribute &nbsp;·&nbsp; Sponsor\n\nCreated by Nitheesh Rajendran &nbsp;·&nbsp; an open-source project by Setups Works",
+            "features": [
+              "Automatic. Be public on GitHub with an open-source license, publish a release with installable files, and add a topic such as android , ios ",
+              "Request a listing. Not there yet? Open getfoss.space/submit , paste your repo URL and press Request listing . The checker shows what's missi",
+              "Open an issue. Use the app request template.",
+              "Browse open-source apps by platform (Android, iOS, Windows, macOS, Linux, Web) from a catalog of several hundred apps, refreshed daily.",
+              "Download directly. App pages list one direct download per platform, picked from the latest GitHub release (checksums, sources and debug buil",
+              "Install from the command line. Repos that publish npm, pip, cargo, brew, docker, winget, apt… packages show copyable install commands taken ",
+              "Search everything. Filter by Apps, Repositories and Developers, plus platform. Results include repos beyond the catalog, with badges ( No li",
+              "See the app. Real app icons (found in the repo, never the owner's profile photo) and screenshots pulled from the README."
+            ],
+            "sections": [
+              "The open-source app store",
+              "About",
+              "List your open-source app",
+              "What it does",
+              "How it works",
+              "Quick start",
+              "Scripts",
+              "Configuration",
+              "Which apps are listed",
+              "Admin panel",
+              "Project layout",
+              "Mobile app",
+              "Contributing",
+              "Author and maintainers"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12337
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "2dust/v2rayNG",
+          "owner": "2dust",
+          "name": "v2rayNG",
+          "url": "https://github.com/2dust/v2rayNG",
+          "homepage": "https://v2rayng.2dust.link",
+          "description": "A V2Ray client for Android, support Xray core and v2fly core",
+          "language": "Kotlin",
+          "topics": [
+            "android",
+            "proxy",
+            "shadowsocks",
+            "socks5",
+            "trojan",
+            "v2fly",
+            "v2ray",
+            "vless"
+          ],
+          "stars": 68429,
+          "forks": 8971,
+          "open_issues": 21,
+          "starGain": 84,
+          "heat": 84,
+          "heatBasis": "trending",
+          "heatPercentile": 72,
+          "ageDays": 2781,
+          "created_at": "2019-05-15T02:15:31Z",
+          "pushed_at": "2026-12-25T01:47:21Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 79.1,
+          "breakdown": {
+            "heat": 72,
+            "community": 92,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A V2Ray client for Android, support Xray core and v2fly core\n\n- geoip.dat and geosite.dat files are in Android/data/com.v2ray.ang/files/assets (path may differ on some Android device) - download feature will get enhanced version in this repo (note: it needs a working proxy) - latest official domain list and ip list can be imported manually - possible to use a third-party dat file in the same folder, like h2y\n\n- geoip.dat 和 geosite.dat 文件位于 Android/data/com.v2ray.ang/files/assets （部分设备路径可能不同） - 下载功能将获取该 仓库 中的增强版本（注意：此功能需要一个可用的代理） - 最新官方 域名列表 和 IP 列表 可手动导入 - 也可在同一文件夹中使用第三方 dat 文件，例如 h2y",
+            "features": [
+              "geoip.dat and geosite.dat files are in Android/data/com.v2ray.ang/files/assets (path may differ on some Android device)",
+              "download feature will get enhanced version in this repo (note: it needs a working proxy)",
+              "latest official domain list and ip list can be imported manually",
+              "possible to use a third-party dat file in the same folder, like h2y",
+              "geoip.dat 和 geosite.dat 文件位于 Android/data/com.v2ray.ang/files/assets （部分设备路径可能不同）",
+              "下载功能将获取该 仓库 中的增强版本（注意：此功能需要一个可用的代理）",
+              "最新官方 域名列表 和 IP 列表 可手动导入",
+              "也可在同一文件夹中使用第三方 dat 文件，例如 h2y"
+            ],
+            "sections": [
+              "v2rayNG",
+              "Download / 下载",
+              "Geoip and Geosite",
+              "Geoip 与 Geosite",
+              "Development guide / 开发指南",
+              "Note",
+              "提示",
+              "GPG Verification / GPG 签名校验",
+              "Fingerprint / 公钥指纹",
+              "Community / 社区"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4204
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pbakaus/impeccable",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "category": "ai",
+      "lastPushed": "2026-12-23",
+      "times": 2
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "ollama/ollama",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 2
+    },
+    {
+      "full_name": "hacksider/Deep-Live-Cam",
+      "category": "ai",
+      "lastPushed": "2026-12-23",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 2
+    },
+    {
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 1
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "Pinvou/pinvou-agent",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "nautechsystems/nautilus_trader",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-11-27",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "category": "ai",
+      "score": 3
+    },
+    {
+      "full_name": "alekseevgrigory/mcp-inspector",
+      "category": "tools",
+      "score": 3.5
+    },
+    {
+      "full_name": "anil-lopez35/httpie-desktop",
+      "category": "tools",
+      "score": 3.5
+    }
+  ]
+}

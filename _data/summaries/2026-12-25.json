@@ -1,0 +1,82 @@
+{
+  "pingdotgg/t3code": {
+    "summary_zh": "把本机编码代理统一收进一个控制面的开源客户端：T3 Code 在本机运行 Claude Code、Codex、OpenCode、Grok Build、Antigravity、Kiro、Pi、Muse Code、GitHub Copilot 及任意 ACP 代理，在桌面、Web、iOS 与 Android 上共享同一套线程。不转售 token，沿用用户已有订阅；每个线程可使用独立 git worktree，查看 diff 后一键提交、推送并开 PR；支持局域网、Tailscale 或 T3 Connect 远程连接。111,049★、MIT、TypeScript，仓库成立约 319 天。",
+    "highlight_zh": "适合同时订阅多个编码代理、又希望离开工位后仍能审批与接管的开发者；远程访问会把本机代理能力暴露给连接设备，需妥善保管凭据。"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "summary_zh": "把网站逆向成带类型 API 客户端的工具：由浏览器（人工或代理驱动）访问目标站点并录制 HAR 流量，再让配置的模型据此生成可运行的客户端，覆盖 Python、JS/TS、Go、Java、C#、PHP、Ruby、C 与 PowerShell。默认代理模式通过 Playwright/Chrome DevTools MCP 或 Vercel agent-browser 采集，手动模式调用本机 Chrome；提供 RAE Desktop 预览与 CLI/代理接口。10,071★、MIT、Python，成立约 366 天。",
+    "highlight_zh": "适合把无公开 API 的站点接入自动化流水线；生成代码依赖网站私有接口，站点改版即失效，且抓取与逆向需确认目标站点条款与授权。"
+  },
+  "awslabs/aidlc-workflows": {
+    "summary_zh": "AWS Labs 开源的 AI-DLC（AI 驱动开发生命周期）工作流规则：一套与宿主无关的核心，原生接入 Claude Code、Kiro CLI/IDE、Codex CLI、Cursor、opencode 与 GitHub Copilot，把编码助手纳入分阶段、可验证的交付流程。提供安装器部署 `aidlc` 命令与各宿主运行时，原生安装不依赖 Bun/Node，也可手工复制运行时；规则与指南文档随仓库公开。7,318★、MIT-0、TypeScript，成立约 406 天。",
+    "highlight_zh": "适合需要可审计流程的团队；规则较重，会增加交互轮次与 token 消耗，项目仍处快速迭代期（issue 444 条）。"
+  },
+  "Thysrael/Horizon": {
+    "summary_zh": "自建 AI 新闻雷达：聚合多路信息源，经模型筛选、排序与摘要后，每天生成中英文简报，并提供 MCP 接口与飞书机器人等推送方式。Python 项目，用 uv 管理依赖，配置集中在本地，可自行部署与定制信息源；仓库附在线演示与站点。16,993★、MIT、Python，成立约 308 天。",
+    "highlight_zh": "适合想以较低成本获得个性化每日简报的开发者与信息工作者；质量取决于信息源与所选模型，摘要结论应回原文核对。"
+  },
+  "xerj-org/xerj": {
+    "summary_zh": "单二进制 AI 原生检索引擎兼 MCP 服务：用 Rust 实现的 XERJ 可索引代码、文档、日志、JSONL/CSV 与 PDF，提供 BM25 全文、向量与混合检索，以及无需 grep 的代码搜索、代理记忆与 RAG。对外兼容 Elasticsearch API，内置 MCP 服务；Corpus Hub 提供数百个参考语料。rc.106 起模型包附带 XERJ Query-1.5「facts」模型，三副本投票并对不确定问题拒答，当前版本 rc.107。27,996★、Apache-2.0、Rust，成立约 178 天。",
+    "highlight_zh": "适合搭建代理记忆或本地 RAG 的团队；仍属 rc 预发布阶段，官方评测为自测口径，大命名空间下首问延迟可达数十秒，建议用自有语料复核。"
+  },
+  "TencentCloud/Octop": {
+    "summary_zh": "腾讯云开源的多人多代理自托管 AI 助手：单进程启动，提供 Web 控制台、CLI、HTTP/SSE/WebSocket 及飞书、钉钉、QQ、微信、Telegram、Discord、企业微信等入口。支持 JWT 多用户隔离、工具审批、Shell 命令护栏与 PII 脱敏，内置专家库/专家市场与 16 种人格模板，提供 Connector 生态（OAuth + MCP）、ACP 接入 IDE 及 AgentTeams（Beta）多专家协作。工作区后端可选本地磁盘、Docker 沙箱、PostgreSQL、COS/S3，记忆随工作区迁移，自带知识库 RAG。13,979★、MIT、Python，成立约 170 天。",
+    "highlight_zh": "适合在家庭或小团队内网私有部署；多用户共享实例需做好鉴权与网络隔离，接入第三方 Connector 等于把权限授予代理。"
+  },
+  "affaan-m/ECC": {
+    "summary_zh": "面向编码代理的增强系统：以插件 `ecc@ecc` 形式覆盖 Claude Code 及 Codex、OpenCode、Cursor 等宿主，打包 skills、instincts、memory、security 与研究优先的开发流程；提供 `ecc-universal`、`ecc-agentshield` npm 包与 GitHub App。开源部分 MIT 永久免费，另设私有仓库的付费托管版 ECC Pro，由单一维护者高频迭代。328,175★、MIT、JavaScript，成立约 341 天。",
+    "highlight_zh": "适合重度使用编码代理、希望统一技能与护栏的团队；务必只从官方仓库、npm 与官方插件源安装，第三方镜像存在被投放风险。"
+  },
+  "farion1231/cc-switch": {
+    "summary_zh": "跨平台桌面多合一配置工具：一键切换 API 服务商，集中管理 MCP、Skills 与 Prompts，覆盖 Claude Code、Codex、Gemini CLI、Grok Build、OpenCode、Hermes、DeepSeek Harness、GitHub Copilot CLI、WorkBuddy 等二十余个工具，免去手改 JSON/TOML/YAML。基于 Tauri 构建，支持主流桌面系统；官方声明唯一官网为 ccswitch.io。163,807★、MIT、Rust，成立约 507 天。",
+    "highlight_zh": "适合同时管理多个编码代理与 API 服务商的开发者；工具会读写各助手配置与密钥，并含赞助商推广链接，需认准官网并保护本机密钥。"
+  },
+  "twbs/bootstrap": {
+    "summary_zh": "长期维护的响应式前端框架。默认分支已进入 Bootstrap 6 开发周期（当前 6.0.0-alpha.2），5.x 仍在 v5-dev 分支维护；提供网格、预置组件、Sass 源文件与原生 JS 插件，可通过 npm、yarn、bun、Composer、NuGet 安装。175,659★、MIT、JavaScript，仓库成立约 15 年。",
+    "highlight_zh": "适合需要稳定组件与样式规范的 Web 团队；升级前需明确停留在 5.x 还是跟进 6.0 alpha，并在目标浏览器矩阵回归测试。"
+  },
+  "microsoft/playwright": {
+    "summary_zh": "微软开源的浏览器自动化与端到端测试框架：一套 TypeScript API 驱动 Chromium、Firefox 与 WebKit。除 Playwright Test 运行器、Library 与 VS Code 扩展外，新增面向编码代理的 Playwright CLI 与面向 LLM 自动化的 Playwright MCP，均可复用同一自动化内核。103,357★、Apache-2.0、TypeScript，成立约 2,596 天。",
+    "highlight_zh": "适合前端与测试团队，也适合把浏览器交给代理的场景；面向代理的自动化扩大了可操作面，需隔离凭据与可访问范围。"
+  },
+  "elvisc06/antigravity-context-viewer": {
+    "summary_zh": "Google Antigravity 的上下文与额度查看工具：实时展示上下文窗口构成与单次请求明细，追踪 5 小时/7 天模型配额、首字延迟与生成速度，支持多账号自动切换、52 周 token 本地台账，以及 12 卡片工作台、上下文树图与请求账本；界面支持 21 种语言。v1.1.50 于 2026-12-25 发布。3,818★、MIT、JavaScript，成立约 431 天。",
+    "highlight_zh": "适合重度使用 Antigravity 或多账号管理额度的开发者；依赖宿主私有接口与界面结构，升级后可能短期失效或读数偏差。"
+  },
+  "Renhuai123/ziwei-doushu": {
+    "summary_zh": "开源紫微斗数排盘引擎：以倪海厦《天纪》体系为基准，公开完整排盘算法、四化系统、格局知识库与古籍原文，并附课堂校读资料（17 集录像逐帧整理、26,337 条带时间标记的笔记）。按六十甲子推排 518,400 张命盘、约 8.96 亿段解读，压缩后数据集约 38.58 GB。21,785★、MIT、TypeScript，成立约 238 天。",
+    "highlight_zh": "适合传统术数研究与大规模数据生成场景；属文化资料与数据工程，不具预测效力，且全量数据体量巨大、体系口径与其它流派不同。"
+  },
+  "pydantic/monty": {
+    "summary_zh": "Pydantic 开源的轻量 Python 沙箱，用 Rust 编写，专门运行模型生成的代码：池化后从运行池检出沙箱实例不到 1 毫秒（网络托管版约 20 毫秒，对比常见沙箱服务约 1.5 秒）。沙箱内没有文件系统、环境变量与网络，只能通过宿主传入的函数与挂载与外界交互；提供 Python、JavaScript/TypeScript 与 Rust 包。9,873★、MIT、Rust，成立约 1,307 天。",
+    "highlight_zh": "适合需要在服务端执行模型生成代码的平台；实现的是 Python 子集，第三方库与部分语法不可用，安全边界取决于宿主暴露的函数。"
+  },
+  "Reukix/Reloc2": {
+    "summary_zh": "基于 CVE-2026-114015 畸形叶证书绕过与 Apple 网络定位（/clls/wloc）响应改写的独立 Go 代理：仅对 5 个 Apple 定位域名做 MITM，其余流量原样透传，iPhone 无需安装 CA 描述文件；提供地图选点的 Web 页面与设置 API（精度、随机扰动、查询与清除），兼容 Wi-Fi 手动代理、主流代理客户端分流及 Linux 透明模式。587★、AGPL-3.0、Go，成立 2 天。",
+    "highlight_zh": "仅适用于自有或获明确授权的设备与网络；只改写网络定位而非 GPS 硬件定位，且 iOS 27.3.1、18.7.13、17.7.12 及之后已修复，升级即失效。"
+  },
+  "pola-rs/polars": {
+    "summary_zh": "Rust 编写的 DataFrame 与 SQL 查询引擎：DataFrame API 与 SQL 共用同一优化器与执行引擎，支持多线程向量化（SIMD）执行、超内存时溢写磁盘、原生 I/O 与表达式插件、可选 NVIDIA GPU 加速，并以 Apache Arrow 列式格式实现零拷贝互操作，提供 Python、Rust、Node.js、R 绑定。40,896★、MIT、Rust，成立约 2,416 天。",
+    "highlight_zh": "适合重负载单机数据分析与量化场景；与 pandas 生态并非完全兼容，升级时需留意 API 演化与扩展库支持情况。"
+  },
+  "khang99kl/ai-pentest": {
+    "summary_zh": "面向授权资产的 Python Web 安全评估工具包（ShopSec Editable Edition）：覆盖被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI/Schema 测试，以及越权、XSS/DOMXSS、OAuth、竞态、WebSocket、缓存、限速、账号池等模块，内置 verify/replay 复核与 HTML/JSON/DOCX/SARIF/PDF 报告导出，提供 CLI 与配置页。1,172★、Python，仓库成立 3 天。",
+    "highlight_zh": "模块覆盖广、可直接运行，但「最强」「自测 100% 通过」均为作者自述，项目极新（14 fork、2 issue），建议仅在隔离实验环境的授权目标上验证。"
+  },
+  "yetone/alma": {
+    "summary_zh": "跨五端的 AI 代理宿主与图形客户端：桌面端以 Go + Mygo 原生实现，覆盖 macOS、Windows、Linux，移动端为 iOS（Swift 6/SwiftUI）与 Android（Kotlin/Compose）；把 Claude Code、Codex、pi 等代理显示为对话，提示哪一个在等待回复。自带代理支持多家模型供应商、技能、MCP、内置浏览器与本地记忆，并通过端到端加密中继连接手机与桌面；仓库含 Electron 版 Node 后端与 Go 移植。1,443★、MIT、Go，成立 1 天。",
+    "highlight_zh": "架构完整度超出一般新项目，但成立仅一天、Go 端口未完全替代 Node，跨端中继与密钥安全需审查，建议尝鲜而非生产依赖。"
+  },
+  "localsend/localsend": {
+    "summary_zh": "开源的跨平台 AirDrop 替代品：在局域网内通过 REST API 与 HTTPS 直接在附近设备间传输文件与消息，无需互联网或第三方服务器；覆盖 Android、iOS、macOS、Windows、Linux 并提供命令行接口，多语言界面与各平台分发包齐全。106,095★、Apache-2.0、Dart/Flutter，成立约 1,470 天。",
+    "highlight_zh": "适合跨系统的本地文件互传；部分企业或公共 Wi-Fi 会阻断局域网发现，公共网络下需留意陌生人投送与文件来源。"
+  },
+  "Setups-Works/getfoss": {
+    "summary_zh": "基于 GitHub API 的开源应用目录：以应用商店式界面汇总 Android、iOS、Windows、macOS、Linux 与 Web 的免费开源应用，展示图标、截图与说明，下载直接跳转至开发者自己的 GitHub Release，不托管任何文件、无需账号；项目自身以 MIT 开源并提供应用提交入口。1,115★、MIT、TypeScript，成立约 18 天。",
+    "highlight_zh": "适合发现开源替代软件；目录数据来自 GitHub 公开接口，收录与安全仍取决于原项目，项目尚新（64 fork、19 issue），维护持续性待观察。"
+  },
+  "2dust/v2rayNG": {
+    "summary_zh": "Android 上的 V2Ray 客户端，支持 Xray 与 v2fly 核心：提供订阅与配置管理、分享链接导入，以及 geoip.dat / geosite.dat 数据管理（可手动导入官方或第三方数据）；仓库包含 Android 工程与内核 AAR（AndroidLibXrayLite / AndroidLibV2rayLite）的编译说明。68,429★、GPL-3.0、Kotlin，成立约 2,781 天。",
+    "highlight_zh": "长期维护的老牌客户端，功能成熟；代理工具的使用须遵守所在地区法律法规，第三方订阅与配置文件需自行评估来源与隐私影响。"
+  }
+}

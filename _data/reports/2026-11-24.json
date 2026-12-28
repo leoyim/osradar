@@ -8,7 +8,7 @@
   "stats": {
     "candidates": 899,
     "unclassified": 72,
-    "selected": 20,
+    "selected": 19,
     "suppressedByHistory": 324,
     "sameDateExempt": 0,
     "removed": 1,
@@ -754,88 +754,6 @@
             "hasInstall": false,
             "hasDemo": true,
             "length": 15449
-          },
-          "guard": {
-            "score": 0,
-            "signals": []
-          }
-        },
-        {
-          "rank": 3,
-          "full_name": "Zen-Labs-Corp/hatamoto",
-          "owner": "Zen-Labs-Corp",
-          "name": "hatamoto",
-          "url": "https://github.com/Zen-Labs-Corp/hatamoto",
-          "homepage": "https://hatamoto.dev",
-          "description": "Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates",
-          "language": "Go",
-          "topics": [
-            "cms",
-            "go",
-            "golang",
-            "headless-cms",
-            "mcp",
-            "postgres",
-            "self-hosted",
-            "seo"
-          ],
-          "stars": 488,
-          "forks": 11,
-          "open_issues": 5,
-          "starGain": null,
-          "heat": 78.2,
-          "heatBasis": "velocity",
-          "heatPercentile": 90,
-          "ageDays": 28,
-          "created_at": "2026-10-27T03:50:28Z",
-          "pushed_at": "2026-11-24T01:22:13Z",
-          "license": "Apache-2.0",
-          "rating": 3.5,
-          "composite": 75,
-          "breakdown": {
-            "heat": 90,
-            "community": 46,
-            "activity": 61,
-            "maturity": 100
-          },
-          "roleScores": {
-            "all": 100,
-            "frontend": 100,
-            "backend": 18,
-            "devops": 14,
-            "ai": 31,
-            "data": 18
-          },
-          "readme": {
-            "path": "README.md",
-            "excerpt": "The batteries-included CMS for the agentic era: builder, SEO, caching, forms, redirects, AI analytics, auto linking, entities, schema, Media optimizer and MCP in one Go binary plus Postgres. Open source, no plugin stack, no PHP, no Node, install stats on by default, one switch to turn them off.\n\nWebsite · Docs · Docs in this repo · Get started · Plugins · Themes · Roadmap · Security\n\ngit clone https://github.com/Zen-Labs-Corp/hatamoto.git && cd hatamoto docker compose up",
-            "features": [
-              "A fast, server-rendered site with a good default theme, a blog and pages.",
-              "A proper blog editor and a visual page editor . Admin guide",
-              "WordPress import that keeps every old URL working, with a URL audit. Move your site",
-              "AI-crawler analytics (which AI read which page, and did it send visitors), llms.txt , JSON-LD and a knowledge graph. AI and SEO",
-              "Sandboxed one-click plugins and themes (WebAssembly), nothing to compile. Plugins, Themes",
-              "An MCP server , so AI agents can write and publish through the CMS. MCP",
-              "Signed releases with automatic updates you control. Updates, docs/UPGRADES.md"
-            ],
-            "sections": [
-              "Get started",
-              "A look around",
-              "Write and build pages",
-              "See who reads your site, people and AI",
-              "Let agents publish through MCP",
-              "Move from WordPress without losing a URL",
-              "Plugins and updates you can trust",
-              "Themes",
-              "Features",
-              "How it fits together",
-              "Run it in production",
-              "Contribute",
-              "Licence"
-            ],
-            "hasInstall": false,
-            "hasDemo": true,
-            "length": 13279
           },
           "guard": {
             "score": 0,
