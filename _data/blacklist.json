@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 165,
-    "publicCount": 92,
+    "count": 173,
+    "publicCount": 99,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -114,23 +114,30 @@
       {
         "id": "star-farm-2026-12",
         "label": "「刷星」流量造假（12 月）",
-        "window": "2026-12-03 — 2026-12-28",
-        "repos": 6,
-        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。 12-23 期归集第 3 个条目 PopostAI/popost：仓库成立 34 天、8,907 星而仅 3 条未结 issue；抽样 94 个近期点星账号中 55 个注册于 35 天内、44 个注册于 3 天内、69 个名下无公开仓库，多个账号集中在 12-22 至 12-23 出现且命名带有平台后缀；近期 100 条事件中 95 条为点星。 12-28 期归集第 6 个条目 Zen-Labs-Corp/hatamoto：仓库成立 62 天、2,524 星而 fork 达 1,066（fork/星标约 42%）、watcher 仅 6；抽样 28 个点星账号中 11 个（39.3%）注册于近 30 天内、9 个零仓库、11 个为批量后缀命名；最新 100 个 fork 的账号抽样中 35% 为近 30 天内注册、28% 同类命名，多个账号同时出现在点星与 fork 名单；该仓库曾于 11-24 期入选，本次一并回溯撤下。"
+        "window": "2026-12-03 — 2026-12-29",
+        "repos": 8,
+        "note": "两个仓库的星标增长与社区互动、账号画像明显不一致。其一为 344 星标对应 0 watcher、0 issue，抽样 9 个星标账号中 5 个已注销、6 个零仓库、5 个在星标前 3 天内注册，并以未签名的大体积可执行文件作为主要分发形态；其二为 10,798 星标对应 3.8% 的 fork 率，星标集中在 24 分钟窗口内，抽样 14 个账号中 9 个零仓库，个别账号注册后 28 秒即完成星标，仓库主体为付费服务入口。判定只依据可复核的公开事实，不对作者动机作推断；两项均未进入公开推荐位。 12-23 期归集第 3 个条目 PopostAI/popost：仓库成立 34 天、8,907 星而仅 3 条未结 issue；抽样 94 个近期点星账号中 55 个注册于 35 天内、44 个注册于 3 天内、69 个名下无公开仓库，多个账号集中在 12-22 至 12-23 出现且命名带有平台后缀；近期 100 条事件中 95 条为点星。 12-28 期归集第 6 个条目 Zen-Labs-Corp/hatamoto：仓库成立 62 天、2,524 星而 fork 达 1,066（fork/星标约 42%）、watcher 仅 6；抽样 28 个点星账号中 11 个（39.3%）注册于近 30 天内、9 个零仓库、11 个为批量后缀命名；最新 100 个 fork 的账号抽样中 35% 为近 30 天内注册、28% 同类命名，多个账号同时出现在点星与 fork 名单；该仓库曾于 11-24 期入选，本次一并回溯撤下。 12-29 期新增 2 个条目：KrisWuli006/k-graph-saas（当日 +981 星，83 个点星中 80 个集中在 22 分钟内，点星账号 81% 零粉丝、51% 仓库不超过 1 个，近期 17 个 fork 账号呈同类自动命名）与 Albert-Weasker/niubigeo（单小时 53 个点星，抽样 58 个账号中 76% 零仓库、41% 注册不足 30 天，出现 alimafjan 等同词根多账号成组点星）。"
       },
       {
         "id": "off-topic-internal",
         "label": "收录边界（内部留痕）",
         "window": "2026-12 —",
-        "repos": 15,
-        "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。"
+        "repos": 16,
+        "note": "主体虽为技术项目，但主要卖点落在规避平台或模型的安全机制、账号矩阵运营等方向，不进入推荐位；此类判定仅内部留痕，不在站点公开展示。 12-29 期新增 LiteLoaderCC/LiteloaderCC（以客户端设备检测规避为核心卖点，仅内部留痕）。"
       },
       {
         "id": "installer-wave-2026-12",
         "label": "音频软件「落地页引流」批量投放（12 月）",
-        "window": "2026-12-22 — 2026-12-24",
-        "repos": 3,
-        "note": "三个账号在 2026-12-22 22:44:35Z—22:44:39Z 的 4 秒窗口内先后创建，分别以三款商业音频插件（Air Music Tech 的 Strike 2、Vacuum Pro、Xpand!2）的 Windows 版本为标题。三个仓库的创建与更新时间逐秒对应，提交历史各 9 条且信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生；目录结构一致，均为 docs/ 落地页（约 2.6—2.8 KB 的 index.html 与 app/dom/site 三个打包脚本）、README.md（约 3.7—3.9 KB）、LICENSE（724 B）、CHANGELOG.md 与 assets/ 下同一组预览图（两个仓库的深色与浅色按钮 SVG 均为 439,660 字节），另附 files/、cmd/、lib/、bin/ 等目录下 700—1,900 字节的占位文件，语言标注混杂 Go、Rust、Ruby、TypeScript，无可运行实现与构建链；README 版式一致，首屏为「Open Install Guide」按钮指向仓库自身的 GitHub Pages，正文为固定六段模板，并注明与厂商无关；落地页脚本声明安装地址在运行时解析、不写入仓库。三个仓库星标 222 / 214 / 220，fork 与 issue 均为 0，watcher 为 0，近期 100 条公开事件全部为点星事件，抽样账号命名呈现投放特征（如 code-proxy-slow01、CommitTeam47、codeforgesun8262）。申报的 20 个主题词中混入 control-systems、drones、elt、etl、pixhawk、workflow-orchestration 等与正文无关的方向词。判定只依据可复核的公开事实，不对作者动机作推断；此类项目不作为推荐内容，也不展示其下载入口。"
+        "window": "2026-12-22 — 2026-12-29",
+        "repos": 4,
+        "note": "三个账号在 2026-12-22 22:44:35Z—22:44:39Z 的 4 秒窗口内先后创建，分别以三款商业音频插件（Air Music Tech 的 Strike 2、Vacuum Pro、Xpand!2）的 Windows 版本为标题。三个仓库的创建与更新时间逐秒对应，提交历史各 9 条且信息一一对应（创建仓库 / 搭建文档站 / 补充预览图 / 撰写 README / 更新名目 / 上传落地页 / 修改安装命令地址），其中 2026-12-24T14:15:07Z 的「Update installer command URL」在三个仓库中同秒发生；目录结构一致，均为 docs/ 落地页（约 2.6—2.8 KB 的 index.html 与 app/dom/site 三个打包脚本）、README.md（约 3.7—3.9 KB）、LICENSE（724 B）、CHANGELOG.md 与 assets/ 下同一组预览图（两个仓库的深色与浅色按钮 SVG 均为 439,660 字节），另附 files/、cmd/、lib/、bin/ 等目录下 700—1,900 字节的占位文件，语言标注混杂 Go、Rust、Ruby、TypeScript，无可运行实现与构建链；README 版式一致，首屏为「Open Install Guide」按钮指向仓库自身的 GitHub Pages，正文为固定六段模板，并注明与厂商无关；落地页脚本声明安装地址在运行时解析、不写入仓库。三个仓库星标 222 / 214 / 220，fork 与 issue 均为 0，watcher 为 0，近期 100 条公开事件全部为点星事件，抽样账号命名呈现投放特征（如 code-proxy-slow01、CommitTeam47、codeforgesun8262）。申报的 20 个主题词中混入 control-systems、drones、elt、etl、pixhawk、workflow-orchestration 等与正文无关的方向词。判定只依据可复核的公开事实，不对作者动机作推断；此类项目不作为推荐内容，也不展示其下载入口。 12-29 期补录第 4 个条目 abui84/air-music-tech-hybrid-3：创建于 2026-12-22T22:44:31Z，与同批三仓处于同一 4 秒创建窗口，提交逐条对应；本次进入推荐位后经复核撤下。"
+      },
+      {
+        "id": "landing-funnel-2026-12",
+        "label": "Windows 商业软件「落地页引流」批量投放（12 月）",
+        "window": "2026-12-13 — 2026-12-29",
+        "repos": 4,
+        "note": " 12-29 期归集 3 个同模板仓库：LinhNet1992/runpod-cli、Gustavojia07/visual-data-tools-datagraph、querywarm2/oracle-sql-developer，均以商业 Windows 软件为标题、README 为第一人称模板、docs/ 为落地页、源码为多语言占位文件，docs 产物与按钮 SVG 体积同既有批次一致，点星账号 24/24 为近 7 天新注册且零仓库。"
       }
     ]
   },
@@ -11367,6 +11374,519 @@
           "go",
           "golang",
           "headless-cms"
+        ]
+      }
+    },
+    {
+      "full_name": "Logic4ppRed/smithery-ai",
+      "owner": "Logic4ppRed",
+      "name": "smithery-ai",
+      "url": "https://github.com/Logic4ppRed/smithery-ai",
+      "description": "Connects LLM clients to MCP servers with hosted deployment and config search in Smithery AI.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "backend",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": 6.5,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与派生严重失衡",
+          "detail": "469 星标但没有任何 fork，缺少通常意义上的二次使用痕迹"
+        },
+        {
+          "type": "metadata",
+          "label": "零议题记录",
+          "detail": "在现有星标量级下没有任何 issue，缺少使用者的反馈痕迹"
+        },
+        {
+          "type": "content",
+          "label": "README 仅提供粘贴执行的命令",
+          "detail": "README 正文 3802 字符，以「打开终端 → 粘贴命令 → 回车」为主体，未给出源码结构、构建步骤或发布包，也未提供可审阅的安装方式"
+        },
+        {
+          "type": "correlation",
+          "label": "与多个仓库在同一时间窗内创建",
+          "detail": "与 kofingo6701/trulens、harishdigital/lavague、nugroho-jose/mcp-hub 等 18 个仓库 在 15 分钟内先后创建，投放节奏高度一致"
+        }
+      ],
+      "verdict": "README 以粘贴执行命令代替源码与构建说明，安装过程无法预先审阅。",
+      "advice": "不建议在任何环境执行其安装命令；如已执行，建议核查启动项与网络外联。",
+      "snapshot": {
+        "stars": 469,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T23:23:11Z",
+        "pushed_at": "2026-12-28T12:08:17Z",
+        "topics": [
+          "agent",
+          "api",
+          "audio",
+          "claude-desktop",
+          "claude-integration",
+          "developer-tools",
+          "fastmcp",
+          "llms"
+        ]
+      }
+    },
+    {
+      "full_name": "LinhNet1992/runpod-cli",
+      "owner": "LinhNet1992",
+      "name": "runpod-cli",
+      "url": "https://github.com/LinhNet1992/runpod-cli",
+      "description": "Runpod Cli; command line tool for GPU cloud workloads; pod management, template deployment and volume operations. ML engineers and DevOps teams.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "backend",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与派生严重失衡，事件流全部为点星",
+          "detail": "仓库 479 星标，fork、issue、watcher 均为 0（最近 100 条公开事件中 WatchEvent 占 99%—100%）；抽样点星账号 24 个中 24 个注册于近 7 天内、24 个名下无任何公开仓库，符合批量账号的集中投放特征。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库仅由单一账号在数日内批量搭建",
+          "detail": "创建于 2026-12-22，全部提交由单一账号完成，提交信息依次为「init repo / Add base documentation / upload images / Add GitHub Pages site / Flesh out README / add site / Add web landing / Update installer command URL / Update install command」，与已知批量投放模板逐条对应；最近一次「Update install command」发生在 2026-12-28T12:07—12:43Z，与同日其它同模板仓库处于同一时间窗。"
+        },
+        {
+          "type": "content",
+          "label": "README 为固定版式的「落地页导流」模板",
+          "detail": "首屏为 Status / Windows 10 | 11 / Type Reference / License MIT / Version 2026 徽章、banner 图与「Download / Get Started on Windows」大按钮，按钮指向仓库自身的 GitHub Pages（docs/index.html）；正文为第一人称「某岗位从业者使用该软件多年的日常」叙事，未提供安装步骤、源码结构或可复核的技术说明。"
+        },
+        {
+          "type": "content",
+          "label": "源码为多语言占位文件，无可运行实现",
+          "detail": "全仓约 24—30 个文件：docs/ 为落地页（index.html 约 2.5—2.8 KB 与哈希命名的 app/dom/site 打包脚本）、assets/ 为两张 439,660 字节或 31 KB 级的 Click 按钮 SVG 与约 0.7 MB 封面图、LICENSE 固定 724 B（GitHub 识别为 NOASSERTION，与徽章标注的 MIT 不一致）、CHANGELOG 约 220 B；files/、src/、app/、lib/ 下为 700—1,900 字节的 .rs/.py/.ts/.lua/.cpp 桩文件，语言标注混杂、无法对应可构建的产品实现。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同批「落地页引流」仓库同构",
+          "detail": "docs/assets/dom.16aa0566.js 为 9,745 字节、assets/Click-dark.svg 与 Click-light.svg 均为 439,660 字节、LICENSE 724 B，与 12-18 归集的 Tranzoe/redgate-sql-toolbelt-essentials 及 12-25 归集的音频软件批次逐项一致；主题词混入 runpod-cli-tutorial、runpod-cli-review、runpod-cli-for-beginners 等导流式标签。"
+        }
+      ],
+      "verdict": "仓库以「Runpod CLI 的 Windows 版」为标题，实际交付的是指向仓库自身 GitHub Pages 的导流落地页，源码目录仅有占位桩文件；星标增长由近 7 天内新注册、零仓库的批量账号完成，与同批落地页模板仓库在文件结构、素材体积与提交节奏上高度一致。按本站对模板化落地页引流与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解对应商业软件，建议通过厂商官方渠道获取授权与安装包；对仅提供落地页、安装地址经页面脚本运行时解析的仓库，不建议按其提示下载或执行任何文件。",
+      "snapshot": {
+        "stars": 479,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T23:36:36Z",
+        "pushed_at": "2026-12-28T12:08:16Z",
+        "topics": [
+          "alternative-to-runpod-cli",
+          "api",
+          "civitai",
+          "cli",
+          "comfyui",
+          "gpu",
+          "guide-setup-runpod-cli",
+          "inference"
+        ]
+      }
+    },
+    {
+      "full_name": "Gustavojia07/visual-data-tools-datagraph",
+      "owner": "Gustavojia07",
+      "name": "visual-data-tools-datagraph",
+      "url": "https://github.com/Gustavojia07/visual-data-tools-datagraph",
+      "description": "Visual Data Tools Datagraph is a charting and data visualization tool for Windows. Supports spreadsheet data import, interactive chart building and export to image formats.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与派生严重失衡，事件流全部为点星",
+          "detail": "仓库 671 星标，fork、issue、watcher 均为 0（最近 100 条公开事件中 WatchEvent 占 99%—100%）；抽样点星账号 24 个中 24 个注册于近 7 天内、24 个名下无任何公开仓库，符合批量账号的集中投放特征。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库仅由单一账号在数日内批量搭建",
+          "detail": "创建于 2026-12-13，全部提交由单一账号完成，提交信息依次为「init repo / Add base documentation / upload images / Add GitHub Pages site / Flesh out README / add site / Add web landing / Update installer command URL / Update install command」，与已知批量投放模板逐条对应；最近一次「Update install command」发生在 2026-12-28T12:07—12:43Z，与同日其它同模板仓库处于同一时间窗。"
+        },
+        {
+          "type": "content",
+          "label": "README 为固定版式的「落地页导流」模板",
+          "detail": "首屏为 Status / Windows 10 | 11 / Type Reference / License MIT / Version 2026 徽章、banner 图与「Download / Get Started on Windows」大按钮，按钮指向仓库自身的 GitHub Pages（docs/index.html）；正文为第一人称「某岗位从业者使用该软件多年的日常」叙事，未提供安装步骤、源码结构或可复核的技术说明。"
+        },
+        {
+          "type": "content",
+          "label": "源码为多语言占位文件，无可运行实现",
+          "detail": "全仓约 24—30 个文件：docs/ 为落地页（index.html 约 2.5—2.8 KB 与哈希命名的 app/dom/site 打包脚本）、assets/ 为两张 439,660 字节或 31 KB 级的 Click 按钮 SVG 与约 0.7 MB 封面图、LICENSE 固定 724 B（GitHub 识别为 NOASSERTION，与徽章标注的 MIT 不一致）、CHANGELOG 约 220 B；files/、src/、app/、lib/ 下为 700—1,900 字节的 .rs/.py/.ts/.lua/.cpp 桩文件，语言标注混杂、无法对应可构建的产品实现。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同批「落地页引流」仓库同构",
+          "detail": "docs/assets/dom.83620b21.js 为 10,107 字节、Click 按钮 SVG 为 31,266 / 31,386 字节、LICENSE 724 B，与 12-18 归集的数据库工具落地页模板同构；提交中含「Hardcode install link in landing page」「Hardcode install link in app bundle」，主题词混入 visual-studio、visual-studio-code 等与内容无关的方向词。"
+        }
+      ],
+      "verdict": "仓库以「Visual Data Tools Datagraph 的 Windows 版」为标题，实际交付的是预制的导流落地页与占位源码，安装入口在页面与所谓应用包中硬编码；星标由近 7 天内新注册、零仓库账号集中点出，社区互动为零。按本站对模板化落地页引流与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解对应商业软件，建议通过厂商官方渠道获取授权与安装包；对仅提供落地页、安装地址经页面脚本运行时解析的仓库，不建议按其提示下载或执行任何文件。",
+      "snapshot": {
+        "stars": 671,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-13T02:02:25Z",
+        "pushed_at": "2026-12-28T12:07:57Z",
+        "topics": [
+          "animation",
+          "data",
+          "data-analysis",
+          "data-tools",
+          "desktop-tools",
+          "sql",
+          "tools-datagraph",
+          "visual"
+        ]
+      }
+    },
+    {
+      "full_name": "abui84/air-music-tech-hybrid-3",
+      "owner": "abui84",
+      "name": "air-music-tech-hybrid-3",
+      "url": "https://github.com/abui84/air-music-tech-hybrid-3",
+      "description": "Air Music Tech Hybrid 3 is a subtractive and wavetable synth plugin for Windows producers, combining dual oscillators with a filter section and 1000+ presets for sound design.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "installer-wave-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与派生严重失衡，事件流全部为点星",
+          "detail": "仓库 472 星标，fork、issue、watcher 均为 0（最近 100 条公开事件中 WatchEvent 占 99%—100%）；抽样点星账号 24 个中 24 个注册于近 7 天内、24 个名下无任何公开仓库，符合批量账号的集中投放特征。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库仅由单一账号在数日内批量搭建",
+          "detail": "创建于 2026-12-22，全部提交由单一账号完成，提交信息依次为「init repo / Add base documentation / upload images / Add GitHub Pages site / Flesh out README / add site / Add web landing / Update installer command URL / Update install command」，与已知批量投放模板逐条对应；最近一次「Update install command」发生在 2026-12-28T12:07—12:43Z，与同日其它同模板仓库处于同一时间窗。"
+        },
+        {
+          "type": "content",
+          "label": "README 为固定版式的「落地页导流」模板",
+          "detail": "首屏为 Status / Windows 10 | 11 / Type Reference / License MIT / Version 2026 徽章、banner 图与「Download / Get Started on Windows」大按钮，按钮指向仓库自身的 GitHub Pages（docs/index.html）；正文为第一人称「某岗位从业者使用该软件多年的日常」叙事，未提供安装步骤、源码结构或可复核的技术说明。"
+        },
+        {
+          "type": "content",
+          "label": "源码为多语言占位文件，无可运行实现",
+          "detail": "全仓约 24—30 个文件：docs/ 为落地页（index.html 约 2.5—2.8 KB 与哈希命名的 app/dom/site 打包脚本）、assets/ 为两张 439,660 字节或 31 KB 级的 Click 按钮 SVG 与约 0.7 MB 封面图、LICENSE 固定 724 B（GitHub 识别为 NOASSERTION，与徽章标注的 MIT 不一致）、CHANGELOG 约 220 B；files/、src/、app/、lib/ 下为 700—1,900 字节的 .rs/.py/.ts/.lua/.cpp 桩文件，语言标注混杂、无法对应可构建的产品实现。"
+        },
+        {
+          "type": "correlation",
+          "label": "与 12-25 已归集的音频软件批次在 4 秒窗口内创建",
+          "detail": "创建于 2026-12-22T22:44:31Z，与 12-25 撤下的 murphy7207/air-music-tech-strike-2、Kuznetsovmegan/air-music-tech-vacuum-pro、makarovartem20/air-music-tech-xpand-2（2026-12-22 22:44:35Z—22:44:39Z）处于同一创建窗口；9 条提交逐条对应，其中 2026-12-24T14:15:02Z 的「Update installer command URL」与同批仓库同秒发生；Click 按钮 SVG 均为 439,660 字节，主题词混入 control-systems、drones、elt、etl、workflow-orchestration 等与音频插件正文无关的方向词。"
+        }
+      ],
+      "verdict": "仓库以商业音频插件 Air Music Tech Hybrid 3 的 Windows 版本为标题，实际内容为指向自制落地页的导流页与占位文件；它与 12-25 撤下的同批三个仓库在创建时间、提交记录、素材与文案上逐项对应，星标由近 7 天内新注册、零仓库账号集中点出。按本站对「落地页引流」投放与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解对应商业软件，建议通过厂商官方渠道获取授权与安装包；对仅提供落地页、安装地址经页面脚本运行时解析的仓库，不建议按其提示下载或执行任何文件。",
+      "snapshot": {
+        "stars": 472,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T22:44:31Z",
+        "pushed_at": "2026-12-28T12:08:50Z",
+        "topics": [
+          "air-music-tech-hybrid",
+          "air-music-tech-hybrid-advanced-tutorial",
+          "air-music-tech-hybrid-basics",
+          "air-music-tech-hybrid-beginners",
+          "air-music-tech-hybrid-desktop",
+          "air-music-tech-hybrid-new-version",
+          "air-music-tech-hybrid-pc",
+          "air-music-tech-hybrid-review"
+        ]
+      }
+    },
+    {
+      "full_name": "querywarm2/oracle-sql-developer",
+      "owner": "querywarm2",
+      "name": "oracle-sql-developer",
+      "url": "https://github.com/querywarm2/oracle-sql-developer",
+      "description": "For database developers and DBAs, Oracle SQL Developer is the free IDE for browsing schemas, writing and running SQL, and tuning PL/SQL.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "星标与派生严重失衡，事件流全部为点星",
+          "detail": "仓库 662 星标，fork、issue、watcher 均为 0（最近 100 条公开事件中 WatchEvent 占 99%—100%）；抽样点星账号 24 个中 24 个注册于近 7 天内、24 个名下无任何公开仓库，符合批量账号的集中投放特征。"
+        },
+        {
+          "type": "metadata",
+          "label": "仓库仅由单一账号在数日内批量搭建",
+          "detail": "创建于 2026-12-13，全部提交由单一账号完成，提交信息依次为「init repo / Add base documentation / upload images / Add GitHub Pages site / Flesh out README / add site / Add web landing / Update installer command URL / Update install command」，与已知批量投放模板逐条对应；最近一次「Update install command」发生在 2026-12-28T12:07—12:43Z，与同日其它同模板仓库处于同一时间窗。"
+        },
+        {
+          "type": "content",
+          "label": "README 为固定版式的「落地页导流」模板",
+          "detail": "首屏为 Status / Windows 10 | 11 / Type Reference / License MIT / Version 2026 徽章、banner 图与「Download / Get Started on Windows」大按钮，按钮指向仓库自身的 GitHub Pages（docs/index.html）；正文为第一人称「某岗位从业者使用该软件多年的日常」叙事，未提供安装步骤、源码结构或可复核的技术说明。"
+        },
+        {
+          "type": "content",
+          "label": "源码为多语言占位文件，无可运行实现",
+          "detail": "全仓约 24—30 个文件：docs/ 为落地页（index.html 约 2.5—2.8 KB 与哈希命名的 app/dom/site 打包脚本）、assets/ 为两张 439,660 字节或 31 KB 级的 Click 按钮 SVG 与约 0.7 MB 封面图、LICENSE 固定 724 B（GitHub 识别为 NOASSERTION，与徽章标注的 MIT 不一致）、CHANGELOG 约 220 B；files/、src/、app/、lib/ 下为 700—1,900 字节的 .rs/.py/.ts/.lua/.cpp 桩文件，语言标注混杂、无法对应可构建的产品实现。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同批「落地页引流」仓库同构",
+          "detail": "docs/assets/dom.1560cebc.js 为 9,745 字节、Click 按钮 SVG 为 31,266 / 31,386 字节、LICENSE 724 B，与 12-18、12-25 归集的模板仓库一致；6 条提交间隔约 1 小时，提交信息为「Initial commit / add license / Add header image / Add GitHub Pages / Finish README / Update install command」，呈脚本化节奏；主题词混入 sql-server、programming 等无关方向词。"
+        }
+      ],
+      "verdict": "仓库以「Oracle SQL Developer 的 Windows 版」为标题，实际为模板化落地页与占位源码，标题与仓库名直接借用第三方商业产品名；星标由近 7 天内新注册、零仓库账号集中点出，fork 与 issue 均为 0。按本站对模板化落地页引流与热度造假的判定口径，本期不将其作为推荐内容。",
+      "advice": "如需了解对应商业软件，建议通过厂商官方渠道获取授权与安装包；对仅提供落地页、安装地址经页面脚本运行时解析的仓库，不建议按其提示下载或执行任何文件。",
+      "snapshot": {
+        "stars": 662,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-13T18:21:27Z",
+        "pushed_at": "2026-12-28T12:43:03Z",
+        "topics": [
+          "developer",
+          "developer-productivity",
+          "developer-tools",
+          "ide",
+          "oracle",
+          "oracle-sql-developer",
+          "oracle-sql-developer-2026",
+          "oracle-sql-developer-demo"
+        ]
+      }
+    },
+    {
+      "full_name": "KrisWuli006/k-graph-saas",
+      "owner": "KrisWuli006",
+      "name": "k-graph-saas",
+      "url": "https://github.com/KrisWuli006/k-graph-saas",
+      "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+      "language": "Python",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "ai",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目主体是可审阅的真实工程",
+          "detail": "仓库为 Python/TypeScript 编写的 GraphRAG 知识库与知识图谱应用，约 2,696 个文件、45 MB，README 16 KB，包含多租户、Neo4j 与 Milvus 检索、MCP 服务与 Docker 部署说明，并公开标注以上游 xerrors/Yuxi（MIT）为基线；已有 1 个 beta 发布。判定热度是否可信，需结合社区互动与账号画像。"
+        },
+        {
+          "type": "metadata",
+          "label": "单日星标增量接近存量一半，社区互动与量级不匹配",
+          "detail": "仓库创建于 2026-12-10，目前 1,930 星、87 fork、仅 2 条 issue、watcher 1、贡献者仅 1 人（12 次提交），当日新增 981 星；最近 100 条公开事件中 83 条为 WatchEvent、17 条为 ForkEvent，讨论与协作信号稀少。"
+        },
+        {
+          "type": "correlation",
+          "label": "八成点星集中在 22 分钟内，账号画像呈休眠投放特征",
+          "detail": "最近 100 条事件中的 83 个点星有 80 个发生在 2026-12-28T16:48—17:10Z（32 分钟内约每分钟 4 个）；逐一查询 83 个点星账号：67 个（81%）粉丝数为 0、42 个（51%）公开仓库不超过 1 个、22 个（26%）为零仓库，账号多注册于 2019—2026 年并呈南亚、中东等地区命名特征，与自然传播的账号分布差异明显。"
+        },
+        {
+          "type": "correlation",
+          "label": "近期 fork 账号呈同类批量命名",
+          "detail": "事件流中 17 个 fork 账号均为 2026-06 至 2026-12 注册、仓库数 6—53 的账号，命名集中带 -h / -dev / -beep / -lgtm / -cmyk / -cpu / -del / -rgb / -eng 等自动生成后缀，其中 srknbslll11-cmyk 与 srknbslll18-cpu 为同一词根的两个账号；点星与 fork 在同一时段连续出现，与正常使用者的分叉动机不一致。"
+        }
+      ],
+      "verdict": "项目本身是基于开源上游整理的可审阅工程，但本期热度增长呈现明显的投放特征：当日新增 981 星，最近 83 个点星中 80 个集中在 22 分钟内，点星账号中八成粉丝数为 0、过半数公开仓库不超过 1 个，近期 fork 账号亦呈同类自动命名。按本站对刷星、刷量的判定口径，本期撤下该条目的推荐，其热度数据暂不采信；工程内容可另行查阅。",
+      "advice": "若关注 GraphRAG 知识库，可直接查阅本项目的公开代码与文档，也可对照其标注的上游基线项目评估；衡量社区活跃度时，建议以提交记录、issue 讨论与发布节奏为准，而非星标数或榜单名次。",
+      "snapshot": {
+        "stars": 1930,
+        "forks": 87,
+        "open_issues": 2,
+        "license": "MIT",
+        "created_at": "2026-12-10T00:58:14Z",
+        "pushed_at": "2026-12-26T13:38:47Z",
+        "topics": [
+          "document-qa",
+          "entity-extraction",
+          "graph-visualization",
+          "graphrag",
+          "hybrid-search",
+          "knowledge-base",
+          "knowledge-graph",
+          "llm"
+        ]
+      }
+    },
+    {
+      "full_name": "Albert-Weasker/niubigeo",
+      "owner": "Albert-Weasker",
+      "name": "niubigeo",
+      "url": "https://github.com/Albert-Weasker/niubigeo",
+      "description": "Open-source GEO & AI visibility CLI, TypeScript SDK, GitHub Action & B2B lead finder for ChatGPT, Perplexity, Claude, Gemini & Asian AI (niubigeo.ai).",
+      "language": "TypeScript",
+      "category": "star-farm",
+      "categoryLabel": "刷星 / 流量造假",
+      "sourceCategory": "agent",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "public",
+      "campaign": "star-farm-2026-12",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目主体是可审阅的真实工程",
+          "detail": "仓库为 TypeScript 编写的 GEO / AI 搜索可见度 CLI 与 SDK，约 186 个文件，Apache-2.0 许可，含 5 个带产物的发布版本、63 条 issue 与 828 fork，提供 GitHub Action、MCP 与容器镜像等形态；其工程与文档完整度较高，审核聚焦于本期星标增长的可信度。"
+        },
+        {
+          "type": "correlation",
+          "label": "点星在单小时内集中出现，呈批次投放节奏",
+          "detail": "最近 100 条公开事件中 73 条为 WatchEvent；其中 53 条集中在 2026-12-29T00:00Z 这一小时（约 08:00—09:00 北京时间），12-29 00:00Z 以来共 57 条，点星时间戳在数分钟内连续成组出现。"
+        },
+        {
+          "type": "correlation",
+          "label": "点星账号多为一周内新注册、零仓库账号",
+          "detail": "逐一查询 58 个点星账号：44 个（76%）名下无任何公开仓库，18 个（31%）注册不足 7 天、24 个（41%）不足 30 天、38 个（66%）不足 60 天；集中时段内的 55 个账号中 43 个（78%）零仓库、24 个（44%）注册不足 30 天。"
+        },
+        {
+          "type": "correlation",
+          "label": "同一词根的多个账号同时点星",
+          "detail": "点星名单中出现 alimafjan-hue（注册于 2026-12-22）与 alimafjan3-cyber、alimafjan5-art（均注册于 2026-12-24）三个同词根账号，以及 kinghoooou / kingooo7i / kinghajs、aaa-277 / ueuueu-277、denjiwebs / denjiwrs-collab 等成组账号，均在集中时段内完成点星。"
+        }
+      ],
+      "verdict": "项目本身是可持续维护的 GEO 工具工程，但本期星标增长呈现集中投放特征：约一小时内出现 50 余个点星，抽样账号中近八成无公开仓库、四成注册不足 30 天，并出现多个同词根账号成组点星。按本站对刷星、刷量的判定口径，本期撤下该条目的推荐，其热度数据暂不采信。",
+      "advice": "若需评估 AI 搜索可见度工具，可查看其公开仓库、发布说明与文档，并留意其云端服务与线索数据服务的收费边界；判断项目活跃度时，建议以提交、issue 与版本发布为准，而非单日星标增量。",
+      "snapshot": {
+        "stars": 11521,
+        "forks": 828,
+        "open_issues": 63,
+        "license": "Apache-2.0",
+        "created_at": "2026-09-03T15:55:54Z",
+        "pushed_at": "2026-12-28T14:18:19Z",
+        "topics": [
+          "aeo",
+          "ai-search",
+          "ai-search-visibility",
+          "ai-visibility",
+          "brand-monitoring",
+          "chatgpt-seo",
+          "cli",
+          "generative-engine-optimization"
+        ]
+      }
+    },
+    {
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "owner": "LiteLoaderCC",
+      "name": "LiteloaderCC",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "language": "JavaScript",
+      "category": "off-topic",
+      "categoryLabel": "收录边界",
+      "sourceCategory": "agent",
+      "status": "excluded",
+      "state": "blocked",
+      "disclosure": "internal",
+      "campaign": "off-topic-internal",
+      "firstSeen": "2026-12-29",
+      "removedAt": "2026-12-29",
+      "issues": [
+        "2026-12-29"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "content",
+          "label": "项目核心卖点为绕过客户端设备检测",
+          "detail": "README 说明该项目是给 Claude Desktop 用的插件框架，核心插件名为 Anti Check，用于展示客户端设备检查项与本机取值；作者自述因账号被封后编写该框架进行「反检测」，仓库描述亦以「内置反检测插件」作为卖点。"
+        },
+        {
+          "type": "metadata",
+          "label": "工程真实但用途指向平台风控规避",
+          "detail": "仓库创建于 2026-12-23，单一贡献者 118 次提交，有 v1.0.0—v1.3.2 发布与 11 条 issue，星标 2,512、fork 274，代码与文档可审阅；其功能定位是对抗第三方平台的设备识别与账号限制，属收录边界内的用途。"
+        }
+      ],
+      "verdict": "项目以绕过第三方客户端的设备检测与账号限制为主要卖点，不在本站技术推荐范围内。",
+      "advice": "不提供推荐与展示；使用第三方客户端时建议遵守相应服务条款。",
+      "snapshot": {
+        "stars": 2512,
+        "forks": 274,
+        "open_issues": 11,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-23T04:35:10Z",
+        "pushed_at": "2026-12-28T18:41:37Z",
+        "topics": [
+          "anthropic",
+          "anthropic-claude",
+          "claude",
+          "claude-code",
+          "network",
+          "network-analysis",
+          "network-security",
+          "reverse-enginnering"
         ]
       }
     }

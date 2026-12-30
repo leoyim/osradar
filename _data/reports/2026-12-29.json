@@ -1,0 +1,1403 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T09:41:41.401+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-28",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 921,
+    "unclassified": 68,
+    "selected": 15,
+    "suppressedByHistory": 187,
+    "sameDateExempt": 0,
+    "removed": 7,
+    "removedTotal": 7,
+    "offTopic": 1,
+    "watchlisted": 5,
+    "regenerated": true,
+    "reviewedAt": "2026-12-29T09:52:22.983+08:00"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "openai/whisper",
+          "owner": "openai",
+          "name": "whisper",
+          "url": "https://github.com/openai/whisper",
+          "homepage": "",
+          "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+          "language": "Python",
+          "topics": [],
+          "stars": 116697,
+          "forks": 14166,
+          "open_issues": 238,
+          "starGain": 683,
+          "heat": 683,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 1564,
+          "created_at": "2022-09-16T20:02:54Z",
+          "pushed_at": "2026-08-31T17:19:19Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 76.3,
+          "breakdown": {
+            "heat": 92,
+            "community": 96,
+            "activity": 18,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.\n\nA Transformer sequence-to-sequence model is trained on various speech processing tasks, including multilingual speech recognition, speech translation, spoken language identification, and voice activity detection. These tasks are jointly represented as a sequence of tokens to be predicted by the decoder, allowing a single model to replace many stages of a traditional speech-processing pipeline. The multitask training format uses a set of special tokens that serve as task specifiers or classification targets.\n\nWe used Python 3.9.9 and PyTorch 1.10.1 to train and test our models, but the codebase is expected to be compatible with Python 3.8-3.11 and recent PyTorch versions. The codebase also depends on a few Python packages, most notably OpenAI's tiktoken for their fast tokenizer implementation. You can download and install (or update to) the latest release of Whisper with the following command:",
+            "features": [],
+            "sections": [
+              "Whisper",
+              "Approach",
+              "Setup",
+              "on Ubuntu or Debian",
+              "on Arch Linux",
+              "on MacOS using Homebrew (https://brew.sh/)",
+              "on Windows using Chocolatey (https://chocolatey.org/)",
+              "on Windows using Scoop (https://scoop.sh/)",
+              "Available models and languages",
+              "Command-line usage",
+              "Python usage",
+              "load audio and pad/trim it to fit 30 seconds",
+              "make log-Mel spectrogram and move to the same device as the ",
+              "detect the spoken language"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8244
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "OpenBMB/VoxCPM",
+          "owner": "OpenBMB",
+          "name": "VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "homepage": "https://voxcpm.com",
+          "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+          "language": "Python",
+          "topics": [
+            "audio",
+            "deeplearning",
+            "minicpm",
+            "multilingual",
+            "python",
+            "pytorch",
+            "speech",
+            "speech-synthesis"
+          ],
+          "stars": 45478,
+          "forks": 5170,
+          "open_issues": 206,
+          "starGain": 345,
+          "heat": 345,
+          "heatBasis": "trending",
+          "heatPercentile": 87,
+          "ageDays": 469,
+          "created_at": "2025-09-16T03:41:49Z",
+          "pushed_at": "2026-11-09T07:36:59Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 76.4,
+          "breakdown": {
+            "heat": 87,
+            "community": 88,
+            "activity": 18,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning\n\n👋 Join our community for discussion and support! &nbsp; &nbsp; &nbsp; &nbsp; 📚 MiniCPM Wiki\n\nVoxCPM is a tokenizer-free Text-to-Speech system that directly generates continuous speech representations via an end-to-end diffusion autoregressive architecture , bypassing discrete tokenization to achieve highly natural and expressive synthesis.",
+            "features": [
+              "🌍 30-Language Multilingual — Input text in any of the 30 supported languages and synthesize directly, no language tag needed",
+              "🎨 Voice Design — Create a brand-new voice from a natural-language description alone (gender, age, tone, emotion, pace …), no reference audi",
+              "🎛️ Controllable Cloning — Clone any voice from a short reference clip, with optional style guidance to steer emotion, pace, and expression ",
+              "🎙️ Ultimate Cloning — Reproduce every vocal nuance: provide both reference audio and its transcript, and the model continues seamlessly fro",
+              "🔊 48kHz High-Quality Audio — Accepts 16kHz reference audio and directly outputs 48kHz studio-quality audio via AudioVAE V2's asymmetric enc",
+              "🧠 Context-Aware Synthesis — Automatically infers appropriate prosody and expressiveness from text content",
+              "⚡ Real-Time Streaming — RTF as low as ~0.3 on NVIDIA RTX 4090, and ~0.13 accelerated by Nano-vLLM or vLLM-Omni — official vLLM omni-modal se",
+              "📜 Fully Open-Source & Commercial-Ready — Weights and code released under the Apache-2.0 license, free for commercial use"
+            ],
+            "sections": [
+              "✨ Highlights",
+              "News",
+              "Contents",
+              "🚀 Quick Start",
+              "Installation",
+              "Python API",
+              "CLI Usage",
+              "Voice design (no reference audio needed)",
+              "Controllable voice cloning with style control",
+              "Voice cloning (reference audio)",
+              "Ultimate cloning (prompt audio + transcript)",
+              "Batch processing",
+              "Optional post-generation timestamps with stable-ts",
+              "Character timestamps are best-effort and are derived from wo"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 41903
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "tensorpass/aiconnect",
+          "owner": "tensorpass",
+          "name": "aiconnect",
+          "url": "https://github.com/tensorpass/aiconnect",
+          "homepage": "https://tensorpass.app/docs",
+          "description": "AI Connect, TensorPass's open source SDK, runs a site's AI chat, a search bar that answers or an AI mode on each visitor's own ChatGPT, Claude, Gemini or OpenRouter account. Visitors connect with the AI Wallet extension or the TensorPass app for iOS and Android. It works with React, Web Components, MCP and the OpenAI, Anthropic and Vercel AI SDKs.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-chatbot",
+            "ai-sdk",
+            "ai-wallet",
+            "anthropic",
+            "browser-extension",
+            "byok",
+            "chatgpt",
+            "claude"
+          ],
+          "stars": 1431,
+          "forks": 612,
+          "open_issues": 695,
+          "starGain": 253,
+          "heat": 253,
+          "heatBasis": "snapshot",
+          "heatPercentile": 82,
+          "ageDays": 47,
+          "created_at": "2026-11-12T13:05:27Z",
+          "pushed_at": "2026-12-29T00:55:16Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.2,
+          "breakdown": {
+            "heat": 82,
+            "community": 62,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 49,
+            "backend": 43,
+            "devops": 37,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Add an AI chat to your website that answers on each visitor's own ChatGPT, Claude or Gemini plan. Your site pays nothing per answer and holds no provider key.\n\nTry it live · Open in StackBlitz · Docs · AI Wallet for Chrome · AI Wallet for Firefox · TensorPass for iPhone and iPad\n\n1. Add AI Wallet to your browser from the Chrome Web Store (Chrome, Edge, Brave, Opera) or Firefox Add-ons. On an iPhone or an iPad, install the TensorPass app from the App Store, which adds AI Wallet to Safari. On Android, Chrome and the other Chromium browsers offer Use TensorPass, which reaches the TensorPass app from Google Play, and Firefox for Android adds AI Wallet from Firefox Add-ons. 2. Connect an AI account in the wallet: ChatGPT, Claude, Gemini, Grok, OpenRouter, an API key, or TensorPass's own plan. 3. Open https://tensorpass.app and ask the chat a question. The answer runs on your account and reads the docs through the site's MCP server.",
+            "features": [
+              "Add AI Wallet to your browser from the Chrome Web Store (Chrome, Edge, Brave, Opera) or Firefox Add-ons. On an iPhone or an iPad, install th",
+              "Connect an AI account in the wallet: ChatGPT, Claude, Gemini, Grok, OpenRouter, an API key, or TensorPass's own plan.",
+              "Open https://tensorpass.app and ask the chat a question. The answer runs on your account and reads the docs through the site's MCP server.",
+              "npx @tensorpass/aiconnect site-key shop.example opens the sign in in your browser, creates the key and prints where it goes for your project",
+              "A coding agent calls create site key on TensorPass's account MCP server, https://plan.tensorpass.app/mcp . The aiconnect-integrate skill doe",
+              "The page Your sites at https://plan.tensorpass.app/sites creates, copies and revokes keys.",
+              "AI Wallet places window.aiwallet in every page before your scripts run.",
+              "Your AiConnect client looks for the wallet and checks whether the visitor has approved your site. A site the visitor approved on an earlier "
+            ],
+            "sections": [
+              "AI Connect: the SDK for website AI that runs on your visitor",
+              "Try it in one minute",
+              "Add it to your site",
+              "The site key",
+              "What AI Connect is",
+              "What AI Connect is for",
+              "How AI Connect works",
+              "Packages",
+              "Install AI Connect",
+              "Quickstart with React",
+              "Web Components quickstart for sites without React",
+              "Visitors without AI Wallet: web accounts",
+              "https://shop.example/.well-known/tensorpass-site.txt",
+              "Free answers need the site key"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 120911
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ],
+      "removedInReview": 1
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "gary23w/f-ck_data_brokers",
+          "owner": "gary23w",
+          "name": "f-ck_data_brokers",
+          "url": "https://github.com/gary23w/f-ck_data_brokers",
+          "homepage": "https://databrokers.dev",
+          "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "language": "Python",
+          "topics": [
+            "ccpa",
+            "cli",
+            "data-brokers",
+            "data-deletion",
+            "gdpr",
+            "lgpd",
+            "mcp",
+            "mcp-server"
+          ],
+          "stars": 14042,
+          "forks": 987,
+          "open_issues": 13,
+          "starGain": 1343,
+          "heat": 1343,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 32,
+          "created_at": "2026-11-26T17:53:07Z",
+          "pushed_at": "2026-12-28T15:57:53Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 87.1,
+          "breakdown": {
+            "heat": 99,
+            "community": 78,
+            "activity": 61,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "🌐 Language guides English · 简体中文 · 繁體中文 · Português · Español · Français\n\nOpt out of all eligible brokers where you live · Coverage by location · Broker-by-broker sources\n\nI remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.",
+            "features": [
+              "Gets the list of registered data brokers. All 600 and more.",
+              "Writes each one a real legal deletion and opt-out letter in your name, quoting the law where you live.",
+              "Sends the letters from your own free mailbox, or hands them to you ready to send.",
+              "Reads what they write back and tells you which excuse it is and what to answer.",
+              "Chases the ones that go quiet and tells you where to file a complaint about the ones that refuse.",
+              "Python 3.8 or newer. Check with python --version . If you do not have it, get it free from python.org.",
+              "An email address. A free one is fine.",
+              "Set up or edit your details. Enter your name and email and choose the jurisdiction for your request. You can also provide other emails broke"
+            ],
+            "sections": [
+              "f ck data brokers.py",
+              "Star this repository",
+              "The platinum option: let Agent Garrett do it",
+              "Who these people are",
+              "What this does to them",
+              "What you need",
+              "Use it without AI",
+              "Sending the letters, for free",
+              "Proton Mail Bridge and custom servers",
+              "Microsoft 365 or Outlook with Microsoft Graph",
+              "Gmail with Google sign-in",
+              "Send through SimpleLogin",
+              "Put it on a schedule",
+              "When a broker says \"use our form\""
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 62229
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "Leonxlnx/taste-skill",
+          "owner": "Leonxlnx",
+          "name": "taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "homepage": "https://tasteskill.dev",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
+          "topics": [
+            "agent-skills",
+            "ai-agents",
+            "anti-slop",
+            "claude-code",
+            "codex",
+            "cursor",
+            "design-system",
+            "frontend"
+          ],
+          "stars": 134640,
+          "forks": 9163,
+          "open_issues": 81,
+          "starGain": 381,
+          "heat": 381,
+          "heatBasis": "snapshot",
+          "heatPercentile": 92,
+          "ageDays": 312,
+          "created_at": "2026-02-19T21:44:05Z",
+          "pushed_at": "2026-12-28T16:57:34Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.2,
+          "breakdown": {
+            "heat": 92,
+            "community": 95,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Taste Skill 2.6 helps your coding agent design and build websites, portfolios and dashboards. Give it a brief and your assets. It picks a layout, writes the copy and checks the result in a browser.\n\nnpx skills add Leonxlnx/taste-skill --skill design-taste-frontend\n\nMotion, prompts and credits · Install options · Taste Copywriting",
+            "features": [
+              "Design skill with the writing guide",
+              "Writing only",
+              "Two interactive demos",
+              "SHA-256 checksums",
+              "For sampler , put two to five images or pictures inside and load fan.js with defer . Give each print a matching button in .other , in order.",
+              "For foldout , link paper.css and defer paper.js . Wrap 2–12 image links in . For a single panorama, use one image link in . Give every image",
+              "For ledger-room , give the scroll area an accessible name. Use table headers and a caption. If there are controls in the cells, defer table.",
+              "Read sequence.txt as a plan. Replace guesses with things the visitor can actually see or use. Write the public copy separately."
+            ],
+            "sections": [
+              "Try 2.6",
+              "Install",
+              "How 2.6 works",
+              "Review the whole page",
+              "Watch the transition",
+              "Try a local interaction",
+              "Earlier kit builds",
+              "Optional full-kit tools",
+              "Moved skills",
+              "Common Questions",
+              "Support the project",
+              "Open Source Supporters",
+              "Community Sponsors",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 73191
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ],
+      "removedInReview": 2
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "flohoeller/affectui",
+          "owner": "flohoeller",
+          "name": "affectui",
+          "url": "https://github.com/flohoeller/affectui",
+          "homepage": "https://www.affectui.com",
+          "description": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, install with shadcn or via MCP. Free and open source.",
+          "language": "TypeScript",
+          "topics": [
+            "agent-ui",
+            "ai",
+            "ai-agents",
+            "ai-ui",
+            "animation",
+            "components",
+            "dark-mode",
+            "illustrations"
+          ],
+          "stars": 2935,
+          "forks": 186,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 252.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 86,
+          "created_at": "2026-10-03T19:58:10Z",
+          "pushed_at": "2026-12-28T16:56:59Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 64,
+            "activity": 52,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 12,
+            "ai": 35,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website &nbsp;·&nbsp; Browse components &nbsp;·&nbsp; Docs &nbsp;·&nbsp; Install &nbsp;·&nbsp; Pro\n\nUI for AI agents. affectUI is a library of React components for what agents do – runs, tool calls, traces, handoffs, approvals and context – and for the rest of your app: inputs, menus, charts, screens, illustrations and motion. Every item is one .tsx file with its styles inside : no Tailwind, no CSS setup, no animation library. Install it with the shadcn CLI, or let Claude Code, Cursor or Codex add it through the MCP server, and it is source you own.\n\nAgent components, recorded live from affectui.com. Items marked Pro are part of affectUI Pro and are not in this repository; everything else installs from here for free.",
+            "features": [
+              "Why affectUI",
+              "Choose the UI for your workflow",
+              "Install",
+              "Usage",
+              "Use it with AI tools",
+              "Components",
+              "Blocks",
+              "Illustrations"
+            ],
+            "sections": [
+              "Showcase",
+              "Contents",
+              "Why affectUI",
+              "Choose the UI for your workflow",
+              "Install",
+              "Requirements",
+              "With the shadcn CLI",
+              "Copy and paste",
+              "Usage",
+              "Use it with AI tools",
+              "Components",
+              "Blocks",
+              "Illustrations",
+              "Motion"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 34080
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "HeyPuter/puter",
+          "owner": "HeyPuter",
+          "name": "puter",
+          "url": "https://github.com/HeyPuter/puter",
+          "homepage": "https://puter.com",
+          "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
+          "language": "TypeScript",
+          "topics": [
+            "cloud",
+            "cloud-os",
+            "cloud-storage",
+            "desktop",
+            "desktop-environment",
+            "dropbox",
+            "good-first-issue",
+            "gui"
+          ],
+          "stars": 44460,
+          "forks": 4177,
+          "open_issues": 47,
+          "starGain": 40,
+          "heat": 40,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 1031,
+          "created_at": "2024-03-03T01:44:32Z",
+          "pushed_at": "2026-12-29T01:35:46Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 82.1,
+          "breakdown": {
+            "heat": 80,
+            "community": 88,
+            "activity": 68,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "« LIVE DEMO » Puter.com · Office Suite · AI Builder · Developers · X\n\nPuter is an advanced, open-source, self-hostable internet computer designed to be feature-rich, fast, and highly extensible.\n\nPuter's goal is to provide you with everything you need to work, create, and play under one roof. From a simple Notepad and Camera to Office Suite and AI Builder, Puter wants to be the all-in-one solution for your digital life.",
+            "features": [
+              "Bug report or feature request? Please open an issue.",
+              "X (Twitter): x.com/HeyPuter",
+              "Security issues or abuse reports? security@puter.com",
+              "Email maintainers at hi@puter.com",
+              "Arabic / العربية",
+              "Armenian / Հայերեն",
+              "Bengali / বাংলা",
+              "Chinese / 中文"
+            ],
+            "sections": [
+              "Puter",
+              "For Users",
+              "For Developers",
+              "Getting Started",
+              "💻 Local Development",
+              "🚀 Self-Hosting",
+              "☁️ Puter.com",
+              "Support",
+              "License",
+              "Translations"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 6500
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "perspective-dev/perspective",
+          "owner": "perspective-dev",
+          "name": "perspective",
+          "url": "https://github.com/perspective-dev/perspective",
+          "homepage": "https://perspective-dev.github.io/",
+          "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+          "language": "Rust",
+          "topics": [
+            "analytics",
+            "apache-arrow",
+            "bi",
+            "business-intelligence",
+            "charts",
+            "dashboard",
+            "data-visualization",
+            "datagrid"
+          ],
+          "stars": 12219,
+          "forks": 1420,
+          "open_issues": 29,
+          "starGain": 28,
+          "heat": 28,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 3343,
+          "created_at": "2017-11-02T16:27:54Z",
+          "pushed_at": "2026-12-26T23:45:34Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 75.1,
+          "breakdown": {
+            "heat": 76,
+            "community": 78,
+            "activity": 52,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 30,
+            "data": 21
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Perspective is an open-source data grid, pivot table and charting component for large, real-time and streaming datasets. Build user-configurable reports, dashboards, notebooks and embedded analytics applications, backed by a high-performance streaming query engine that runs in-browser via WebAssembly or server-side in Python, Node.js and Rust — or delegates to a database you already have.\n\n- A data-reactive UI packaged as a Custom Element, with drag-and-drop query and layout configuration. Includes a virtual-scrolling, editable data grid, WebGL charting engine with 15+ chart types, tile-based geographic maps, full theme support, and React bindings.\n\n- A fast, memory-efficient streaming query engine written in C++ and compiled for WebAssembly (including a 64-bit memory64 build for in-browser datasets larger than 4GB, and support for paging columns to disk via OPFS in the browser or memory-mapped files natively), Python and Rust. Tables update incrementally and views tick in real time, with reactive joins across tables, a columnar expression language based on ExprTK, and read/write/streaming support for Apache Arrow, CSV and JSON.",
+            "features": [
+              "A data-reactive UI packaged as a",
+              "A fast, memory-efficient streaming query engine written in C++ and compiled",
+              "A symmetric client/server architecture — the same Client API connects to an",
+              "Virtual servers that run Perspective's UI directly on external engines like",
+              "A Jupyter widget built on",
+              "Project Site",
+              "User Guide",
+              "JavaScript API"
+            ],
+            "sections": [
+              "Features",
+              "Documentation",
+              "Examples",
+              "Media"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12045
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "MagicMirrorOrg/MagicMirror",
+          "owner": "MagicMirrorOrg",
+          "name": "MagicMirror",
+          "url": "https://github.com/MagicMirrorOrg/MagicMirror",
+          "homepage": "https://magicmirror.builders",
+          "description": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant.",
+          "language": "JavaScript",
+          "topics": [
+            "domotics",
+            "javascript",
+            "magicmirror",
+            "mirror",
+            "raspberry-pi",
+            "smarthome"
+          ],
+          "stars": 24338,
+          "forks": 4598,
+          "open_issues": 13,
+          "starGain": 11,
+          "heat": 11,
+          "heatBasis": "trending",
+          "heatPercentile": 68,
+          "ageDays": 4695,
+          "created_at": "2014-02-19T15:48:09Z",
+          "pushed_at": "2026-12-28T19:11:21Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 75,
+          "breakdown": {
+            "heat": 68,
+            "community": 85,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "MagicMirror² is an open source modular smart mirror platform. With a growing list of installable modules, the MagicMirror² allows you to convert your hallway or bathroom mirror into your personal assistant. MagicMirror² is built by the creator of the original MagicMirror with the incredible help of a growing community of contributors.\n\nMagicMirror² focuses on a modular plugin system and uses Electron as an application wrapper. So no more web server or browser installs necessary!\n\nFor the full documentation including installation instructions , please visit our dedicated documentation website: https://docs.magicmirror.builders.",
+            "features": [
+              "Website: https://magicmirror.builders",
+              "Documentation: https://docs.magicmirror.builders",
+              "Forum: https://forum.magicmirror.builders",
+              "Technical discussions:",
+              "Discord: https://discord.gg/J5BAtvx",
+              "Blog: https://michaelteeuw.nl/tagged/magicmirror",
+              "Donations: https://magicmirror.builders/ donate",
+              "documentation"
+            ],
+            "sections": [
+              "Documentation",
+              "Links",
+              "Contributing Guidelines",
+              "Enjoying MagicMirror? Consider a donation!"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 3537
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "apache/hertzbeat",
+          "owner": "apache",
+          "name": "hertzbeat",
+          "url": "https://github.com/apache/hertzbeat",
+          "homepage": "https://hertzbeat.apache.org/",
+          "description": "An AI-powered next-generation open source real-time observability system.",
+          "language": "Java",
+          "topics": [
+            "agent",
+            "ai",
+            "alerting",
+            "database",
+            "grafana",
+            "linux",
+            "llm",
+            "logs"
+          ],
+          "stars": 7690,
+          "forks": 1406,
+          "open_issues": 323,
+          "starGain": 58,
+          "heat": 58,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 1788,
+          "created_at": "2022-02-04T14:48:56Z",
+          "pushed_at": "2026-12-26T13:07:12Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 81.2,
+          "breakdown": {
+            "heat": 89,
+            "community": 75,
+            "activity": 58,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 37,
+            "data": 70
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Home: hertzbeat.apache.org Email: Mail to dev-subscribe@hertzbeat.apache.org to subscribe mailing lists\n\nApache HertzBeat™ is an AI-powered next-generation open source real-time observability system. Unified metrics and logs collection, centralized alerting distribution, intelligent management and analysis. No Agent required, high performance cluster, provides powerful custom monitoring and status page building capabilities.\n\n- Integrates collection + analysis + alerting + notification into one platform, with new AI-powered interactions and features under HertzBeat AI, and built-in MCP Server capabilities. - Unified metrics platform, agentless, Prometheus-compatible, supports application services, programs, databases, caches, operating systems, big data, middleware, web servers, cloud-native, networks, custom monitoring and more. - Unified logging platform, seamlessly integrates multiple log sources through OTLP protocol for reporting. - Unified alerting platform, integrates internal alerts with various external alert sources, unified alert processing and analysis, flexible real-time and periodic threshold rules, grouping convergence, silence, suppression, etc. - Unified message distribution, alerts processed by the alerting platform are distributed via Email Discord Slack Telegram DingTalk WeChat FeiShu SMS Webhook ServerChan and other methods. - Makes protocols such as Http, Jmx, Ssh, Snmp, Jdbc, Prometheus configurable, allowing you to collect any metrics by simply configu",
+            "features": [
+              "Integrates collection + analysis + alerting + notification into one platform, with new AI-powered interactions and features under HertzBeat ",
+              "Unified metrics platform, agentless, Prometheus-compatible, supports application services, programs, databases, caches, operating systems, b",
+              "Unified logging platform, seamlessly integrates multiple log sources through OTLP protocol for reporting.",
+              "Unified alerting platform, integrates internal alerts with various external alert sources, unified alert processing and analysis, flexible r",
+              "Unified message distribution, alerts processed by the alerting platform are distributed via Email Discord Slack Telegram DingTalk WeChat Fei",
+              "Makes protocols such as Http, Jmx, Ssh, Snmp, Jdbc, Prometheus configurable, allowing you to collect any metrics by simply configuring the t",
+              "High performance, supports horizontal expansion of multi-collector clusters, multi-isolated network monitoring and cloud-edge collaboration.",
+              "Provides powerful status page building capabilities, easily communicate the real-time status of your service to users."
+            ],
+            "sections": [
+              "🎡 Introduction",
+              "Features",
+              "🥐 Architecture",
+              "🐕 Quick Start",
+              "🍞 Install HertzBeat",
+              "✨ Contributors",
+              "💬 Join discussion",
+              "Landscape",
+              "🛡️ License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10542
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ],
+      "removedInReview": 1
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "Companion-Inc/feynman",
+          "owner": "Companion-Inc",
+          "name": "feynman",
+          "url": "https://github.com/Companion-Inc/feynman",
+          "homepage": "https://feynman.is",
+          "description": "The open source AI research agent.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agent",
+            "arxiv",
+            "cli",
+            "literature-review",
+            "pi-coding-agent",
+            "research"
+          ],
+          "stars": 10926,
+          "forks": 1153,
+          "open_issues": 7,
+          "starGain": 228,
+          "heat": 228,
+          "heatBasis": "trending",
+          "heatPercentile": 89,
+          "ageDays": 284,
+          "created_at": "2026-03-19T18:53:05Z",
+          "pushed_at": "2026-12-28T14:48:43Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.6,
+          "breakdown": {
+            "heat": 89,
+            "community": 77,
+            "activity": 59,
+            "maturity": 90
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 65,
+            "backend": 40,
+            "devops": 70,
+            "ai": 47,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Or with npm and Node.js 22.22 or newer: npm install -g @companion-ai/feynman .\n\nThe installation guide covers pinned versions, uninstalling, and the skills-only bundle for Codex and OpenCode. The setup guide covers local models and editors such as Zed.\n\nfeynman \"what do we know about scaling laws\" feynman lit \"RLHF alternatives\" feynman deepresearch \"mechanistic interpretability\"",
+            "features": [],
+            "sections": [
+              "Install",
+              "Use",
+              "Sources",
+              "Telemetry",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3806
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "l0ng-ai/openidea",
+          "owner": "l0ng-ai",
+          "name": "openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "homepage": "https://openidea.sh",
+          "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+          "language": "TypeScript",
+          "topics": [
+            "code-editor",
+            "cross-platform",
+            "dap",
+            "database-client",
+            "debugger",
+            "desktop-app",
+            "developer-tools",
+            "git"
+          ],
+          "stars": 17609,
+          "forks": 1770,
+          "open_issues": 668,
+          "starGain": 261,
+          "heat": 261,
+          "heatBasis": "snapshot",
+          "heatPercentile": 95,
+          "ageDays": 69,
+          "created_at": "2026-10-21T12:23:14Z",
+          "pushed_at": "2026-12-28T23:45:37Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 88.6,
+          "breakdown": {
+            "heat": 95,
+            "community": 81,
+            "activity": 76,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "English · 简体中文 · Türkçe · Azərbaycanca · Русский · 日本語 · العربية\n\nDownload &nbsp;·&nbsp; Website &nbsp;·&nbsp; Docs &nbsp;·&nbsp; Benchmark &nbsp;·&nbsp; Plugins &nbsp;·&nbsp; Community\n\nhttps://github.com/user-attachments/assets/234dd54c-1255-4b3a-b35c-533d78d737c0",
+            "features": [
+              "Discord — questions, feedback and release news.",
+              "QQ group (ID 959996167 ) — scan to join:",
+              "WeChat group — scan to join:",
+              "Contributing: see CONTRIBUTING.md and the contributor docs."
+            ],
+            "sections": [
+              "Sponsors",
+              "Benchmark",
+              "Plugins",
+              "Community",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4578
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "lusor-ai/lusor",
+          "owner": "lusor-ai",
+          "name": "lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "homepage": "https://lusor.ai",
+          "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+          "language": "TypeScript",
+          "topics": [
+            "android",
+            "android-automation",
+            "blood",
+            "herdr-layout",
+            "herdr-mod",
+            "ios-automation",
+            "iphone",
+            "mobile-automation"
+          ],
+          "stars": 2634,
+          "forks": 402,
+          "open_issues": 16,
+          "starGain": 920,
+          "heat": 920,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 88,
+          "created_at": "2026-10-01T14:47:05Z",
+          "pushed_at": "2026-12-28T22:49:51Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.3,
+          "breakdown": {
+            "heat": 99,
+            "community": 65,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Deutsch English Español Français 日本語 한국어 Português Русский 中文\n\nDrive real iPhone and Android apps from Claude, ChatGPT, Cursor, Codex, Grok, Hermes, or Pi, or from code with @lusor/sdk and npx lusor-ai . Simulators test the apps you build. Lusor runs the real apps people actually live in. iOS Simulators run apps you compile yourself without App Store installs or signed-in consumer state; Lusor scrapes, crawls, and interacts with real iOS and Android apps on your own phone or on a Lusor Phone in the cloud. Run deterministic phone. scripts when a flow is known, fall back to an AI agent when screens change, or connect Playwright to Chrome on Android over CDP.\n\n- Local Android CLI. Run npx lusor-ai over Wi-Fi ( adb connect or Wireless Debugging), USB adb , or an Android Emulator with no Mac and no Lusor account. - Local iPhone CLI. Running npx lusor-ai locally on iPhone requires a Mac with Xcode to run the Lusor WebDriverAgent runner over an isolated tunnel ( --wda-url ), USB iproxy , or an iOS Simulator. - Personal iPhone pairing on iOS 27. The TestFlight beta app pairs an iPhone over Wi-Fi without a computer and requires a Lusor account. On iOS 17 to 26, pair through Lusor for Mac. - Lusor Cloud Phones. Hosted Cloud Android phones ($40/month per phone) need no local hardware and require a Lusor account and plan. - Opt-in local recordings. Local CLI runs record video only when you pass --record and save recording.mp4 and steps.json on your machine. - AndroidWorld benchmark. The ",
+            "features": [
+              "Local Android CLI. Run npx lusor-ai over Wi-Fi ( adb connect or Wireless Debugging), USB adb , or an Android Emulator with no Mac and no Lus",
+              "Local iPhone CLI. Running npx lusor-ai locally on iPhone requires a Mac with Xcode to run the Lusor WebDriverAgent runner over an isolated t",
+              "Personal iPhone pairing on iOS 27. The TestFlight beta app pairs an iPhone over Wi-Fi without a computer and requires a Lusor account. On iO",
+              "Lusor Cloud Phones. Hosted Cloud Android phones ($40/month per phone) need no local hardware and require a Lusor account and plan.",
+              "Opt-in local recordings. Local CLI runs record video only when you pass --record and save recording.mp4 and steps.json on your machine.",
+              "AndroidWorld benchmark. The 9 November 2026 production Lusor build scored 116/116 on AndroidWorld on Mobilerun's grader and 114/116 on Googl",
+              "App Skills ( skills/ ). Compact per-app navigation manuals that teach an agent where controls live, which steps work, and which traps to avo",
+              "Lusor Kits ( kits/ ). Runnable outcome-first jobs that combine deterministic phone. scripts, Pi agent fallback when screens diverge, declare"
+            ],
+            "sections": [
+              "Set up with your AI agent (1 prompt)",
+              "Built on Pi",
+              "Quickstart on your own phone (no signup)",
+              "1. List connected Android phones and iPhone WDA runners",
+              "2. Read an app screen as Markdown (no model key required)",
+              "3. Inspect a screen with generational { ref, seq } snapshot ",
+              "Add Lusor to your coding agent",
+              "Lusor Kits and App Skills",
+              "Available Kits",
+              "Graduated execution with @lusor/sdk 2.1.0",
+              "More real-phone demos",
+              "TikTok startup marketing search",
+              "Airbnb Alfama, Lisbon stay search",
+              "Why Lusor"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 40634
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "InukaAsith/TwinDesk",
+          "owner": "InukaAsith",
+          "name": "TwinDesk",
+          "url": "https://github.com/InukaAsith/TwinDesk",
+          "homepage": "https://twindesk.org",
+          "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+          "language": "JavaScript",
+          "topics": [
+            "android",
+            "apple-ecosystem",
+            "connect",
+            "electron",
+            "file-sharing",
+            "intel-unison-alternative",
+            "ios",
+            "ios-windows"
+          ],
+          "stars": 8307,
+          "forks": 705,
+          "open_issues": 90,
+          "starGain": 210,
+          "heat": 210,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 76,
+          "created_at": "2026-10-14T01:19:02Z",
+          "pushed_at": "2026-12-28T16:42:24Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 84.9,
+          "breakdown": {
+            "heat": 94,
+            "community": 74,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 59,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Your Mac, PC, Linux box, Android phone and iPhone, working as one desk. One mouse and keyboard for every computer. Screens, files, clipboard, notifications, cameras, calls and texts, shared. A plugin store with Notchie at your screen's edge, AI agents, a command palette, phone games on your keyboard, automations and themes. Free and open source. No account, no cloud, and on iPhone not even an app to install. An open-source alternative to Microsoft Phone Link, KDE Connect, Intel Unison and Synergy, in one app.\n\nTwinDesk Pro is free too. It also works on the lock screen, the login screen and admin prompts: all Pro downloads Intel Macs, Windows on ARM, .deb, Arch, NixOS and everything else: all downloads · iPhone without an app: TwinDesk Web\n\nWhat you can do · Flick · Plugins · iPhone and iPad · Computers · Android · AirPlay · Every app · How it compares · Get started · User guide · Changelog · Website",
+            "features": [
+              "Drag TwinDesk into Applications and open it. macOS says it can't verify TwinDesk: click Done",
+              "Open System Settings › Privacy & Security , scroll down to Security and click Open Anyway",
+              "If the browser warns that the file isn't commonly downloaded, choose Keep (in Edge: ⋯ ›",
+              "When the installer shows Windows protected your PC (SmartScreen), click More info , then",
+              "Open the downloaded .apk. Android asks to allow your browser or Files app to install unknown",
+              "If Play Protect warns about an unrecognised developer, tap More details › Install anyway .",
+              "On the phone, the Flick page is like your own Photos and Files. Pull a file sideways or hold it to take it, tap to open it, and press Select",
+              "A shelf and a Send button: what you choose waits at the bottom. Drag it all off together, or press Send and it flies off by itself."
+            ],
+            "sections": [
+              "What is TwinDesk?",
+              "What you can do",
+              "⬇️ Download",
+              "🔐 TwinDesk Pro (free)",
+              "🪄 Flick: throw a file to the next screen",
+              "🎨 Yours to arrange",
+              "🧩 Plugins",
+              "📱 iPhone and iPad",
+              "📞 Calls, messages and notifications",
+              "📱 The app",
+              "Install the app",
+              "🌐 TwinDesk Web: no app needed",
+              "💻 Computer to computer",
+              "🖱 One mouse and keyboard"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 106425
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "FreeCAD/FreeCAD",
+          "owner": "FreeCAD",
+          "name": "FreeCAD",
+          "url": "https://github.com/FreeCAD/FreeCAD",
+          "homepage": "https://www.freecad.org",
+          "description": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
+          "language": "C++",
+          "topics": [
+            "3d",
+            "3d-printing",
+            "architecture",
+            "bim",
+            "cad",
+            "cam",
+            "civil-engineering",
+            "coin"
+          ],
+          "stars": 37108,
+          "forks": 6701,
+          "open_issues": 4104,
+          "starGain": 52,
+          "heat": 52,
+          "heatBasis": "trending",
+          "heatPercentile": 76,
+          "ageDays": 5224,
+          "created_at": "2012-09-09T08:25:02Z",
+          "pushed_at": "2026-12-28T23:44:17Z",
+          "license": "LGPL-2.1",
+          "rating": 4,
+          "composite": 82.5,
+          "breakdown": {
+            "heat": 76,
+            "community": 88,
+            "activity": 79,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Website • Documentation • Forum • Bug tracker • Git repository • Blog\n\nFreedom to build what you want FreeCAD is an open-source parametric 3D modeler for designing real-life objects of any size. Parametric modeling lets you modify a design by changing parameters in its model history.\n\nCreate 3D from 2D and back FreeCAD lets you sketch geometry-constrained 2D shapes and use them as a base to build other objects. It also provides tools to adjust dimensions and create high-quality production drawings from 3D models.",
+            "features": [
+              "Freedom to build what you want FreeCAD is an open-source parametric 3D",
+              "Create 3D from 2D and back FreeCAD lets you sketch geometry-constrained",
+              "Designed for your needs FreeCAD is designed to fit a wide range of uses",
+              "Cross platform FreeCAD runs on Windows, macOS and Linux operating systems.",
+              "Underlying technology",
+              "OpenCASCADE A powerful geometry kernel, the most important component of FreeCAD",
+              "Coin3D library Open Inventor-compliant 3D scene representation model",
+              "Python FreeCAD offers a broad Python API"
+            ],
+            "sections": [
+              "Your own 3D Parametric Modeler"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4953
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "Thysrael/Horizon",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "tashfeenahmed/freellmapi",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "kalil0321/reverse-api-engineer",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 1
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "category": "ai",
+      "lastPushed": "2026-12-26",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "Gradiated/grad",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    },
+    {
+      "full_name": "haydenschmitty/floorplan",
+      "category": "ai",
+      "lastPushed": "2026-12-02",
+      "times": 2
+    },
+    {
+      "full_name": "Zleap-AI/SAG-Wiki",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "hemantfoster/meilisearch",
+      "category": "backend",
+      "score": 3.5
+    },
+    {
+      "full_name": "laual1994/singlestore-ai",
+      "category": "data",
+      "score": 3.5
+    },
+    {
+      "full_name": "crngo/mcp-cli",
+      "category": "tools",
+      "score": 3.5
+    },
+    {
+      "full_name": "liromanov2002/agent-e",
+      "category": "tools",
+      "score": 3.5
+    },
+    {
+      "full_name": "DavidWalker940/skyvern",
+      "category": "tools",
+      "score": 3.5
+    }
+  ]
+}
