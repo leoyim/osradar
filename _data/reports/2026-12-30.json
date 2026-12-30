@@ -1,0 +1,1494 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T09:52:22.681+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-29",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 876,
+    "unclassified": 58,
+    "selected": 16,
+    "suppressedByHistory": 187,
+    "sameDateExempt": 0,
+    "removed": 6,
+    "removedTotal": 6,
+    "offTopic": 0,
+    "watchlisted": 1,
+    "regenerated": true,
+    "categories": 6,
+    "reviewedAt": "2026-12-30T02:17:28.001Z"
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "infiniflow/ragflow",
+          "owner": "infiniflow",
+          "name": "ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "homepage": "https://ragflow.io",
+          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "language": "Go",
+          "topics": [
+            "agent-harness",
+            "agent-native-database",
+            "agentic-ai",
+            "agentic-retrieval",
+            "agentic-search",
+            "ai",
+            "ai-agents",
+            "context-engine"
+          ],
+          "stars": 96703,
+          "forks": 11857,
+          "open_issues": 1004,
+          "starGain": 280,
+          "heat": 280,
+          "heatBasis": "trending",
+          "heatPercentile": 88,
+          "ageDays": 1114,
+          "created_at": "2023-12-12T06:13:13Z",
+          "pushed_at": "2026-12-30T01:44:38Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 89.1,
+          "breakdown": {
+            "heat": 88,
+            "community": 94,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 49,
+            "devops": 35,
+            "ai": 100,
+            "data": 56
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- 💡 What is RAGFlow? - 🎮 Get Started - 🔥 Latest Updates - 🌟 Key Features - 🔎 System Architecture - 🏠 Local Deployment - 📚 Documentation - 📜 Roadmap - 🏄 Community - 🙌 Contributing\n\nRAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs. It offers a streamlined RAG workflow adaptable to enterprises of any scale. Powered by a converged context engine and pre-built agent templates, RAGFlow enables developers to transform complex data into high-fidelity, production-ready AI systems with exceptional efficiency and precision.\n\n- 2026-11-06 RAGFlow 1.0.0 released. - 2026-09-29 RAGFlow 1.0.0-rc1 released. - 2026-09-10 Added website content ingestion through sitemaps. - 2026-08-19 Introduced Knowledge Compilation to generate Wikis, Graphs, Trees, PageIndex, Mind Maps, Timelines, and Skills at the document and dataset levels. - 2026-08-19 Introduced Agentic RAG with Low, Medium, High, and Ultra thinking modes. - 2026-07-02 Added Google BigQuery data source ingestion and incremental synchronization.",
+            "features": [
+              "💡 What is RAGFlow?",
+              "🎮 Get Started",
+              "🔥 Latest Updates",
+              "🌟 Key Features",
+              "🔎 System Architecture",
+              "🏠 Local Deployment",
+              "📚 Documentation",
+              "📜 Roadmap"
+            ],
+            "sections": [
+              "💡 What is RAGFlow?",
+              "🎮 Get Started",
+              "🔥 Latest Updates",
+              "🌟 Key Features",
+              "🍭 \"Quality in, quality out\"",
+              "🍱 Template-based chunking",
+              "🧩 Knowledge Compilation",
+              "🧠 Agentic Retrieval",
+              "🌱 Grounded citations with reduced hallucinations",
+              "🍔 Compatibility with heterogeneous data sources",
+              "🛀 Automated and effortless RAG workflow",
+              "🔎 System Architecture",
+              "🏠 Local Deployment",
+              "🐳 Docker Deployment"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 17415
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "jub0t/Concat",
+          "owner": "jub0t",
+          "name": "Concat",
+          "url": "https://github.com/jub0t/Concat",
+          "homepage": "https://concatapp.com",
+          "description": "The open-source CapCut alternative (with MCP).",
+          "language": "Rust",
+          "topics": [
+            "ffmpeg",
+            "free-video-editor",
+            "model-context-protocol",
+            "non-linear-editor",
+            "offline-first",
+            "open-source-video-editor",
+            "self-hosted",
+            "video-editing"
+          ],
+          "stars": 30446,
+          "forks": 3708,
+          "open_issues": 477,
+          "starGain": 266,
+          "heat": 266,
+          "heatBasis": "snapshot",
+          "heatPercentile": 87,
+          "ageDays": 126,
+          "created_at": "2026-08-25T18:34:47Z",
+          "pushed_at": "2026-12-29T15:00:22Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 85.5,
+          "breakdown": {
+            "heat": 87,
+            "community": 86,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Concat The free, open-source video editor for Windows, Mac, Linux and Android.\n\n🇬🇧 English · 🇩🇪 Deutsch · 🇪🇸 Español · 🇫🇷 Français · 🇮🇹 Italiano · 🇳🇱 Nederlands · 🇵🇱 Polski · 🇧🇷 Português (Brasil) · 🇷🇺 Русский · 🇺🇦 Українська · 🇹🇷 Türkçe · 🇦🇿 Azərbaycanca · 🇭🇷 Hrvatski · 🇭🇺 Magyar · 🇮🇩 Bahasa Indonesia · 🇻🇳 Tiếng Việt · 🇹🇭 ไทย · 🇯🇵 日本語 · 🇰🇷 한국어 · 🇨🇳 简体中文 · 🇹🇼 繁體中文 · 🇸🇦 العربية · 🇮🇱 עברית · 🇮🇷 فارسی · 🇮🇳 हिन्दी · 🇵🇰 اردو · 🇧🇩 বাংলা\n\nProxyon Pay-as-you-go proxies for developers Use code JUB0T for 20% off Contact to advertise Put your product in front of the people who edit with Concat. jub0trd@gmail.com",
+            "features": [
+              "🚫 No watermark. No account. No paywall. Ever.",
+              "🔒 Private by design. Your footage stays on your device, and editing works offline.",
+              "🖥️ Windows, macOS, Linux and Android. In 27 languages, with the same project files everywhere.",
+              "📜 Edit video like a document. Concat writes out everything that is said. Delete words and the video is cut with them. Clear out pauses and ",
+              "📱 Turn long videos into shorts. Concat finds the moments that stand on their own and makes each one a vertical video with captions, keeping",
+              "💬 Auto-captions, word by word. Animated styles such as Karaoke, Highlight and Pop follow the voice. Edit the lines in place, and import or ",
+              "🥁 Cut to the beat. Pick a song and Concat lays out your clips so every change lands on a beat.",
+              "🗣️ Text to speech and voice cloning. Natural voices in several languages, or any voice from a short recording."
+            ],
+            "sections": [
+              "Paid Sponsors",
+              "About",
+              "Highlights",
+              "Download",
+              "Questions",
+              "Build from source",
+              "How to Contribute",
+              "Star History",
+              "Contributors",
+              "Licence",
+              "DMCA"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12764
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "yungSNAT/reformed-agent",
+          "owner": "yungSNAT",
+          "name": "reformed-agent",
+          "url": "https://github.com/yungSNAT/reformed-agent",
+          "homepage": "https://duguid.com.au/reformed-agent",
+          "description": "Reformed Agent: a Rust port of Hermes Agent that runs without Python or Node.js.",
+          "language": "Rust",
+          "topics": [
+            "agent-harness",
+            "ai-agent",
+            "anthropic",
+            "australia",
+            "autonomous-agents",
+            "cli",
+            "desktop-app",
+            "gemini"
+          ],
+          "stars": 1947,
+          "forks": 224,
+          "open_issues": 40,
+          "starGain": 793,
+          "heat": 793,
+          "heatBasis": "snapshot",
+          "heatPercentile": 99,
+          "ageDays": 51,
+          "created_at": "2026-11-09T10:47:38Z",
+          "pushed_at": "2026-12-30T00:54:52Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 84.1,
+          "breakdown": {
+            "heat": 99,
+            "community": 62,
+            "activity": 67,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 53,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Install · Use · Against Hermes Agent · Against OpenClaw · Status · Footprint · What Reformed changes · Documentation · Development · Runtime features · Credits · Licence\n\nReformed Agent is a Rust-first autonomous agent runtime based on Hermes Agent that you run from the command line or through chat platforms. It installs as Rust binaries and needs no Python or Node.js runtime. It aims at functional parity with NousResearch/hermes-agent and includes controls for reliability, security and operator oversight. Upstream's source installer, by contrast, adds Python 3.14, Node.js, npm, pnpm, ripgrep and FFmpeg; tools that call another program, such as FFmpeg for video or npx for some MCP servers, still need it.\n\nLinux ( x86 64 , aarch64 , armv7 hard float, i686 and riscv64 ) and macOS ( x86 64 and aarch64 ):",
+            "features": [
+              "Linux: the AppImage needs WebKitGTK 4.1 from the system. On Debian or",
+              "Windows: the app needs the WebView2 Runtime. Windows 11 includes it. If",
+              "macOS: no extra package is needed.",
+              "Windows: %LOCALAPPDATA%\\dev.yungsnat.reformed-desktop",
+              "Linux: ~/.local/share/dev.yungsnat.reformed-desktop , or the same name in",
+              "It reads ~/.hermes ( %LOCALAPPDATA%\\hermes on Windows, with HERMES DATA DIR SUFFIX ) unless --from names another home or a profile, and writ",
+              "It moves config.yaml , .env , the sessions in state.db , memories/ , skills/ , SOUL.md , plugins/ , cron/jobs.json and scripts/ . It does no",
+              "It replaces nothing. An item already in the Reformed home is listed and left unchanged, and a new home is removed again if the run fails. Li"
+            ],
+            "sections": [
+              "Install",
+              "Prebuilt binaries",
+              "Container image",
+              "Raspberry Pi and single-board computers",
+              "Desktop app",
+              "Upgrading an existing install",
+              "From source",
+              "From a checkout",
+              "Use",
+              "Migrating from Hermes",
+              "Importing from Claude Code or Codex",
+              "Embedding in another program",
+              "Against Hermes Agent",
+              "Against OpenClaw"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 74696
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "andrew-babo/gflow4ai",
+          "owner": "andrew-babo",
+          "name": "gflow4ai",
+          "url": "https://github.com/andrew-babo/gflow4ai",
+          "homepage": "https://gflow4ai.andrewbabo.com",
+          "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+          "language": "TypeScript",
+          "topics": [
+            "ai-agents",
+            "chatgpt",
+            "claude",
+            "cursor",
+            "desktop-app",
+            "electron",
+            "google-flow",
+            "image-generation"
+          ],
+          "stars": 2073,
+          "forks": 44,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 710.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 1,
+          "created_at": "2026-12-29T09:47:29Z",
+          "pushed_at": "2026-12-29T10:59:01Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 98,
+            "community": 58,
+            "activity": 70,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "GFlow4AI is a free, open-source Windows app that turns your own Google Flow accounts into a creative studio — a prompt box, a durable queue and a local library — and lets Claude, ChatGPT, Cursor or any MCP or REST agent make images and videos with it.\n\nWebsite · Features · Download · Guide · For agents · Changelog · Tiếng Việt\n\n0.5.15 (29 Dec 2026): installer and portable ZIP with SHA-256 on the download page.",
+            "features": [
+              "Install. Windows 10 / 11 x64 with Google Chrome installed: run the installer from the download page. It is unsigned for now: More info → Run",
+              "Add a profile. Open Profiles → Add profile , give it a name and, if you want, a proxy. One profile = one Google account = its own Chrome. Ad",
+              "Sign in to Google. Click Sign in to Google , sign in inside the normal Chrome window that opens, then click Done . The app checks the sessio",
+              "Create something. In Studio , type a prompt, choose Image or Video and the model, and send. Create a video.",
+              "Connect your agent (optional). Open Settings → API & agent , turn the server on and create a key ( fsk … , shown once). Point an MCP agent a",
+              "After signing in , Done checks the session and leaves Chrome closed.",
+              "After work , a profile's Chrome closes 15 seconds after its last job and after 10 unused minutes; both are settings. It reopens when new wor",
+              "While Flow renders , you can choose Keep Flow open (default), Chrome resting , or Chrome off : once Flow has accepted a supported video job,"
+            ],
+            "sections": [
+              "GFlow4AI",
+              "GFlow for AI Agents.",
+              "One request, start to finish",
+              "Quick start",
+              "then, in plain words, to the connected agent",
+              "How it fits together",
+              "What you can do",
+              "Let Flow work. Let Chrome rest.",
+              "What your agent can do",
+              "Remote access for cloud agents",
+              "Screenshots",
+              "What we measured",
+              "Limits, privacy and safety",
+              "Roadmap"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18766
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "thom-heinrich/piratecontextprotocol",
+          "owner": "thom-heinrich",
+          "name": "piratecontextprotocol",
+          "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+          "homepage": "https://pcp.cx/",
+          "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+          "language": "Python",
+          "topics": [
+            "agent-to-agent",
+            "ai-agents",
+            "capability-urls",
+            "hypermedia",
+            "llm",
+            "mcp",
+            "model-context-protocol",
+            "multi-agent"
+          ],
+          "stars": 1957,
+          "forks": 96,
+          "open_issues": 4,
+          "starGain": 681,
+          "heat": 681,
+          "heatBasis": "snapshot",
+          "heatPercentile": 96,
+          "ageDays": 10,
+          "created_at": "2026-12-20T12:23:43Z",
+          "pushed_at": "2026-12-29T19:00:36Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 83,
+          "breakdown": {
+            "heat": 96,
+            "community": 60,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 56,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "PCP rankings captured Dec 24, 2026 · HackerGit ranks GitHub projects. Trendoday tracks the Show HN list.\n\nNo paid AI subscription needed. Works with free chatbot accounts and even in guest mode, as long as your chatbot can open links. ▶ Watch screen sharing (1:17) · All 7 demos\n\nFreebotter is a free desktop app for macOS, Windows and Linux. Connect your chatbot to your computer with a single Pirate Context Protocol (PCP) link.",
+            "features": [
+              "Memory — Give a trusted chat temporary read and write access to your active personal memories.",
+              "Projects — Keep notes and file copies together and choose which ones a chat can read.",
+              "Computer use — Share a window, browse accessible folders, run diagnostics or use built-in commands in one folder.",
+              "FileShare — Share files and folders once or keep local copies for future chats with Infinite Uploads."
+            ],
+            "sections": [
+              "Pirate Context Protocol",
+              "Quickstart",
+              "Freebotter",
+              "Your server. Your rules.",
+              "Work across webchats",
+              "Connect an MCP server",
+              "Share files from your device",
+              "Connect your own API",
+              "How PCP works",
+              "PCP vs MCP",
+              "Can PCP act as “ngrok for MCP”?",
+              "Implementation status",
+              "Repository guide",
+              "Creator and maintainer"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17346
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "remotion-dev/remotion",
+          "owner": "remotion-dev",
+          "name": "remotion",
+          "url": "https://github.com/remotion-dev/remotion",
+          "homepage": "https://remotion.dev",
+          "description": "🎥      Make videos programmatically with React",
+          "language": "TypeScript",
+          "topics": [
+            "javascript",
+            "react",
+            "video"
+          ],
+          "stars": 82344,
+          "forks": 7353,
+          "open_issues": 301,
+          "starGain": 220,
+          "heat": 220,
+          "heatBasis": "trending",
+          "heatPercentile": 97,
+          "ageDays": 2380,
+          "created_at": "2020-06-23T19:49:10Z",
+          "pushed_at": "2026-12-29T23:32:36Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 91.9,
+          "breakdown": {
+            "heat": 97,
+            "community": 92,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 30,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Make videos agentically : Turn your idea into a video using your agent. - Make videos interactively : Edit and animate like in a regular video editor. - Make videos programmatically : Leverage web technology and own your video as code.\n\n- Design systems : Create a library of animated assets for your organization. - Batch rendering : Render millions of videos on your own infrastructure. - Applications : Publish a simple tool or a complex video editor.\n\nto get started. Otherwise, read the installation page in the documentation.",
+            "features": [
+              "Make videos agentically : Turn your idea into a video using your agent.",
+              "Make videos interactively : Edit and animate like in a regular video editor.",
+              "Make videos programmatically : Leverage web technology and own your video as code.",
+              "Design systems : Create a library of animated assets for your organization.",
+              "Batch rendering : Render millions of videos on your own infrastructure.",
+              "Applications : Publish a simple tool or a complex video editor.",
+              "Installation",
+              "Your first video"
+            ],
+            "sections": [
+              "Video Automation",
+              "Get started",
+              "Discover Remotion",
+              "Documentation",
+              "License",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4624
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "egoist/mygo",
+          "owner": "egoist",
+          "name": "mygo",
+          "url": "https://github.com/egoist/mygo",
+          "homepage": "https://mygo.run",
+          "description": "Develop desktop apps with native UI or web frontend in Go",
+          "language": "Go",
+          "topics": [],
+          "stars": 9088,
+          "forks": 686,
+          "open_issues": 205,
+          "starGain": 65,
+          "heat": 65,
+          "heatBasis": "trending",
+          "heatPercentile": 85,
+          "ageDays": 94,
+          "created_at": "2026-09-26T15:21:37Z",
+          "pushed_at": "2026-12-30T01:04:05Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.1,
+          "breakdown": {
+            "heat": 85,
+            "community": 74,
+            "activity": 73,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 18,
+            "devops": 12,
+            "ai": 25,
+            "data": 18
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Desktop apps in Go, with native UI or a web frontend.\n\nEach MyGo window shows one of two kinds of interface, and one app, or one window, can mix them:\n\n- A web page , in the webview the OS already has: WKWebView on macOS, WebKitGTK on Linux, WebView2 on Windows. Build the frontend with any web tools; it calls your Go code through a TypeScript client generated from it. - Native UI , written in Go alone with package ui and drawn by MyGo itself on the GPU: no HTML, no JavaScript and no webview, so the window opens at once and takes little memory.",
+            "features": [
+              "A web page , in the webview the OS already has: WKWebView on macOS,",
+              "Native UI , written in Go alone with package ui and",
+              "Pure Go, no cgo : build for every desktop from any machine.",
+              "Phones too : the same app on iOS and Android, pages in their web",
+              "Typed IPC for pages: bind Go services, stream values through channels",
+              "A Go UI toolkit for native UI: flexbox and grid layout, widgets, text",
+              "Desktop APIs for both: windows, menus, tray, dialogs, notifications,",
+              "Ready to ship : app bundles and disk images, Windows installers, Debian"
+            ],
+            "sections": [
+              "Getting started",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4387
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "jgraph/drawio",
+          "owner": "jgraph",
+          "name": "drawio",
+          "url": "https://github.com/jgraph/drawio",
+          "homepage": "https://www.drawio.com",
+          "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
+          "language": "JavaScript",
+          "topics": [
+            "diagram",
+            "javascript",
+            "whiteboard"
+          ],
+          "stars": 10112,
+          "forks": 1460,
+          "open_issues": 31,
+          "starGain": 21,
+          "heat": 21,
+          "heatBasis": "trending",
+          "heatPercentile": 73,
+          "ageDays": 3767,
+          "created_at": "2016-09-06T12:59:15Z",
+          "pushed_at": "2026-12-29T09:52:25Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 75.2,
+          "breakdown": {
+            "heat": 73,
+            "community": 77,
+            "activity": 62,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "draw.io is a configurable diagramming and whiteboarding application, jointly owned and developed by draw.io Ltd (previously named JGraph) and draw.io AG. We also run a production deployment at https://app.diagrams.net.\n\nThe source code in this repository is licensed under the Apache License 2.0.\n\nThe icon sets, stencil libraries, and diagram templates are provided under the following terms:",
+            "features": [
+              "Fork this repository and publish to GitHub Pages for an editor without integrations",
+              "Use the Docker image"
+            ],
+            "sections": [
+              "draw.io",
+              "About",
+              "License",
+              "Contributions",
+              "Scope",
+              "Running",
+              "Supported Browsers",
+              "Trademark"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 3257
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "t8y2/motty",
+          "owner": "t8y2",
+          "name": "motty",
+          "url": "https://github.com/t8y2/motty",
+          "homepage": "https://motty.page",
+          "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+          "language": "Go",
+          "topics": [
+            "ai-assistant",
+            "docker",
+            "golang",
+            "homelab",
+            "nas",
+            "native",
+            "port-forwarding",
+            "rdp"
+          ],
+          "stars": 6015,
+          "forks": 569,
+          "open_issues": 682,
+          "starGain": 151,
+          "heat": 151,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 69,
+          "created_at": "2026-10-22T09:56:24Z",
+          "pushed_at": "2026-12-29T16:58:19Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 86.3,
+          "breakdown": {
+            "heat": 96,
+            "community": 71,
+            "activity": 74,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 31,
+            "backend": 100,
+            "devops": 100,
+            "ai": 37,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A real session: the file panel, a shell following a deploy log, and the assistant reading the same terminal.\n\nMotty is a desktop SSH client. The terminal, the SFTP panel, port forwards, remote desktops and an AI assistant share one window, so a session does not need a second app for files or a browser tab for a screen. A browser build also runs from a Docker image, for a NAS, a headless server or any machine where you would rather not install a desktop app.\n\nThe full documentation lives at ; this file covers the project, the packages and how to build it.",
+            "features": [
+              "Open Hosts and choose New host .",
+              "Enter a name, address and account name.",
+              "Pick authentication: the running agent, a private-key file or the password.",
+              "Connect and compare the host-key fingerprint with the server. Trust it once or",
+              "The tab opens on the login shell. A server that asks for a one-time code gets",
+              "Go 1.26 or newer.",
+              "The Viva framework checked out beside this repository as ../viva . Viva is a",
+              "macOS with Metal and Xcode command-line tools, Windows 10/11, or Linux with"
+            ],
+            "sections": [
+              "Sponsors",
+              "Screenshots",
+              "Why Motty?",
+              "Install",
+              "Docker",
+              "Package managers",
+              "Quick start",
+              "Features",
+              "The terminal",
+              "Hosts and authentication",
+              "Files",
+              "Forwarding and jump chains",
+              "Remote desktops",
+              "Assistant and MCP"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 36025
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "AprilNEA/OpenLogi",
+          "owner": "AprilNEA",
+          "name": "OpenLogi",
+          "url": "https://github.com/AprilNEA/OpenLogi",
+          "homepage": "https://openlogi.org",
+          "description": "⚡️A native, local-first alternative to Logitech Options+, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID++. No account, no telemetry.",
+          "language": "Rust",
+          "topics": [
+            "dpi",
+            "gpui",
+            "hid",
+            "hidpp",
+            "local-first",
+            "logitech",
+            "logitech-mouse",
+            "logitech-options"
+          ],
+          "stars": 28028,
+          "forks": 1160,
+          "open_issues": 925,
+          "starGain": 114,
+          "heat": 114,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 220,
+          "created_at": "2026-05-24T10:10:36Z",
+          "pushed_at": "2026-12-29T03:30:21Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.3,
+          "breakdown": {
+            "heat": 93,
+            "community": 82,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "- Stay light. Native Rust + GPUI. - Run on Linux. Linux is a first-class platform in OpenLogi. - Gestures on supported buttons. Assign gesture actions to supported controls — or turn gestures off entirely. - Plain-text config. Everything is one TOML file you can sync between machines however you like. - Script it. A real CLI alongside the GUI: a JSON automation API for DPI, SmartShift, Fn-lock, and report rate, plus hardware diagnostics.\n\n- Logi Bolt and Unifying receivers, Bluetooth, and wired connections, with battery level and charge state - Settings → Receivers lists every pairing slot on each connected receiver, shows which are empty or old pairings of a device, and lets you remove one leftover slot at a time - Low-battery notices at the bottom of the screen, once per discharge, with no OS notification permission - An on-screen indicator when a keyboard turns Caps Lock on or off, plus Num Lock and Scroll Lock on Windows and Linux - On macOS, a menu-bar menu that lists each device with its battery or light state, flags a missing permission, and changes the settings you reach for most without opening the app: DPI preset, wheel mode, Fn lock, backlight, disabled keys, headset sidetone, and a light's power, brightness, and color temperature. Hold ⌥ to see how each device connects\n\nEasy-Switch See which computer is paired on each channel, with its OS and connection Rename a channel on devices that allow it Bind a button or Actions Ring slot to move the device to another chann",
+            "features": [
+              "Stay light. Native Rust + GPUI.",
+              "Run on Linux. Linux is a first-class platform in OpenLogi.",
+              "Gestures on supported buttons. Assign gesture actions to supported controls — or turn gestures off entirely.",
+              "Plain-text config. Everything is one TOML file you can sync between machines however you like.",
+              "Script it. A real CLI alongside the GUI: a JSON automation API for DPI, SmartShift, Fn-lock, and report rate, plus hardware diagnostics.",
+              "Logi Bolt and Unifying receivers, Bluetooth, and wired connections, with battery level and charge state",
+              "Settings → Receivers lists every pairing slot on each connected receiver, shows which are empty or old pairings of a device, and lets you re",
+              "Low-battery notices at the bottom of the screen, once per discharge, with no OS notification permission"
+            ],
+            "sections": [
+              "Beyond Options+",
+              "Features",
+              "Devices",
+              "Buttons and actions",
+              "Pointer and scrolling",
+              "Keyboard and lighting",
+              "Webcams",
+              "Platform support",
+              "Install",
+              "macOS",
+              "Linux",
+              "Windows",
+              "Usage (CLI)",
+              "Configuration"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 17218
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "athuld/GoAndBypassCloudflare",
+          "owner": "athuld",
+          "name": "GoAndBypassCloudflare",
+          "url": "https://github.com/athuld/GoAndBypassCloudflare",
+          "homepage": "",
+          "description": "A Cloudflare bypass service written in go.",
+          "language": "Go",
+          "topics": [
+            "arr-stack",
+            "bypasser",
+            "cloudflare",
+            "cloudflare-bypass",
+            "docker",
+            "docker-compose",
+            "flaresolverr",
+            "golang"
+          ],
+          "stars": 393,
+          "forks": 43,
+          "open_issues": 0,
+          "starGain": null,
+          "heat": 103.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 92,
+          "ageDays": 11,
+          "created_at": "2026-12-18T19:29:05Z",
+          "pushed_at": "2026-12-29T11:27:41Z",
+          "license": "MIT",
+          "rating": 3.5,
+          "composite": 74.3,
+          "breakdown": {
+            "heat": 92,
+            "community": 48,
+            "activity": 63,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 37,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "GoAndBypassCloudflare is a drop-in replacement for FlareSolverr and includes the mirroring API from CloudflareBypassForScraping. It solves Cloudflare challenges in a reused pool of Camoufox browsers (with an optional Chromium override) and exposes everything through an HTTP API and an importable Go package.\n\n- FlareSolverr-compatible API — GET / and POST /v1 with sessions, request.get , request.post , cookies, proxies, screenshots, media blocking, timeouts and matching response/error shapes. - CloudflareBypassForScraping-compatible routes — /cookies , /html , /fetch , /turnstile , /browsers , /cache/stats and /cache/clear . - Request mirroring — forward any path and HTTP method with x-hostname ; cookies come from the cleared browser session and the request uses a browser-matched TLS/HTTP2/HTTP3 fingerprint via httpcloak. - Fast repeats — cached clearance cookies, bounded response cache and an HTTP fast path; parked browsers are suspended while idle so repeat requests stay in milliseconds and idle CPU stays near zero. - Reused browser pool — Camoufox is the default engine. Each request gets an isolated browser context, so concurrent requests and per-request proxies work without restarting the browser. Chromium is available as an explicit override. - Operational controls — public /health , optional x-auth-token authentication, minimal human-readable logs with tagged events and secret redaction, OpenAPI/Swagger docs, Docker/Compose and a standalone Go package. - Persistent reque",
+            "features": [
+              "FlareSolverr-compatible API — GET / and POST /v1 with sessions, request.get , request.post , cookies, proxies, screenshots, media blocking, ",
+              "CloudflareBypassForScraping-compatible routes — /cookies , /html , /fetch , /turnstile , /browsers , /cache/stats and /cache/clear .",
+              "Request mirroring — forward any path and HTTP method with x-hostname ; cookies come from the cleared browser session and the request uses a ",
+              "Fast repeats — cached clearance cookies, bounded response cache and an HTTP fast path; parked browsers are suspended while idle so repeat re",
+              "Reused browser pool — Camoufox is the default engine. Each request gets an isolated browser context, so concurrent requests and per-request ",
+              "Operational controls — public /health , optional x-auth-token authentication, minimal human-readable logs with tagged events and secret reda",
+              "Persistent request dashboard — a built-in Go TUI that tails privacy-safe request history live, with navigable panels, vim/arrow keys, range ",
+              "MCP server — a built-in Model Context Protocol endpoint at /mcp (Streamable HTTP, JSON-RPC 2.0) that exposes cookies, HTML, fetch, Turnstile"
+            ],
+            "sections": [
+              "Features",
+              "Benchmarks",
+              "Quick start",
+              "Docker (prebuilt image)",
+              "Docker Compose",
+              "Try it",
+              "Request dashboard (TUI)",
+              "inside the Compose container:",
+              "inside a docker run container (history is at /data/dashboard",
+              "Local binary",
+              "API compatibility",
+              "FlareSolverr",
+              "CloudflareBypassForScraping and mirroring",
+              "MCP server"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 20966
+          },
+          "guard": {
+            "score": 0.5,
+            "signals": [
+              "noIssues"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "t8y2/dbx",
+          "owner": "t8y2",
+          "name": "dbx",
+          "url": "https://github.com/t8y2/dbx",
+          "homepage": "https://dbxio.com",
+          "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+          "language": "Rust",
+          "topics": [
+            "ai",
+            "cli",
+            "clickhouse",
+            "database",
+            "database-client",
+            "database-management",
+            "docker",
+            "gui"
+          ],
+          "stars": 35037,
+          "forks": 3151,
+          "open_issues": 2225,
+          "starGain": 186,
+          "heat": 186,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 245,
+          "created_at": "2026-04-29T03:00:36Z",
+          "pushed_at": "2026-12-29T18:39:17Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 92.5,
+          "breakdown": {
+            "heat": 100,
+            "community": 86,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 84,
+            "devops": 49,
+            "ai": 56,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.\n\nAPINebula is an enterprise-grade AI aggregation platform from Galaxy Recording Bureau, offering Claude, GPT, Gemini and other full-capacity models through one API, from as low as 60% of list price, with high concurrency, formal contracts, corporate payment and invoicing. Register through this link and enter promo code \"DBX\" when topping up for 10% off. Visit APINebula\n\nModelflare is a full-capacity model API platform operated by Havenbyte LLC (a US company), delivering GPT, Claude, Gemini, Grok and 80+ other models including image and video through one stable, low-cost gateway, with corporate partnerships and invoicing available. Eligible OpenAI-priced priority, stable and premium groups come with daily cache hit guarantees of 65%, 75% and 85%, and the platform credits the difference when a target is missed. A single US$20 top-up unlocks the 0.015x GPT deal group, and a single US$50 top-up unlocks the 0.03x Claude deal group. Register through this link to claim a $0.25 bonus. Visit Modelflare",
+            "features": [
+              "Schema browser — databases, schemas, tables, columns, indexes, foreign keys, triggers, with sidebar search & pin",
+              "Object browser — grouped procedures, functions, views, and source editing where supported",
+              "Table structure editor — reviewable column and index changes for supported engines",
+              "ER diagram — visualize table relationships",
+              "Schema diff — compare structures across connections",
+              "Explain plan — visual query execution plan",
+              "Field lineage — column-level lineage analysis",
+              "Database search — find objects across large schemas"
+            ],
+            "sections": [
+              "❤️ Sponsors",
+              "🤝 Partners",
+              "Why DBX?",
+              "Features",
+              "100+ Databases, One Tool",
+              "Query Editor",
+              "AI SQL Assistant",
+              "Data Grid",
+              "Schema Tools",
+              "Data Operations",
+              "Specialized Browsers",
+              "Message Queue & Middleware Consoles",
+              "Plugin System",
+              "Safety & Connectivity"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 48091
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "everettjf/PocketNT",
+          "owner": "everettjf",
+          "name": "PocketNT",
+          "url": "https://github.com/everettjf/PocketNT",
+          "homepage": "https://pocketnt.com",
+          "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+          "language": "C++",
+          "topics": [
+            "android",
+            "arm64",
+            "compatibility-layer",
+            "direct3d",
+            "emulation",
+            "kernel",
+            "nt-kernel",
+            "vulkan"
+          ],
+          "stars": 2455,
+          "forks": 161,
+          "open_issues": 228,
+          "starGain": null,
+          "heat": 841.9,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 4,
+          "created_at": "2026-12-26T01:02:34Z",
+          "pushed_at": "2026-12-30T01:47:54Z",
+          "license": "GPL-3.0",
+          "rating": 4.5,
+          "composite": 87.9,
+          "breakdown": {
+            "heat": 98,
+            "community": 63,
+            "activity": 90,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Run Windows programs on Android: ARM64 natively, x64 and 32-bit x86 with Windows' own translator.\n\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs into ordinary Android processes, where ARM64 code runs directly on the phone's CPU, and it answers the system calls they make. There is no virtual machine. Programs for Intel and AMD (x64 and 32-bit x86) run too: Windows 11 for Arm brings a translator for them, Prism, and PocketNT runs it.\n\nNew in 0.3.1 : a repair for torn pictures, as in OpenTTD. 0.3.0 brought OpenGL up to 3.3 on the phone's GPU, for games such as SuperTuxKart and Luanti, and game controllers. 0.2.13 brought less memory for each program, and Task Manager shows how busy the processor is. 0.2.12 opens documents in Word, Excel and PowerPoint, to read them, and brought an external screen with the phone as its touchpad. 0.2.11 repaired many programs that stopped or looked wrong, among them PotPlayer, ShareX and Laragon. 0.2.10 brought Visual Studio 2026 with C++ and MFC, and Discord up to its sign-in. 0.2.9 brought a quick Start, less memory, portrait or landscape, single keys on the screen for games, and the GPU on more phones. 0.2.8 made the download of Windows go on over a bad connection, and 0.2.7 brought a clearer menu, programs that follow a dark Android, and help when Android ends Windows. The video above shows x64 programs, new in 0.2.0 (1:40). The first video shows the way from the download of Windows to its des",
+            "features": [
+              "Download the APK from the releases and open it on the phone. If Google Play Protect warns.",
+              "Choose the language of Windows, one of 19, and accept Microsoft's terms.",
+              "Tap Download and install . The app contains no Windows files; it downloads Windows from Microsoft's server, 6.4 GB, checks it and installs i",
+              "Loading. PocketNT maps ntdll.dll and the program, sets up what Windows would, and lets",
+              "x64 programs. Windows' DLLs have a second view for them, still ARM64 code, and only the program's own code goes through",
+              "System calls. Each svc instruction in Windows code raises a signal, and PocketNT serves the",
+              "Processes. Every Windows process is an Android process. Windows, registry changes and shared",
+              "Memory. The DLLs that programs have in common are in the phone's memory once."
+            ],
+            "sections": [
+              "PocketNT",
+              "Status",
+              "Install",
+              "Use",
+              "How it works",
+              "Documentation",
+              "Clean room",
+              "Thanks",
+              "License",
+              "Name and icon"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11586
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "zhinea/tinydroid",
+          "owner": "zhinea",
+          "name": "tinydroid",
+          "url": "https://github.com/zhinea/tinydroid",
+          "homepage": "",
+          "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+          "language": "C",
+          "topics": [
+            "adb",
+            "android",
+            "android-emulator",
+            "arm64",
+            "emulator",
+            "jit",
+            "lightweight",
+            "low-memory"
+          ],
+          "stars": 2349,
+          "forks": 292,
+          "open_issues": 45,
+          "starGain": null,
+          "heat": 805.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 98,
+          "ageDays": 2,
+          "created_at": "2026-12-28T04:20:34Z",
+          "pushed_at": "2026-12-30T00:58:10Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 85.1,
+          "breakdown": {
+            "heat": 98,
+            "community": 64,
+            "activity": 86,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "The same app on the same Android™ 11: 2,962 MB of RAM in Android Studio's emulator, 6 MB in Tinydroid.\n\nTinydroid runs Android apps without running a phone. There is no emulated computer, no kernel to boot and nothing to switch on in the BIOS. Start it, drag an APK into the window, and use the app.\n\nSo it is not an emulator. It is a compatibility layer, like Wine, but for Android apps.",
+            "features": [
+              "One process. The framework of AOSP 11 runs on an own virtual machine for DEX code with a JIT, next to the app.",
+              "ARM64 libraries are translated to x86-64 while they run. There is no guest kernel: their system calls are answered by Tinydroid.",
+              "System services , windows, text, OpenGL ES and video decoders are written anew in Rust and Java, and take memory only when an app uses them.",
+              "Memory that nobody touches is packed after a moment and unpacked when it is needed again.",
+              "A computer runs one Tinydroid. Starting it again shows the window that is already open.",
+              "adb and scripts can tap, type and read the views only in apps that you are developing (debuggable ones).",
+              "It has no replacement for Google's services, no root, and says honestly that it is Tinydroid. Apps that insist on a certified phone will not",
+              "Personal and other noncommercial use."
+            ],
+            "sections": [
+              "Get it",
+              "For app developers",
+              "How it fits into 50 MB",
+              "One device per computer",
+              "What works",
+              "Contributing",
+              "Support",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 6981
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "physicsdolphin/nv-uefi-unlocker",
+          "owner": "physicsdolphin",
+          "name": "nv-uefi-unlocker",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "homepage": "https://physicsdolphin.github.io/nv-uefi-unlocker/tools/tflops-ceiling.html",
+          "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+          "language": "Rust",
+          "topics": [
+            "ada",
+            "ampere",
+            "gpu-unlock",
+            "linux",
+            "nv-uefi-unlocker",
+            "nvidia-gpu",
+            "rebar",
+            "tensor"
+          ],
+          "stars": 4509,
+          "forks": 379,
+          "open_issues": 69,
+          "starGain": 541,
+          "heat": 541,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 65,
+          "created_at": "2026-10-26T06:22:24Z",
+          "pushed_at": "2026-12-30T00:45:29Z",
+          "license": "GPL-2.0",
+          "rating": 4,
+          "composite": 84.3,
+          "breakdown": {
+            "heat": 95,
+            "community": 69,
+            "activity": 69,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "解开 NVIDIA 显卡的 Tensor 计算性能限制。从 U 盘启动，解锁后自动进入 Windows 或 Linux 或任意操作系统，无需刷写 VBIOS；断电后恢复原状。\n\n先看 → 常见问题 （USB 文件放置 / 回锁与睡眠 / 雷电与 eGPU / Secure Boot / 安全约束——绝大多数操作问题已有答案；背景概念见 什么是 UEFI / DXE / 链式引导）\n\n实测 FP16 / BF16 / TF32 张量吞吐最高约 2.6× · FP8 最高约 1.9× · 图像 / 视频生成 +14–75% · DirectML 推理算子最高 +94% · LLM 推理 prefill 最高 +19%（decode +5%）· 无 VBIOS 刷写，断电即复原 （逐卡数据见兼容性矩阵；增益受功耗墙与精度路径制约——LLM 行为双卡 MoE 实测，非微基准外推）",
+            "features": [
+              "魔改 VBIOS 的计算负载 P8 锁（ 90） ：2080 Ti 的 EFI 事务被 booter 明文反汇编证明 源码级成功 ，Windows 里黑屏低频的真凶却是卡上刷过的 kingpin 类极限测试 BIOS（NV 发给 OEM 超频工作室的跑分特供，带 compute ",
+              "X99 + CSM 交棒定律（ 35/ 61） ：\"事务全绿但 Windows 落 Code 12\"历经四轮结论反转，最终定为交棒 console 归属链定律——与解锁/芯片族/拓扑无关，CSM off 即愈；后被 Zagitta 上游用户在 X99 上独立复现引证。→ 定律全文",
+              "雷电解锁 = staging 低位化（ 74） ：TB 平台 ≥4 GiB DMA 全链不可达的三死形定位 + 两机两实现单变量实锤，催生 v2.1.8 默认低位 staging（现零反例）。→ 取证矩阵",
+              "从固件的一次性启动菜单选择 U 盘。",
+              "版本屏按 空格或回车 运行；其他键或 30 秒不操作会中止事务并交回系统引导器。目标 GPU 暂时黑屏或冻结末帧属正常现象。",
+              "等待工具完成并自动链回系统，日志在 U 盘根目录 loader.log 。",
+              "Windows 下用 release 页 单独附带的 ssdiag-x86 64-windows.exe 检查系统内状态（它不再打进 zip——内含内核驱动、宿主未签名，整包会被部分杀软引擎误报，见 杀软误报），并用相同负载比较解锁前后的性能。Linux 可在源码仓库运行 sud",
+              "先完成本工具的解锁，在系统内确认状态并记录基准。"
+            ],
+            "sections": [
+              "nv-uefi-unlocker 之 老黄刀法回退器 · 常见问题 FAQ",
+              "UPDATE:2026/12/29 UTC+8 开核大赛，今天起正式开赛！（16/20/40全系支持，赶快抽奖吧）",
+              "UPDATE:2026/11/12 UTC+8 不是哥们，怎么给老黄职位也回退了？？！！",
+              "UPDATE:2026/11/24 UTC+8 原来给老黄写0x88888888就离职了，写0x00000000就复职了",
+              "“震惊！老黄刀法还能被回退？？？”",
+              "GTX 16 + RTX 20 + RTX 30 + RTX 40 系列通用的 UEFI 预驱动 NVIDIA GPU ",
+              "兼容性速览",
+              "社区成功反馈与复现",
+              "复现截图示例",
+              "实战案例",
+              "开始使用",
+              "1. 获取工具并检查前置条件",
+              "2. 制作启动 U 盘",
+              "3. 启动并验证"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 52499
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "google/filament",
+          "owner": "google",
+          "name": "filament",
+          "url": "https://github.com/google/filament",
+          "homepage": "https://google.github.io/filament/",
+          "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
+          "language": "C++",
+          "topics": [
+            "3d-graphics",
+            "android",
+            "gltf",
+            "gltf-viewer",
+            "graphics",
+            "metal",
+            "opengl",
+            "opengl-es"
+          ],
+          "stars": 21466,
+          "forks": 2392,
+          "open_issues": 249,
+          "starGain": 82,
+          "heat": 82,
+          "heatBasis": "trending",
+          "heatPercentile": 78,
+          "ageDays": 3070,
+          "created_at": "2018-08-03T17:26:00Z",
+          "pushed_at": "2026-12-29T20:07:10Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 80.8,
+          "breakdown": {
+            "heat": 78,
+            "community": 83,
+            "activity": 72,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Filament is a real-time physically based rendering engine for Android, iOS, Linux, macOS, Windows, and WASM. It is designed to be as small as possible and as efficient as possible on Android.\n\nDownload Filament releases to access stable builds. Filament release archives contains host-side tools that are required to generate assets.\n\nMake sure you always use tools from the same release as the runtime library. This is particularly important for matc (material compiler).",
+            "features": [
+              "Filament, an in-depth explanation of",
+              "Materials, the full reference",
+              "Material Properties, a reference",
+              "Native C++ API for Android, iOS, Linux, macOS and Windows",
+              "Java/JNI API for Android",
+              "JavaScript API",
+              "OpenGL 4.1+ for Linux, macOS and Windows",
+              "OpenGL ES 3.0+ for Android and iOS"
+            ],
+            "sections": [
+              "Filament",
+              "Download",
+              "Android",
+              "iOS",
+              "Documentation",
+              "Examples",
+              "Features",
+              "APIs",
+              "Backends",
+              "Rendering",
+              "Post processing",
+              "glTF 2.0",
+              "Rendering with Filament",
+              "Native Linux, macOS and Windows"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 15688
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pingdotgg/t3code",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "Niko1221/Strata",
+      "category": "ai",
+      "lastPushed": "2026-12-07",
+      "times": 2
+    },
+    {
+      "full_name": "tashfeenahmed/freellmapi",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "category": "ai",
+      "lastPushed": "2026-12-01",
+      "times": 2
+    },
+    {
+      "full_name": "thisnick/agent-wechat",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 1
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "tensorpass/aiconnect",
+      "category": "ai",
+      "lastPushed": "2026-12-29",
+      "times": 1
+    },
+    {
+      "full_name": "JustVugg/colibri",
+      "category": "ai",
+      "lastPushed": "2026-12-14",
+      "times": 2
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "microsoft/BitNet",
+      "category": "ai",
+      "lastPushed": "2026-12-03",
+      "times": 1
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "category": "ai",
+      "lastPushed": "2026-12-26",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": [
+    {
+      "full_name": "Hemantdong9179/weaviate",
+      "category": "ai",
+      "score": 3.5
+    }
+  ]
+}

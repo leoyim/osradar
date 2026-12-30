@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 173,
-    "publicCount": 99,
+    "count": 179,
+    "publicCount": 105,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -135,9 +135,9 @@
       {
         "id": "landing-funnel-2026-12",
         "label": "Windows 商业软件「落地页引流」批量投放（12 月）",
-        "window": "2026-12-13 — 2026-12-29",
-        "repos": 4,
-        "note": " 12-29 期归集 3 个同模板仓库：LinhNet1992/runpod-cli、Gustavojia07/visual-data-tools-datagraph、querywarm2/oracle-sql-developer，均以商业 Windows 软件为标题、README 为第一人称模板、docs/ 为落地页、源码为多语言占位文件，docs 产物与按钮 SVG 体积同既有批次一致，点星账号 24/24 为近 7 天新注册且零仓库。"
+        "window": "2026-12-13 — 2026-12-30",
+        "repos": 10,
+        "note": "12-29 期归集 3 个同模板仓库：LinhNet1992/runpod-cli、Gustavojia07/visual-data-tools-datagraph、querywarm2/oracle-sql-developer；12-30 期再归集 6 个同模板仓库：Querycomm1tdeploy/weave-wandb、moonfastfree15/quest-toad-for-oracle-17、Santiagoc30/dbeaver-lite-24、Prasetyoedwards/navicat-for-oracle-17、krishnaghosh502/refact-ai、Moreiramarilyn/cursor-rules。均以商业 Windows 软件为标题、README 为第一人称模板、docs/ 为落地页、源码为多语言占位文件，LICENSE 同为 724 字节 CC BY-SA 4.0「The Reference Page Contributors」，点星账号名单跨仓重合。"
       }
     ]
   },
@@ -11887,6 +11887,444 @@
           "network-analysis",
           "network-security",
           "reverse-enginnering"
+        ]
+      }
+    },
+    {
+      "full_name": "Querycomm1tdeploy/weave-wandb",
+      "owner": "Querycomm1tdeploy",
+      "name": "weave-wandb",
+      "url": "https://github.com/Querycomm1tdeploy/weave-wandb",
+      "description": "For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "backend",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-22T23:32:32Z，当前 513 星、0 fork、0 个未结 issue、0 关注者；全部 13 条提交均由 Querycomm1tdeploy 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://querycomm1tdeploy.github.io/weave-wandb/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 files/ 下 7 个 0.7–1.4 KB 的桩文件、internal/cli.go、pkg/config.go、tools/cli.cpp 等多个互不关联的语言碎片，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与同为 12-22 夜间创建的 krishnaghosh502/refact-ai、Moreiramarilyn/cursor-rules 相隔 10–40 分钟；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 513,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T23:32:32Z",
+        "pushed_at": "2026-12-29T22:12:28Z",
+        "topics": [
+          "agent",
+          "alternative-to-weave-wandb",
+          "beginner-weave-wandb",
+          "copilot",
+          "cursor",
+          "gin",
+          "go",
+          "gui"
+        ]
+      }
+    },
+    {
+      "full_name": "moonfastfree15/quest-toad-for-oracle-17",
+      "owner": "moonfastfree15",
+      "name": "quest-toad-for-oracle-17",
+      "url": "https://github.com/moonfastfree15/quest-toad-for-oracle-17",
+      "description": "Quest Toad for Oracle 17 is a database development and administration tool for Windows. Supports schema browsing, SQL editing and PL/SQL debugging, plus performance monitoring.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-14T00:23:05Z，当前 685 星、0 fork、0 个未结 issue、0 关注者；全部 9 条提交均由 moonfastfree15 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://moonfastfree15.github.io/quest-toad-for-oracle-17/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 cmd/cli.go、cmd/config.go、files/errors.rs、scripts/install.sh、src/store.ts 等 0.7–1.4 KB 的桩文件，混用 Go、Rust、TypeScript、Shell 四种语言，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 Santiagoc30/dbeaver-lite-24（00:20:36Z）、Prasetyoedwards/navicat-for-oracle-17（00:11:41Z）在同一 12 分钟内创建；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 685,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-14T00:23:05Z",
+        "pushed_at": "2026-12-29T22:15:41Z",
+        "topics": [
+          "android-interview-questions",
+          "desktop",
+          "developer-tools",
+          "git-tutorial",
+          "guide-quest-toad-for-oracle",
+          "interview-questions",
+          "javascript-applications",
+          "javascript-framework"
+        ]
+      }
+    },
+    {
+      "full_name": "Santiagoc30/dbeaver-lite-24",
+      "owner": "Santiagoc30",
+      "name": "dbeaver-lite-24",
+      "url": "https://github.com/Santiagoc30/dbeaver-lite-24",
+      "description": "DBeaver Lite 24 is a free universal database tool for querying and managing SQL and NoSQL databases. Supports visual query building, ER diagramming, and data export across MySQL, PostgreSQL, SQLite and other engines on Windows.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-14T00:20:36Z，当前 716 星、0 fork、0 个未结 issue、0 关注者；全部 9 条提交均由 Santiagoc30 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://santiagoc30.github.io/dbeaver-lite-24/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 app/、cmd/、files/ 下的多语言占位文件（各约 1 KB），没有与数据库客户端相对应的实现代码，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 moonfastfree15/quest-toad-for-oracle-17、Prasetyoedwards/navicat-for-oracle-17 在同一 12 分钟内创建；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 716,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-14T00:20:36Z",
+        "pushed_at": "2026-12-29T22:12:34Z",
+        "topics": [
+          "dbeaver",
+          "dbeaver-alternative",
+          "dbeaver-lite",
+          "dbeaver-lite-24",
+          "dbeaver-lite-24-demo",
+          "dbeaver-lite-24-desktop",
+          "dbeaver-lite-24-pc",
+          "dbeaver-lite-24-portable"
+        ]
+      }
+    },
+    {
+      "full_name": "Prasetyoedwards/navicat-for-oracle-17",
+      "owner": "Prasetyoedwards",
+      "name": "navicat-for-oracle-17",
+      "url": "https://github.com/Prasetyoedwards/navicat-for-oracle-17",
+      "description": "Navicat for Oracle 17 is a database administration and development tool for Windows. Includes a query builder, data transfer and synchronization, and visual schema design.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-14T00:11:41Z，当前 704 星、0 fork、0 个未结 issue、0 关注者；全部 10 条提交均由 Prasetyoedwards 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://prasetyoedwards.github.io/navicat-for-oracle-17/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 internal/、pkg/、files/ 下多语言占位文件（各约 1 KB），仓库内无可编译的数据库管理工具实现，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 moonfastfree15/quest-toad-for-oracle-17、Santiagoc30/dbeaver-lite-24 在同一 12 分钟内创建；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 704,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-14T00:11:41Z",
+        "pushed_at": "2026-12-29T22:12:25Z",
+        "topics": [
+          "beginner-oracle-17",
+          "navicat",
+          "navicat-alternative",
+          "navicat-for-oracle-17-2026",
+          "navicat-for-oracle-17-demo",
+          "navicat-for-oracle-17-desktop",
+          "navicat-for-oracle-17-pc",
+          "navicat-for-oracle-17-portable"
+        ]
+      }
+    },
+    {
+      "full_name": "krishnaghosh502/refact-ai",
+      "owner": "krishnaghosh502",
+      "name": "refact-ai",
+      "url": "https://github.com/krishnaghosh502/refact-ai",
+      "description": "Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-22T23:21:02Z，当前 511 星、0 fork、0 个未结 issue、0 关注者；全部 13 条提交均由 krishnaghosh502 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://krishnaghosh502.github.io/refact-ai/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 app/cli.php、files/cli.rs、internal/cli.go 等 0.8–1.4 KB 的桩文件，混用 PHP、Rust、Go 三种语言，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 Querycomm1tdeploy/weave-wandb、Moreiramarilyn/cursor-rules 在同一 12-22 夜间窗口创建；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 511,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T23:21:02Z",
+        "pushed_at": "2026-12-29T22:14:31Z",
+        "topics": [
+          "agents",
+          "animation",
+          "developer-tools",
+          "maven",
+          "on-prem",
+          "plugin",
+          "rag",
+          "refact-ai"
+        ]
+      }
+    },
+    {
+      "full_name": "Moreiramarilyn/cursor-rules",
+      "owner": "Moreiramarilyn",
+      "name": "cursor-rules",
+      "url": "https://github.com/Moreiramarilyn/cursor-rules",
+      "description": "For developers using AI coding agents, Cursor Rules is the rules file collection that encodes project conventions and constraints for consistent agent output.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "tools",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-30",
+      "removedAt": "2026-12-30",
+      "issues": [
+        "2026-12-30"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-22T22:52:35Z，当前 510 星、0 fork、0 个未结 issue、0 关注者；全部 12 条提交均由 Moreiramarilyn 单一账号完成。同量级的正常新项目通常伴随更高比例的 fork、issue 与外部贡献者。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「… on Windows 10/11」式标题与人物叙事段落（以某位从业者的使用日常开篇），随后是「Click …」安装步骤与常见问题结构，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png，均为此类页面固定素材；仓库 homepage 指向 https://moreiramarilyn.github.io/cursor-rules/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后指向 https://download-center.cc/v1/… 这一外部地址；最近提交记录多次为「Update install command」「Update installer command URL」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 20 个文件，主体只有 lib/、files/ 等目录下的多语言占位文件（各约 1 KB），没有规则文件集合之外的可运行实现，各 1 KB 左右，彼此无引用关系，没有可编译运行的实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词与产品无关",
+          "detail": "LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 20 个主题词，除产品名外包含大量与技术定位无关的搜索热词（如数据库工具仓申报 android-interview-questions、git-tutorial、javascript-framework）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 Querycomm1tdeploy/weave-wandb、krishnaghosh502/refact-ai 在同一 12-22 夜间窗口创建；同批 6 个仓库的最近 100 条公开事件中 98–100 条为 WatchEvent，点星账号名单大量重叠（如 Agus-io、Alexis-iyer93、DanielDiaz79、ClaudiaDelgado25、Emilioa09、Firerinteam、HENRY-PETERSON09 等账号同时出现在多个仓库），README 文本结构与素材体积一致。"
+        }
+      ],
+      "verdict": "仓库以商业软件为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库或开发工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 510,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-22T22:52:35Z",
+        "pushed_at": "2026-12-29T22:12:15Z",
+        "topics": [
+          "agent",
+          "beginner-cursor-rules",
+          "cursor",
+          "cursor-chinese-tutorial",
+          "cursor-pro",
+          "cursor-rules",
+          "cursor-rules-advanced-tutorial",
+          "cursor-rules-alternative"
         ]
       }
     }
