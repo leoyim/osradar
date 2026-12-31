@@ -160,7 +160,8 @@ const payload = {
         scene.add(globe);
 
         // 光照：冷色环境 + 琥珀侧光
-        scene.add(new THREE.AmbientLight(0x9aa8aa, 0.65));
+        const ambient = new THREE.AmbientLight(0x9aa8aa, 0.65);
+        scene.add(ambient);
         const key = new THREE.DirectionalLight(0xffd7a0, 1.25);
         key.position.set(3, 2, 4);
         scene.add(key);
@@ -168,16 +169,35 @@ const payload = {
         rim.position.set(-3, -1, -2);
         scene.add(rim);
 
-        // 深海球体
-        const core = new THREE.Mesh(
-          new THREE.SphereGeometry(1, 64, 48),
-          new THREE.MeshPhongMaterial({
-            color: 0x061a10,
-            emissive: 0x04120a,
-            specular: 0x124d2c,
-            shininess: 12,
-          })
-        );
+        // 主题切换时同步球体与光照（亮色为淡蓝海洋）
+        const themeObserver = new MutationObserver(() => {
+          const light = document.documentElement.dataset.theme === 'light';
+          coreMat.color = themeColor('--globe-core', '#061a10');
+          coreMat.emissive = themeColor('--globe-emissive', '#04120a');
+          coreMat.specular = themeColor('--globe-spec', '#124d2c');
+          key.intensity = light ? 0.55 : 1.25;
+          ambient.intensity = light ? 0.85 : 0.65;
+        });
+        themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+        // 深海球体：颜色跟随主题（亮色为淡蓝海洋）
+        const themeColor = (name: string, fallback: string) => {
+          const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const c = new THREE.Color();
+          try {
+            c.setStyle(v || fallback);
+          } catch {
+            c.set(fallback);
+          }
+          return c;
+        };
+        const coreMat = new THREE.MeshPhongMaterial({
+          color: themeColor('--globe-core', '#061a10'),
+          emissive: themeColor('--globe-emissive', '#04120a'),
+          specular: themeColor('--globe-spec', '#124d2c'),
+          shininess: 12,
+        });
+        const core = new THREE.Mesh(new THREE.SphereGeometry(1, 64, 48), coreMat);
         globe.add(core);
 
         // 马赛克陆地图层
@@ -358,6 +378,7 @@ const payload = {
         const cleanup = () => {
           cancelAnimationFrame(frame);
           ro.disconnect();
+          themeObserver.disconnect();
           controls.dispose();
           pGeo.dispose();
           sprite.dispose();

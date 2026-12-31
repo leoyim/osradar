@@ -69,6 +69,9 @@
   --r-bg-3: #03130a;
   --scope-bg: radial-gradient(circle at 50% 50%, #06210f 0%, #04130a 62%, #030c07 100%);
   --globe-bg: radial-gradient(circle at 50% 50%, #072617 0%, #05140d 52%, #030b08 100%);
+  --globe-core: #061a10;
+  --globe-emissive: #04120a;
+  --globe-spec: #124d2c;
 
   /* 兼容别名（局部样式与旧类名引用） */
   --paper: var(--color-bg);
@@ -108,15 +111,15 @@
   --color-text: #1c2a30;
   --color-muted: #5b6d72;
 
-  --color-primary: #b0771f;
+  --color-primary: #002fa7;
   --color-success: #2f7d5c;
-  --color-warning: #b0771f;
+  --color-warning: #002fa7;
   --color-danger: #b95252;
 
   --bg-deep: #e4ebe9;
-  --primary-strong: #d69a48;
-  --primary-soft: rgba(176, 119, 31, 0.14);
-  --primary-line: rgba(176, 119, 31, 0.5);
+  --primary-strong: #1d47cf;
+  --primary-soft: rgba(0, 47, 167, 0.1);
+  --primary-line: rgba(0, 47, 167, 0.45);
   --success-soft: rgba(47, 125, 92, 0.12);
   --success-line: rgba(47, 125, 92, 0.42);
   --danger-soft: rgba(185, 82, 82, 0.12);
@@ -125,7 +128,7 @@
   --line-strong: #b9c8c5;
   --grid-line: rgba(28, 42, 48, 0.05);
 
-  --on-primary: #17110a;
+  --on-primary: #ffffff;
   --backdrop: rgba(23, 42, 36, 0.45);
   --r-line: #2f9e5f;
   --r-bright: #177a45;
@@ -140,14 +143,17 @@
   --r-bg-2o: 0.95;
   --r-bg-3: #f6fbf8;
   --scope-bg: radial-gradient(circle at 50% 50%, #e4f3ea 0%, #d6e9dd 62%, #f2f9f5 100%);
-  --globe-bg: radial-gradient(circle at 50% 50%, #e6f4ec 0%, #d5e8db 52%, #f2f8f4 100%);
+  --globe-bg: radial-gradient(circle at 50% 50%, #e4eef8 0%, #d6e4f2 52%, #f2f7fb 100%);
+  --globe-core: #9fc6ea;
+  --globe-emissive: #7fb0dc;
+  --globe-spec: #ffffff;
 
   --risk-supply: #b95252;
   --risk-supply-soft: rgba(185, 82, 82, 0.12);
   --risk-supply-line: rgba(185, 82, 82, 0.45);
-  --risk-popularity: #b0771f;
-  --risk-popularity-soft: rgba(176, 119, 31, 0.12);
-  --risk-popularity-line: rgba(176, 119, 31, 0.45);
+  --risk-popularity: #002fa7;
+  --risk-popularity-soft: rgba(0, 47, 167, 0.1);
+  --risk-popularity-line: rgba(0, 47, 167, 0.45);
   --risk-watch: #5b6d72;
   --risk-watch-soft: rgba(91, 109, 114, 0.1);
   --risk-watch-line: rgba(91, 109, 114, 0.35);
@@ -822,7 +828,7 @@ main.wrap > .panel {
   border: 1px solid var(--line-soft);
   border-radius: var(--radius-sm);
   background: var(--color-surface);
-  color: var(--color-muted);
+  color: var(--color-text);
   font-size: 0.76rem;
   white-space: nowrap;
   transition:
@@ -865,10 +871,10 @@ main.wrap > .panel {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 7px;
+  padding: 6px;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
-  color: var(--color-muted);
+  color: var(--color-primary);
   background: none;
   cursor: pointer;
   transition:
@@ -876,17 +882,17 @@ main.wrap > .panel {
     border-color 0.15s ease;
 }
 .nav-repo:hover {
-  color: var(--color-primary);
+  color: var(--color-text);
   border-color: var(--line-soft);
 }
 .theme-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 7px;
+  padding: 6px;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
-  color: var(--color-muted);
+  color: var(--color-primary);
   background: none;
   cursor: pointer;
   transition:
@@ -894,7 +900,7 @@ main.wrap > .panel {
     border-color 0.15s ease;
 }
 .theme-toggle:hover {
-  color: var(--color-primary);
+  color: var(--color-text);
   border-color: var(--line-soft);
 }
 :root[data-theme='dark'] .theme-toggle .icon-moon,
