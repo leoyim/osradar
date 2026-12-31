@@ -1,10 +1,10 @@
 {
   "meta": {
     "version": 1,
-    "updated": "2026-12-30",
+    "updated": "2026-12-31",
     "policyZh": "本站以技术价值为入选标准。不进入推荐位的有三类：① 以「预激活安装包」等形式引导执行未知命令、缺少可审阅源码的项目；② 以模板化投放、账号轮换等方式制造热度的项目；③ 主体不在技术议题范围内、以非技术内容作为主要卖点的项目。第三类只判「主要卖点」，主体为技术内容的项目正常收录。所有判定只依据可复核的公开事实——仓库元数据、README 原文、同批投放的时间与文本相关性——不对作者动机作推断；证据不足时进观察名单，不下架。",
-    "count": 179,
-    "publicCount": 105,
+    "count": 180,
+    "publicCount": 106,
     "campaigns": [
       {
         "id": "installer-wave-2026-11",
@@ -135,9 +135,9 @@
       {
         "id": "landing-funnel-2026-12",
         "label": "Windows 商业软件「落地页引流」批量投放（12 月）",
-        "window": "2026-12-13 — 2026-12-30",
-        "repos": 10,
-        "note": "12-29 期归集 3 个同模板仓库：LinhNet1992/runpod-cli、Gustavojia07/visual-data-tools-datagraph、querywarm2/oracle-sql-developer；12-30 期再归集 6 个同模板仓库：Querycomm1tdeploy/weave-wandb、moonfastfree15/quest-toad-for-oracle-17、Santiagoc30/dbeaver-lite-24、Prasetyoedwards/navicat-for-oracle-17、krishnaghosh502/refact-ai、Moreiramarilyn/cursor-rules。均以商业 Windows 软件为标题、README 为第一人称模板、docs/ 为落地页、源码为多语言占位文件，LICENSE 同为 724 字节 CC BY-SA 4.0「The Reference Page Contributors」，点星账号名单跨仓重合。"
+        "window": "2026-12-13 — 2026-12-31",
+        "repos": 11,
+        "note": "12-29 期归集 3 个同模板仓库：LinhNet1992/runpod-cli、Gustavojia07/visual-data-tools-datagraph、querywarm2/oracle-sql-developer；12-30 期再归集 6 个同模板仓库：Querycomm1tdeploy/weave-wandb、moonfastfree15/quest-toad-for-oracle-17、Santiagoc30/dbeaver-lite-24、Prasetyoedwards/navicat-for-oracle-17、krishnaghosh502/refact-ai、Moreiramarilyn/cursor-rules。均以商业 Windows 软件为标题、README 为第一人称模板、docs/ 为落地页、源码为多语言占位文件，LICENSE 同为 724 字节 CC BY-SA 4.0「The Reference Page Contributors」，点星账号名单跨仓重合；12-31 期再归集 1 个同模板仓库：ross-lerato/redgate-sql-data-compare-15。"
       }
     ]
   },
@@ -12325,6 +12325,91 @@
           "cursor-rules",
           "cursor-rules-advanced-tutorial",
           "cursor-rules-alternative"
+        ]
+      }
+    },
+    {
+      "full_name": "ross-lerato/redgate-sql-data-compare-15",
+      "owner": "ross-lerato",
+      "name": "redgate-sql-data-compare-15",
+      "url": "https://github.com/ross-lerato/redgate-sql-data-compare-15",
+      "description": "Redgate Sql Data Compare 15 is the company's schema and data comparison tool for Windows database teams, with block-level sync and row filtering for targeted deployments.",
+      "language": "Rust",
+      "category": "supply-chain",
+      "categoryLabel": "供应链风险",
+      "sourceCategory": "data",
+      "status": "excluded",
+      "state": "retracted",
+      "disclosure": "public",
+      "campaign": "landing-funnel-2026-12",
+      "firstSeen": "2026-12-31",
+      "removedAt": "2026-12-31",
+      "issues": [
+        "2026-12-31"
+      ],
+      "score": null,
+      "evidence": [
+        {
+          "type": "metadata",
+          "label": "仓库成立不足 3 周，星标规模与社区互动明显不匹配",
+          "detail": "创建于 2026-12-14T00:27:39Z，当前 784 星、0 fork、0 个未结 issue、0 关注者；全部 11 条提交均由 ross-lerato 单一账号完成，无外部贡献者。与同量级正常新项目相比，fork 与 issue 均为零。"
+        },
+        {
+          "type": "content",
+          "label": "README 为预制落地页文案，正文脱离代码",
+          "detail": "README 首屏是「Redgate SQL Data Compare 15 - Database Comparison Tool for Windows 10/11」标题与徽章，正文以「In 60 seconds」「First 3 clicks」「Keyboard shortcuts」「FAQ」等营销式结构堆叠，配图指向 ./assets/Click-light.svg、Click-dark.svg 与 ./assets/cover.png；仓库 homepage 指向 https://ross-lerato.github.io/redgate-sql-data-compare-15/。"
+        },
+        {
+          "type": "content",
+          "label": "安装入口以编码形式藏在落地页元信息中，指向外部下载域名",
+          "detail": "docs/index.html 的 <meta name=\"install-link\"> 内容为十进制字节串，解码后为 https://download-center.cc/v1/98qazw6hhm… 这一外部地址；最近提交多为「Update install command」，早期提交为「Hardcode install link in landing page」「Hardcode install link in app bundle」，即把下载地址硬编码进页面与所谓应用包。"
+        },
+        {
+          "type": "content",
+          "label": "源码为占位文件，与自述功能不对应",
+          "detail": "全仓约 18 个文件，源码主体只有 files/ 下 7 个 0.7–1.4 KB 的桩文件（cli.rs、config.rs、errors.rs、logger.rs、registry.rs、updater.rs、version.rs）与 app/config.php、bin/check.sh，各约 1 KB，没有可编译运行的产品实现；其余主要是 docs/ 落地页、assets/ 图片与 CHANGELOG。"
+        },
+        {
+          "type": "metadata",
+          "label": "许可证文件与仓库标识不一致，主题词堆砌第三方品牌名",
+          "detail": "README 徽章标注 MIT，而 LICENSE 为 724 字节的 CC BY-SA 4.0 文本，署名「The Reference Page Contributors」，GitHub 识别为 NOASSERTION；仓库申报 19 个主题词，多为 redgate-sql-data-compare-15-windows、-pro、-portable、-tutorial 等品牌名变体与搜索词（desktop-package、java-library、change-data-capture 等与实现无关）。"
+        },
+        {
+          "type": "correlation",
+          "label": "与同期同模板仓库同批出现，点星账号高度重合",
+          "detail": "与 12-30 期归集的 6 个同模板仓库集中在 2026-12-14 00:11—00:36 的极短创建窗口内（本仓 00:27:39Z）；最近 100 条公开事件中 98 条为 WatchEvent，点星账号名单与同批仓库大量重叠（Emilioa09、FatouTuran、HaticeMukherjee430、Heatherpinto73、Hkilic7、Almeidaguo、AlbertXie1991、Clarkzhi08、DeployMoon96、Gitcorehub31 等同时出现在多个仓库）。"
+        }
+      ],
+      "verdict": "仓库以商业数据库工具为名，实际交付的是预制落地页、隐藏的外部安装入口与若干占位文件，仓库内没有与自述功能对应的可运行实现，且与同期多款同类仓库在创建时间、模板文案与点星账号上高度重合。此类以模板化页面引流、把安装地址指向外部域名的仓库不在本站收录范围内，本期不进入推荐位，后续亦不再收录。",
+      "advice": "如需相关数据库工具，请前往厂商官方渠道获取授权与安装包；对要求跳转陌生下载域名、源码仅含占位文件的仓库，不建议下载或运行其提供的安装程序。",
+      "snapshot": {
+        "stars": 784,
+        "forks": 0,
+        "open_issues": 0,
+        "license": "NOASSERTION",
+        "created_at": "2026-12-14T00:27:39Z",
+        "pushed_at": "2026-12-31T00:24:56Z",
+        "topics": [
+          "change-data-capture",
+          "compare-images",
+          "desktop-package",
+          "java-library",
+          "redgate",
+          "redgate-flyway-enterprise-10-tutorial",
+          "redgate-sql-data-compare",
+          "redgate-sql-data-compare-15-2026",
+          "redgate-sql-data-compare-15-demo",
+          "redgate-sql-data-compare-15-desktop",
+          "redgate-sql-data-compare-15-pc",
+          "redgate-sql-data-compare-15-portable",
+          "redgate-sql-data-compare-15-pro",
+          "redgate-sql-data-compare-15-tutorial",
+          "redgate-sql-data-compare-15-windows",
+          "redgate-sql-data-compare-tutorial",
+          "redgate-sql-monitor-12-windows-11",
+          "redgate-sql-source-control-7-desktop",
+          "redgate-sql-toolbelt",
+          "sql"
         ]
       }
     }

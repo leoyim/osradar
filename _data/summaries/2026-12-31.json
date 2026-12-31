@@ -1,0 +1,86 @@
+{
+  "firecrawl/firecrawl": {
+    "summary_zh": "为代理提供网页知识的抓取与检索基础设施：Search、Scrape、Crawl、Map、Batch Scrape 与 Interact 覆盖搜索、单页抓取、整站爬取与页面交互，输出 Markdown 或结构化 JSON；新增 Alexandria 数据源库，可按来源查询公司、司法与论文数据，支持云端与本地自托管。226,439★、AGPL-3.0、TypeScript，989 天。",
+    "highlight_zh": "生态成熟、云端与自托管兼有；适合需要给代理接网页数据层的团队，落地前应评估 AGPL 义务与自托管的浏览器运维成本。"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "summary_zh": "三站合一的 AI 角色参考与合成工作台：1,000 张原创角色卡、1,439 张姿势与深度图、3,224 套服装、1,499 位人像；含角色合成台、角色卡创作台、ComfyUI 原生节点插件、Remote MCP 端点（8 个只读工具）与四语界面。13,394★、MIT、TypeScript，65 天。",
+    "highlight_zh": "工程完整度高（插件、MCP、多语言、边缘部署齐备），但图库含 18+ 分区且素材多源自第三方作者，使用与商用需先核对授权与内容分级。"
+  },
+  "JuliusBrussee/caveman": {
+    "summary_zh": "让编码代理少说废话、少读上下文的省钱技能与本地代理：Caveman 语音压缩回答并保留原文可恢复，Read less 按问题裁剪上下文，Blocks 复用脚本执行结果（示例测试运行 397→76 token），覆盖 30+ 代理。129,620★、Apache-2.0、Go，271 天。",
+    "highlight_zh": "思路直接、开关清晰，适合关注 token 成本的代理用户；基准为项目自测，复杂排错场景建议保留原模式，启用前先做小范围对比。"
+  },
+  "unslothai/unsloth": {
+    "summary_zh": "本地运行与微调大模型的桌面应用与训练库：支持 GGUF、MLX 及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型，自述 2× 训练速度与 70% 显存节省；提供 Unsloth Desktop、Studio Web UI、Docker 镜像与免费 Colab 笔记本，可用 unsloth start 接入编码代理。86,026★、Apache-2.0、Python，1,127 天。",
+    "highlight_zh": "本地训练与推理的成熟候选；对 GPU 与驱动版本敏感，企业使用建议固定版本，并先跑通官方 notebook 再评测自有数据。"
+  },
+  "shinyobjectz/raea": {
+    "summary_zh": "让代理用代码渲染视频、动效、3D 与游戏的引擎：用 TSX 描述画面，本机 GPU 渲染；支持按台词剪辑、一次修改同步多个开场与比例、画面批注与代理协作，附带 agent skill 供 Claude Code、Codex 调用，提供 macOS、Linux、Windows 包。8,788★、自定义许可、TypeScript，73 天。",
+    "highlight_zh": "把渲染降为代码与代理可改的工件，方向清晰；许可为自定义条款且项目较新，建议先做非关键物料试点并关注 API 稳定性。"
+  },
+  "obra/superpowers": {
+    "summary_zh": "给编码代理的一套软件开发方法论：先澄清真实目标、分块确认规格，再按 TDD、YAGNI、DRY 出实施计划，并由子代理驱动开发与评审；技能可组合、自动触发，适配 Claude Code、Codex、Cursor、Gemini CLI 等十余种代理。346,155★、MIT、Shell，447 天。",
+    "highlight_zh": "把代理方法论做得最体系化的项目之一；流程较重，小改动可能增加交互轮次，建议从小需求试点后推广。"
+  },
+  "paperclipai/paperclip": {
+    "summary_zh": "在浏览器里管理一支 AI 代理团队的「公司操作系统」：任务、审批与评审门，混合人机组织架构与作用域密钥，技能工作室与评测，跨模型运行时、沙箱、MCP、SSO 与成本控制，以及按心跳唤醒代理的调度。125,734★、MIT、TypeScript，303 天。",
+    "highlight_zh": "治理与审计能力比多数编排器完整，适合多代理团队；安装与运维偏重，代理权限需最小化配置，升级前阅读发布说明。"
+  },
+  "bytedance/deer-flow": {
+    "summary_zh": "可扩展的长程 SuperAgent 运行框架：编排子代理、记忆与沙箱，技能以目录形式扩展并可持久化叠加，配消息网关支持长任务异步回报；兼容 OpenAI 接口的模型，强调长上下文与推理能力。87,849★、MIT、Python，603 天。",
+    "highlight_zh": "架构完整、生态活跃，适合自建 SuperAgent 基座；README 明确要求仅在本地可信环境运行，网关管理员权限等同主机代码执行，部署前先读安全公告。"
+  },
+  "heydamir/unslop": {
+    "summary_zh": "把「AI 味」界面改回有设计感的技能：先识别紫色渐变、光晕、emoji 标签、喊话式文案与不齐间距，再从产品出发定方向、逐屏修改；适配 Next.js、React、Vue、Svelte、Tailwind 与原生 HTML/CSS，也可对线上链接操作。35,631★、CC-BY-4.0、JavaScript，62 天。",
+    "highlight_zh": "切中 AI 生成界面同质化的痛点，作为技能易接入；输出依赖宿主模型需人工审阅，许可偏内容型，二次分发需保留署名。"
+  },
+  "DavidHDev/react-bits": {
+    "summary_zh": "面向人与代理的 React 动效组件库：220+ 免费动画组件与背景，每个都有可调参数的在线演示，提供 JS/TS 与 CSS/Tailwind 四种形态；配套 MCP 服务器与 Agent Kit，代理可检索、预览并安装组件，Pro 版含更多组件与模板。55,598★、自定义许可、JavaScript，877 天。",
+    "highlight_zh": "组件质量与演示体验上乘；许可为自定义条款且免费版与 Pro 有商业边界，建议按需复制源码而非整库引入。"
+  },
+  "zerx-lab/FluxDown": {
+    "summary_zh": "Rust 驱动的多协议下载管理器：支持 HTTP/HTTPS、FTP、BitTorrent、eD2K、HLS 与 DASH，自适应分段与慢段救援、断点续传；提供 GPUI 桌面、Android、iOS、Web 与 CLI，浏览器扩展三层接管，内置 MCP 服务器（15 个工具）及 RSS、计划队列与 webhook。7,202★、AGPL-3.0、Rust，181 天。",
+    "highlight_zh": "功能覆盖与工程完整度超出同类开源下载器；AGPL 义务、浏览器扩展权限与 BT/流媒体的版权合规需自行评估。"
+  },
+  "ashishps1/awesome-system-design-resources": {
+    "summary_zh": "系统设计学习与面试准备的免费资源索引：从网络、API、数据库、缓存、异步通信等核心概念，到分布式系统、架构模式与取舍，再到面试答题框架与分级题目；附图解与示例实现目录。44,293★、GPL-3.0、Java 标识，1,163 天。",
+    "highlight_zh": "结构清晰、覆盖面广，适合作为学习路线图；本质是资源汇编，部分链接指向外部课程与订阅内容，作为索引使用价值高于作为教材。"
+  },
+  "sequester0/kestrel": {
+    "summary_zh": "原生 Rust 与 GPUI 的桌面客户端：用一个二进制连接 PostgreSQL、SQL Server、MongoDB、Redis、RabbitMQ、Kubernetes、MinIO 与 Jenkins；支持 SSH 隧道、系统钥匙串、只读模式与生产写入确认，可从 DataGrip、DBeaver 导入连接，可选只读 Copilot。208★、Apache-2.0、Rust，7 天。",
+    "highlight_zh": "切中工具碎片化痛点，原生性能与安全默认值值得关注；项目仅 7 天、贡献者少，建议先在非生产环境验证再考虑主力使用。"
+  },
+  "rorygallagher2024/glasshouse": {
+    "summary_zh": "面向已 root 的 LG webOS 电视的本地化工具箱：替换主屏与输入选择器、关闭广告追踪与遥测、手机或电脑当遥控器、重映射按键、Home Assistant 与 MQTT 集成、IPTV 频道合并、系统监控与屏保；直接运行在电视上，无需账号与独立服务器。3,141★、MIT、JavaScript，114 天。",
+    "highlight_zh": "功能面广、更新活跃，是 webOS 电视本地化改造的代表；需 root 电视，存在保修、DRM 与变砖风险，操作前确认机型与恢复路径。"
+  },
+  "usememos/memos": {
+    "summary_zh": "自托管的轻量笔记与个人时间线：一句话即一条 memo，也支持 Markdown 长文；按日期回溯、用标签关联，数据存在自己服务器，可选择私有、分享或公开；共享空间支持多人协作。65,390★、MIT、Go，1,848 天。",
+    "highlight_zh": "成熟稳定、部署简单，适合注重数据主权的个人与小团队；自托管需自行负责备份与升级，公开分享开关要谨慎。"
+  },
+  "dbeaver/dbeaver": {
+    "summary_zh": "支持 350+ 驱动的通用数据库客户端：SQL 与数据编辑器、schema 编辑、ER 图、执行计划、导入导出与迁移、空间数据查看，代理与 SSH 隧道、自定义驱动；近期版本加入 AI 对话与 DataDam 能力。52,861★、Apache-2.0、Java，4,089 天。",
+    "highlight_zh": "通用性与生态成熟度仍是开源客户端标杆；功能庞大学习曲线较陡，AI 与部分驱动涉及商业授权或数据外发需评估。"
+  },
+  "superplanehq/superplane": {
+    "summary_zh": "把编码代理编排成可审查流水线的自动化引擎：用 YAML 定义阶段、指令、检查与审批点，内置编码代理运行器连接源码管理、CI 与评审工具，校验失败时把证据回传给代理重试，并跟踪运行、产物、PR 与成本；支持自托管或云端。11,199★、自定义许可、Go，602 天。",
+    "highlight_zh": "把代理流水线做成可版本化配置，治理思路正确；许可为自定义条款、自托管需数据库等依赖，建议从单一仓库试点。"
+  },
+  "ccch1mneyyy/dsh-Go": {
+    "summary_zh": "把编码代理装进口袋的社区客户端：覆盖 Android、iOS、HarmonyOS、Windows、macOS、Linux 六端，可原生使用 DeepSeek Harness 并切换 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode 等；模型渠道统一 Key、支持 SSH 连远程主机，Agent Hive 把多设备代理放进同一协作房间，另有命令审批队列。86,102★、AGPL-3.0、Dart，67 天。",
+    "highlight_zh": "覆盖面与完成度在同类移动端客户端中突出；部分平台为未签名包，远程控制与命令审批涉及真实设备权限，建议先只读试用。"
+  },
+  "airbnb/lottie-ios": {
+    "summary_zh": "在 Apple 平台原生渲染 After Effects 矢量动画的库：解析 bodymovin JSON 并实时播放，支持分段、循环与进度控制，提供主线程与 Core Animation 两套渲染引擎，支持 SPM、CocoaPods 与 Carthage，与 Android、Web 版本同源。26,998★、Apache-2.0、Swift，3,737 天。",
+    "highlight_zh": "经过十年验证的 Apple 平台动效默认选择；极复杂动画需实测 CPU 与内存，部分 AE 特性无法完全还原。"
+  },
+  "Kaos599/Maglev": {
+    "summary_zh": "Android 上的下载与媒体管理合一工具：BitTorrent 客户端、下载管理器与视频下载集成，支持 YouTube、Instagram Reels、X 等站点，暂停续传、自动字幕与剧集识别、50+ 资源搜索、RSS 自动下载与无广告浏览器。2,029★、GPL-3.0、TypeScript，59 天。",
+    "highlight_zh": "功能集成度高、体验取向明确；从第三方平台下载视频可能触及条款与版权，内置资源搜索来源不一，请仅用于有权下载的内容。"
+  },
+  "longbridge/nsh": {
+    "summary_zh": "用 Rust 与 TSX 写一次、六端原生渲染的 UI 框架：同一套组件、状态与逻辑在 iOS、Android、macOS、Windows、Linux 与 Web 调用原生视图，可用 Rust 扩展组件与模块，支持运行时加载 TSX 插件、WebView 无 JS 模式与终端渲染。6,071★、仅见 LICENSE-APACHE、Rust，77 天。",
+    "highlight_zh": "原生渲染加声明式 UI 的务实折中，迭代活跃；项目仅 77 天、许可识别为自定义，商业使用前需核对许可与各端一致性。"
+  }
+}

@@ -1,0 +1,1896 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T09:41:46.504+08:00",
+  "baseline": {
+    "prevSnapshotDate": "2026-12-30",
+    "heatBasis": "snapshot"
+  },
+  "stats": {
+    "candidates": 888,
+    "unclassified": 57,
+    "selected": 21,
+    "suppressedByHistory": 178,
+    "sameDateExempt": 0,
+    "removed": 1,
+    "removedTotal": 1,
+    "offTopic": 0,
+    "watchlisted": 0,
+    "regenerated": true,
+    "categories": 7
+  },
+  "categories": [
+    {
+      "id": "ai",
+      "label": "AI / 大模型",
+      "short": "AI",
+      "emoji": "🤖",
+      "accent": "#7c5cff",
+      "desc": "大模型、RAG、推理与训练框架（模型层）",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "firecrawl/firecrawl",
+          "owner": "firecrawl",
+          "name": "firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "homepage": "https://firecrawl.dev",
+          "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+          "language": "TypeScript",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "ai-crawler",
+            "ai-scraping",
+            "ai-search",
+            "crawler",
+            "data-extraction",
+            "html-to-markdown"
+          ],
+          "stars": 226439,
+          "forks": 11804,
+          "open_issues": 1265,
+          "starGain": 515,
+          "heat": 515,
+          "heatBasis": "trending",
+          "heatPercentile": 93,
+          "ageDays": 989,
+          "created_at": "2024-04-15T21:02:29Z",
+          "pushed_at": "2026-12-31T01:36:26Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 92.4,
+          "breakdown": {
+            "heat": 93,
+            "community": 98,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 41,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "src=\"https://raw.githubusercontent.com/firecrawl/firecrawl/main/img/firecrawl logo.png\" height=\"200\"\n\nKnowledge infrastructure to make your agents smarter.\n\nFirecrawl connects your agents to the web, and to Alexandria, our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research papers and more, and gets the answer from the source. It's one key, and it works in the tools your agents already use.",
+            "features": [
+              "Firecrawl Local. One binary on your own machine. Clean Markdown, an MCP server for your agent, and the Firecrawl API on localhost.",
+              "Firecrawl Cloud. Everything Local does, at scale, with nothing to run. Cloud adds search and Alexandria.",
+              "Self-hosting. Deploy the full Firecrawl server from apps/api on your own infrastructure.",
+              "Works on the real web. Handles JavaScript-heavy pages and dynamic apps.",
+              "Fast. Built for real-time AI agents.",
+              "From the source. With Alexandria, your agent calls data providers for company filings, court records, research papers and more.",
+              "Clean Markdown or structured data. Plus screenshots and more, so your AI agents spend fewer tokens.",
+              "Search: Find information across the web"
+            ],
+            "sections": [
+              "🔥 Firecrawl",
+              "Firecrawl Cloud",
+              "Search",
+              "Scrape",
+              "Firecrawl",
+              "Features",
+              "Interact",
+              "1. Scrape the page",
+              "2. Interact with the page (use scrapeId from step 1)",
+              "Agent",
+              "Crawl",
+              "Map",
+              "Returns URLs ordered by relevance to \"pricing\"",
+              "Batch Scrape"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 21390
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "anhao/ai-pose-gallery-zh",
+          "owner": "anhao",
+          "name": "ai-pose-gallery-zh",
+          "url": "https://github.com/anhao/ai-pose-gallery-zh",
+          "homepage": "https://ai-pose-gallery.anhao.app",
+          "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+          "language": "TypeScript",
+          "topics": [
+            "ai-art",
+            "character-design",
+            "character-reference",
+            "character-sheet",
+            "chinese",
+            "cloudflare-pages",
+            "cloudflare-workers",
+            "comfyui"
+          ],
+          "stars": 13394,
+          "forks": 3393,
+          "open_issues": 29,
+          "starGain": 304,
+          "heat": 304,
+          "heatBasis": "trending",
+          "heatPercentile": 88,
+          "ageDays": 65,
+          "created_at": "2026-10-27T12:24:37Z",
+          "pushed_at": "2026-12-29T09:32:45Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 81.7,
+          "breakdown": {
+            "heat": 88,
+            "community": 81,
+            "activity": 55,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 49,
+            "backend": 35,
+            "devops": 30,
+            "ai": 100,
+            "data": 40
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "在线演示： Remote MCP 端点（零安装直连）： https://ai-pose-gallery.anhao.app/mcp （详见下方 Remote MCP 接入指南 或网页端 /mcp-guide ） 原始站点： - 姿势库（白模）： - 姿势深度图库（Depth）： - 服装库： - 人像库：\n\n原有图库作者： ギア（@giaaibusi）；二次元服装作者：たき AI（@taki auto · CharaDB）。 中文版维护： Anhao · X @anhao ai GitHub：\n\n原站是ギア（@giaaibusi）发布的三大 AI 绘画参考图库（姿势、服装、人像），元数据全部为日文，且分散在三个独立站点。本仓库（v2.0）完成了 三站合一、全量中文化、AI 角色合成工作台与 ComfyUI 原生插件升级 ：",
+            "features": [
+              "姿势库（白模）：",
+              "姿势深度图库（Depth）：",
+              "服装库：",
+              "人像库：",
+              "四大参考图库全量本地高清图（14,022 张） —— 除完整镜像姿势库（素体白模 2,878 张 + 深度图 Depth 2,878 张）、服装库（写实 2,814 张 + Shisei 历代 454 张）、人像库（2,998 张）外，新增 1,000 张纯原创角色设定卡 （2,",
+              "全量中英泰韩四语元数据 —— 角色卡设定、动作体系、姿势分类、服装款式、穿搭标签、人像分区、发长与 51 种细分发型均提供完整中文与英文/泰文/韩文显示层，同时自动组装的生图提示词始终保持纯净中文。",
+              "双模式 AI 角色合成工作台（Web Studio） —— 基于 React 19 + Tailwind CSS 4 + TypeScript 7 + shadcn/ui + TanStack Router 构建的响应式多页面应用（兼容 PC / 平板 / 手机）：",
+              "支持 自由组合（人像 + 服装 + 姿势） 与 角色卡模式（角色设定卡 + 姿势，支持可选叠加换装） 双模式一键切换，自带角色卡专属一致性提示词；"
+            ],
+            "sections": [
+              "AI 角色参考与合成工作台 · 中文版（4合1）",
+              "这是什么",
+              "核心功能",
+              "1. 四大参考图库（角色卡 / 姿势 / 服装 / 人像）",
+              "2. AI 角色合成台（ /studio ）",
+              "2.5 角色卡创作台（ /character-studio ） NEW",
+              "3. ComfyUI 原生自定义节点插件（ comfyui plugin/ ）",
+              "4. 界面语言：中文（默认）/ English / ไทย / 한국어",
+              "数据规模",
+              "Remote MCP 接入（零安装连接图库数据）",
+              "1. 主流 Agent 工具接入配置",
+              "1. 查看服务元信息与工具清单",
+              "2. 调用工具：检索国风旗袍角色卡",
+              "2. 可用工具（8 Tools）"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 21977
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "JuliusBrussee/caveman",
+          "owner": "JuliusBrussee",
+          "name": "caveman",
+          "url": "https://github.com/JuliusBrussee/caveman",
+          "homepage": "https://docs.caveman.so/caveman",
+          "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+          "language": "Go",
+          "topics": [
+            "ai",
+            "anthropic",
+            "caveman",
+            "claude",
+            "claude-code",
+            "llm",
+            "meme",
+            "prompt-engineering"
+          ],
+          "stars": 129620,
+          "forks": 7609,
+          "open_issues": 236,
+          "starGain": 197,
+          "heat": 197,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 271,
+          "created_at": "2026-04-04T10:03:00Z",
+          "pushed_at": "2026-12-29T21:35:16Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 83.3,
+          "breakdown": {
+            "heat": 80,
+            "community": 95,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 41,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "21% less than Codex per solved task on Terminal-Bench 4. Same model on both sides.\n\n21% cheaper than Codex Terminal-Bench 4, per solved task, GPT-6.1 Sol: $1.21 vs $1.52, 90 of 192 runs solved both Level with Claude Code within noise Terminal-Bench 4, Opus 5.5: 97 of 180 runs solved vs 83 of 177; $5.19 vs $6.04 per solved task, 95% interval 0.70x to 1.02x\n\nMeasured build, benchmark settings on, not the shipped app: the app ships the same harness with three benchmark-only settings turned off. Same model on both sides: GPT-6.1 Sol against Codex, Opus 5.5 against Claude Code. Our own runs, November 2026, at list prices. How we measured",
+            "features": [
+              "The skill runs on your machine and sends nothing. One exception: /caveman-compress sends the file you compress to your configured model prov",
+              "The CLI sends usage stats by default: commands run, token counts, caveman-blocks commands and usage counts, a random install ID, OS, and IP.",
+              "Auto , only once you sign in and pick it: each ask sends Caveman Cloud your latest ask (with whatever your agent attaches to it, such as CLA",
+              "Where requests go: from your machine to your provider, or to another provider you added with caveman providers add , on your own key. Only a",
+              "pxpipe ( claude-image-proxy contributors, MIT) — whose image-rendering pipeline inspired our Go port in engine/pixel/ .",
+              "Qwen Code (Google LLC & Qwen, Apache-2.0) — for the MCP server/permission matchers and tool-name normalization adapted in @caveman-ai/cli .",
+              "chromedp (Kenneth Shaw, MIT) — powering browse/ .",
+              "Spleen (Frederic Cambus, BSD-2-Clause), GNU Unifont (OFL-1.1 / GPLv2 with font-embedding exception), Geist (Vercel & basement.studio, OFL-1."
+            ],
+            "sections": [
+              "New: Caveman Code. Free.",
+              "why many token when few do trick",
+              "Install",
+              "Six rocks, one install",
+              "Proof",
+              "Say less: the caveman voice",
+              "Claude Code plugin, auto-starts every interactive session, s",
+              "Gemini CLI",
+              "Every agent on your machine at once, plus the Claude Code st",
+              "Read less: 42.9% cheaper sessions",
+              "New in 5.0: Read less reads your question",
+              "Auto: 0.46x the cost of Opus at xhigh (interim)",
+              "Blocks: code mode, script written once",
+              "Smaller rocks"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 28163
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "unslothai/unsloth",
+          "owner": "unslothai",
+          "name": "unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "homepage": "https://unsloth.ai",
+          "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "ai",
+            "chatgpt",
+            "deepseek",
+            "fine-tuning",
+            "gemma",
+            "image-generation",
+            "llama"
+          ],
+          "stars": 86026,
+          "forks": 8081,
+          "open_issues": 1163,
+          "starGain": 175,
+          "heat": 175,
+          "heatBasis": "trending",
+          "heatPercentile": 74,
+          "ageDays": 1127,
+          "created_at": "2023-11-29T16:50:09Z",
+          "pushed_at": "2026-12-31T01:42:00Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.5,
+          "breakdown": {
+            "heat": 74,
+            "community": 93,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 43,
+            "backend": 35,
+            "devops": 35,
+            "ai": 100,
+            "data": 47
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Unsloth is the first desktop app to run and train models.\n\nDownload the native Unsloth Desktop app for your operating system: Platform Link Windows (x64 and ARM64) Download macOS Download Linux / Ubuntu (deb) Download Linux / Ubuntu (ARM64) (deb) Download Linux (AppImage) Download\n\nThe Unsloth Docker image unsloth/unsloth is available on Docker. Read guide.",
+            "features": [
+              "Discord",
+              "𝕏 (Twitter)",
+              "Reddit",
+              "Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSeek-V4.1, Muse Glimmer 1.5, Q",
+              "Fast inference: Custom kernels and automatic MoE/engram offloading for ultra fast Qwen4 (400 tok/s on an RTX 5090), DeepSeek-V4.1 inference.",
+              "Agents & Tools: Use local models with Claude Code, Codex, and MCP, including tool calling and code execution.",
+              "Browser & Computer use: Have local LLMs edit your desktop, Edit files & sites, fill out forms, read PDFs",
+              "Sandboxing: Limit file access for commands your model runs."
+            ],
+            "sections": [
+              "⚡ Get started",
+              "⭐ Features",
+              "Run & Build with AI",
+              "Train & Deploy",
+              "🚀 Unsloth Start",
+              "📥 Install",
+              "Unsloth Desktop (recommended)",
+              "Unsloth Studio (web UI)",
+              "for a public Cloudflare HTTPS link: use -e UNSLOTH STUDIO SE",
+              "Unsloth Core (code-based)",
+              "📒 Free Notebooks",
+              "📥 Advanced Installation",
+              "💚 Community and Links",
+              "Citation"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 27335
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "agent",
+      "label": "SKILL / MCP / Agent",
+      "short": "智能体",
+      "emoji": "🧩",
+      "accent": "#84cc16",
+      "desc": "Agent Skills 技能包、MCP 服务器与协议、Agent 框架与编排——让大模型接入工具、数据与工作流的执行层",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "shinyobjectz/raea",
+          "owner": "shinyobjectz",
+          "name": "raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "homepage": "https://renderanything.ai",
+          "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+          "language": "TypeScript",
+          "topics": [
+            "3d",
+            "agent-skills",
+            "ai-agents",
+            "ai-video",
+            "bevy",
+            "claude-code",
+            "game-engine",
+            "gpu"
+          ],
+          "stars": 8788,
+          "forks": 644,
+          "open_issues": 17,
+          "starGain": 1489,
+          "heat": 1489,
+          "heatBasis": "trending",
+          "heatPercentile": 99,
+          "ageDays": 73,
+          "created_at": "2026-10-18T18:08:48Z",
+          "pushed_at": "2026-12-31T00:38:51Z",
+          "license": "NOASSERTION",
+          "rating": 4.5,
+          "composite": 86.7,
+          "breakdown": {
+            "heat": 99,
+            "community": 74,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 42,
+            "backend": 45,
+            "devops": 40,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Render Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea .\n\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.\n\nIt's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:",
+            "features": [
+              "Cut by the words. raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.",
+              "One cut, every version. Openings, offers, lengths and sizes share it, so one change reaches them all.",
+              "Comment on the picture. Pause, point and write. Your agent answers with what it was and what it is now.",
+              "See what works. Find what the best posts in your field have in common, and put it in the next brief.",
+              "raea page flight.tsx site builds a website that plays the scene directly in the browser.",
+              "Save the sample game as game.tsx and run raea play game.tsx to play it in a window.",
+              "raea render scene.tsx ad.mp4 --all renders every version and size in a project."
+            ],
+            "sections": [
+              "Get it",
+              "Every version, in one place",
+              "Fast where campaigns are slow",
+              "A film is code",
+              "Real light, when you want it",
+              "Use it with an agent, or in your product",
+              "Coming from 0.2",
+              "Work on it"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 7767
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "obra/superpowers",
+          "owner": "obra",
+          "name": "superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "homepage": "",
+          "description": "An agentic skills framework & software development methodology that works.",
+          "language": "Shell",
+          "topics": [
+            "ai",
+            "brainstorming",
+            "coding",
+            "obra",
+            "sdlc",
+            "skills",
+            "subagent-driven-development",
+            "superpowers"
+          ],
+          "stars": 346155,
+          "forks": 30664,
+          "open_issues": 256,
+          "starGain": 541,
+          "heat": 541,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 447,
+          "created_at": "2025-10-09T19:45:18Z",
+          "pushed_at": "2026-12-31T01:41:44Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 90.5,
+          "breakdown": {
+            "heat": 95,
+            "community": 100,
+            "activity": 73,
+            "maturity": 80
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 95,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.\n\n- How it works - Commercial Services - Getting Started - Claude Code - Antigravity - Codex App - Codex CLI - Cursor - Devin CLI - Factory Droid - Gemini CLI - GitHub Copilot CLI - Grok Build CLI - Kimi Code - OpenCode - Pi - Qwen Code - Hermes Agent - Muse - The Basic Workflow - When Something Goes Wrong - Community - What's Inside - Philosophy - Contributing - Updating - License - Visual companion telemetry\n\nIt starts from the moment you fire up your coding agent. As soon as it sees that you're building something, it doesn't just jump into trying to write code. Instead, it steps back and asks you what you're really trying to do.",
+            "features": [
+              "How it works",
+              "Commercial Services",
+              "Getting Started",
+              "Claude Code",
+              "Antigravity",
+              "Codex App",
+              "Codex CLI",
+              "Cursor"
+            ],
+            "sections": [
+              "Superpowers",
+              "Table of Contents",
+              "How it works",
+              "Commercial Services",
+              "Installation",
+              "Claude Code",
+              "Antigravity",
+              "Codex App",
+              "Codex CLI",
+              "Cursor",
+              "Devin CLI",
+              "Factory Droid",
+              "Gemini CLI",
+              "GitHub Copilot CLI"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 14874
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "paperclipai/paperclip",
+          "owner": "paperclipai",
+          "name": "paperclip",
+          "url": "https://github.com/paperclipai/paperclip",
+          "homepage": "https://paperclip.ing",
+          "description": "The open-source app everyone uses to manage agents at work",
+          "language": "TypeScript",
+          "topics": [
+            "acpx",
+            "agent-orchestration",
+            "agent-skills",
+            "agentic-ai",
+            "ai-agents",
+            "ai-engineering",
+            "ai-governance",
+            "ai-tools"
+          ],
+          "stars": 125734,
+          "forks": 20921,
+          "open_issues": 6764,
+          "starGain": 425,
+          "heat": 425,
+          "heatBasis": "snapshot",
+          "heatPercentile": 94,
+          "ageDays": 303,
+          "created_at": "2026-03-02T15:01:51Z",
+          "pushed_at": "2026-12-31T01:40:52Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 92.9,
+          "breakdown": {
+            "heat": 94,
+            "community": 97,
+            "activity": 80,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 35,
+            "backend": 45,
+            "devops": 49,
+            "ai": 100,
+            "data": 25
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Quickstart &middot; Docs &middot; GitHub &middot; Discord &middot; Twitter &middot; Website\n\nIf OpenClaw is an employee , Paperclip is the company .\n\nPaperclip is a Node.js server and React UI that orchestrates a team of AI agents to run a business. Bring your own agents, assign goals, and track work and costs from one dashboard. Choose models and harnesses per agent while keeping your team's tasks, skills, permissions, and history in one place.",
+            "features": [
+              "✅ You want to build autonomous AI organizations",
+              "✅ You coordinate many different agents (OpenClaw, Codex, Claude, Cursor) toward a common goal",
+              "✅ You have 20 simultaneous Claude Code terminals open and lose track of what everyone is doing",
+              "✅ You want agents running autonomously 24/7 , but still want to audit work and chime in when needed",
+              "✅ You want to monitor costs and enforce budgets",
+              "✅ You want a process for managing agents that feels like using a task manager",
+              "✅ You want to manage your autonomous businesses from your phone",
+              "✅ Plugin system (e.g. add a knowledge base, custom tracing, queues, etc)"
+            ],
+            "sections": [
+              "Paperclip is the app people use to manage AI agents for work",
+              "Paperclip is right for you if",
+              "The four pillars",
+              "Features",
+              "Problems Paperclip solves",
+              "Why Paperclip is special",
+              "What's Under the Hood",
+              "The Systems",
+              "What Paperclip is not",
+              "Quickstart",
+              "Just ask your agent to install Paperclip",
+              "Or install it yourself",
+              "or:",
+              "FAQ"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 35666
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "bytedance/deer-flow",
+          "owner": "bytedance",
+          "name": "deer-flow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "homepage": "https://deerflow.tech",
+          "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+          "language": "Python",
+          "topics": [
+            "agent",
+            "agentic",
+            "agentic-framework",
+            "agentic-workflow",
+            "ai",
+            "ai-agents",
+            "deep-research",
+            "harness"
+          ],
+          "stars": 87849,
+          "forks": 12584,
+          "open_issues": 938,
+          "starGain": 329,
+          "heat": 329,
+          "heatBasis": "trending",
+          "heatPercentile": 90,
+          "ageDays": 603,
+          "created_at": "2025-05-07T02:50:19Z",
+          "pushed_at": "2026-12-31T00:02:57Z",
+          "license": "MIT",
+          "rating": 4.5,
+          "composite": 89.8,
+          "breakdown": {
+            "heat": 90,
+            "community": 94,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 45,
+            "devops": 47,
+            "ai": 100,
+            "data": 30
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "DeerFlow ( D eep E xploration and E fficient R esearch Flow ) is an open-source super agent harness that orchestrates sub-agents , memory , and sandboxes to do almost anything — powered by extensible skills .\n\nhttps://github.com/user-attachments/assets/a8bcadc4-e040-4cf2-8fda-dd768b999c18\n\nLearn more and see real demos on our official website . The landing-page case studies open as allowlisted, read-only showcases without requiring a sign-in.",
+            "features": [
+              "LLM Space - Meet our secret weapon behind DeerFlow — one desktop tool to prototype agent ideas, inspect each harness step, replay failures, ",
+              "One key for LLMs, Seedream images/slides & Seedance 2.5 video",
+              "BytePlus Agent Plan",
+              "中国大陆地区请点击这里",
+              "All configuration options, providers and manual setup: Configuration",
+              "Docker details, sizing, upgrades, startup modes and production deployment: Running the Application",
+              "Upgrading a custom Redis checkpoint cache prefix: Redis checkpoint history cache upgrade",
+              "Running on a server or exposing it beyond localhost: read the Security Notice first"
+            ],
+            "sections": [
+              "Official Website",
+              "Sister Projects",
+              "BytePlus Agent Plan",
+              "InfoQuest",
+              "One-Line Agent Setup",
+              "Quick Start",
+              "Docker",
+              "Local development",
+              "From Deep Research to Super Agent Harness",
+              "Guides",
+              "Recommended Models",
+              "More Documentation",
+              "⚠️ Security Notice",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 12623
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端 / Web",
+      "short": "前端",
+      "emoji": "🎨",
+      "accent": "#0ea5e9",
+      "desc": "框架、构建工具、UI 组件与浏览器端运行时",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "heydamir/unslop",
+          "owner": "heydamir",
+          "name": "unslop",
+          "url": "https://github.com/heydamir/unslop",
+          "homepage": "",
+          "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+          "language": "JavaScript",
+          "topics": [],
+          "stars": 35631,
+          "forks": 2406,
+          "open_issues": 15,
+          "starGain": 403,
+          "heat": 403,
+          "heatBasis": "trending",
+          "heatPercentile": 100,
+          "ageDays": 62,
+          "created_at": "2026-10-29T15:41:21Z",
+          "pushed_at": "2026-12-26T17:09:55Z",
+          "license": "CC-BY-4.0",
+          "rating": 4,
+          "composite": 80.5,
+          "breakdown": {
+            "heat": 100,
+            "community": 85,
+            "activity": 35,
+            "maturity": 65
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Created by Damir Sokolovsky (@heydamir), who started the Unslopping series on X. More of his work lives at heydamir.design.\n\nunslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own character. It finds the slop first, the purple gradients, glows, emoji labels, shouty copy and uneven spacing, then sets a direction from your product and fixes the screen pass by pass like a designer doing a redline review. It works in whatever your screen is built with, like Next.js, React, Vue, Svelte, Tailwind or plain HTML and CSS, on dashboards, apps and landing pages, and even on a live site when all you have is a link.\n\nFor Claude Code, install it as a plugin. Run this in a terminal to get it in every project:",
+            "features": [
+              "Audit. Lists every sign of slop with where it lives.",
+              "Direction. Character, world, the one or two moments that carry the color, and a signature detail, all taken from your product.",
+              "Passes. Spacing, color, icons, copy, type, layout, details, visuals and motion, in that order.",
+              "Visuals. Shows your product instead of a glossy blob. When a hero needs a scene or an object, it can generate one through an image service l",
+              "Story video. A square video under 10 seconds of your screen unslopping itself, ready to post. It needs Playwright and ffmpeg."
+            ],
+            "sections": [
+              "unslop",
+              "Install",
+              "Use",
+              "What it does",
+              "Hire the unslopper",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 4949
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "DavidHDev/react-bits",
+          "owner": "DavidHDev",
+          "name": "react-bits",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "homepage": "https://reactbits.dev",
+          "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+          "language": "JavaScript",
+          "topics": [
+            "3d",
+            "animations",
+            "component-library",
+            "components",
+            "components-library",
+            "components-react",
+            "css-animations",
+            "javascript"
+          ],
+          "stars": 55598,
+          "forks": 2873,
+          "open_issues": 8,
+          "starGain": 151,
+          "heat": 151,
+          "heatBasis": "trending",
+          "heatPercentile": 92,
+          "ageDays": 877,
+          "created_at": "2024-08-06T06:54:54Z",
+          "pushed_at": "2026-12-29T13:15:50Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 84.8,
+          "breakdown": {
+            "heat": 92,
+            "community": 88,
+            "activity": 52,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 100,
+            "backend": 15,
+            "devops": 10,
+            "ai": 25,
+            "data": 15
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Animated React components for websites people remember. 220+ free animated components and backgrounds for React. Tune them yourself, or hand them to your agent. Documentation · Installation · MCP · Tools · Pro\n\nEvery component has a live demo with controls, and comes in four flavors: JavaScript or TypeScript, styled with CSS or Tailwind.\n\nThe UI Library for Humans and AI Agents. React Bits stays free. Pro adds animated React components, marketing blocks, app UI and full templates for Next.js and Astro. Its MCP server lets your coding agent find, preview and install components. The Agent Kit includes design skills, page prompts and recipes.",
+            "features": [
+              "Background Studio : browse every animated background, start from a preset and tune it live. Export the code, a high-resolution image or a lo",
+              "Center Stage : turn a screenshot or screen recording into a polished product shot on lifelike phones, laptops and browsers, with 3D tilt, de",
+              "Shape Magic : design a logo mark from shapes, patterns, text or your own SVG, then give it a 3D material like chrome, glass or neon. Export ",
+              "Texture Lab : run photos, videos or your camera through 160 one-click styles and 75+ stackable effects, from ASCII and halftone to glass and",
+              "Sound Lab : audition 200 interface and video sounds, tune them and add effects like reverb, echo and filter, then install one with a single "
+            ],
+            "sections": [
+              "What's inside",
+              "React Bits Pro",
+              "Installation",
+              "Use it with your agent",
+              "Creative tools",
+              "Sponsors",
+              "Community",
+              "Credit",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 12168
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "label": "后端 / 云原生",
+      "short": "后端",
+      "emoji": "⚙️",
+      "accent": "#10b981",
+      "desc": "服务端框架、网关、容器编排与 DevOps 工具链",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "zerx-lab/FluxDown",
+          "owner": "zerx-lab",
+          "name": "FluxDown",
+          "url": "https://github.com/zerx-lab/FluxDown",
+          "homepage": "https://fluxdown.com",
+          "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
+          "language": "Rust",
+          "topics": [],
+          "stars": 7202,
+          "forks": 388,
+          "open_issues": 210,
+          "starGain": 119,
+          "heat": 119,
+          "heatBasis": "trending",
+          "heatPercentile": 96,
+          "ageDays": 181,
+          "created_at": "2026-07-03T01:00:17Z",
+          "pushed_at": "2026-12-31T01:14:37Z",
+          "license": "AGPL-3.0",
+          "rating": 4,
+          "composite": 84.4,
+          "breakdown": {
+            "heat": 96,
+            "community": 72,
+            "activity": 73,
+            "maturity": 85
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A blazing fast, multi-protocol download manager — the free & open-source IDM alternative.\n\n- Dynamic download acceleration — Rust + Tokio engine with adaptive segmentation and slow-segment rescue - Multi-protocol — HTTP/HTTPS, FTP, BitTorrent, eD2K, HLS & DASH streaming - One engine, multiple clients — native GPUI desktop, Kotlin Android and SwiftUI iOS apps, React Web UI and CLI - Browser integration — Chrome / Edge / Firefox extension with a 3-layer interception engine, plus a userscript - AI-agent ready — built-in MCP (Model Context Protocol) server: let Claude, Cursor & other AI clients manage your downloads - Automation & remote management — RSS subscriptions, scheduled queues, webhooks, plugins and optional FluxCloud device collaboration - Local-first — free and open source, no ads, no account required for local downloads; resumable state stored locally by default\n\nIn Desktop or Web, group downloads by Series title to fold individual episodes together without moving files. Names like Show.S01E100 and 剧名第05话 are recognised. A trailing - 05 also works for extensionless names, videos, common subtitle files and .nfo files. Release suffixes like v2 , END and [1080p] are supported. Subtitles can include language tags, flags and the video extension, as in Show - 05.mkv.pt BR.forced.srt . Existing task groups and torrent bundles keep their own structure.",
+            "features": [
+              "Dynamic download acceleration — Rust + Tokio engine with adaptive segmentation and slow-segment rescue",
+              "Multi-protocol — HTTP/HTTPS, FTP, BitTorrent, eD2K, HLS & DASH streaming",
+              "One engine, multiple clients — native GPUI desktop, Kotlin Android and SwiftUI iOS apps, React Web UI and CLI",
+              "Browser integration — Chrome / Edge / Firefox extension with a 3-layer interception engine, plus a userscript",
+              "AI-agent ready — built-in MCP (Model Context Protocol) server: let Claude, Cursor & other AI clients manage your downloads",
+              "Automation & remote management — RSS subscriptions, scheduled queues, webhooks, plugins and optional FluxCloud device collaboration",
+              "Local-first — free and open source, no ads, no account required for local downloads; resumable state stored locally by default",
+              "Server mode listens on [::]:17800 (IPv4 + IPv6, falling back to 0.0.0.0 without IPv6) by default; override it with FLUXDOWN BIND ."
+            ],
+            "sections": [
+              "FluxDown",
+              "Downloads, Supercharged.",
+              "Highlights",
+              "Features",
+              "FluxDown vs. IDM",
+              "Installation",
+              "Browser Extension",
+              "NAS / Server",
+              "CLI & HTTP APIs",
+              "Standalone mode: embed the engine instead of connecting to a",
+              "MCP Server (Model Context Protocol)",
+              "Tools (15)",
+              "Client configuration",
+              "Architecture"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 25200
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "ashishps1/awesome-system-design-resources",
+          "owner": "ashishps1",
+          "name": "awesome-system-design-resources",
+          "url": "https://github.com/ashishps1/awesome-system-design-resources",
+          "homepage": "https://algomaster.io/learn/system-design",
+          "description": "Learn System Design concepts and prepare for interviews using free resources.",
+          "language": "Java",
+          "topics": [
+            "awesome",
+            "backend",
+            "computer-science",
+            "distributed-systems",
+            "high-level-design",
+            "hld",
+            "interview",
+            "interview-questions"
+          ],
+          "stars": 44293,
+          "forks": 9051,
+          "open_issues": 29,
+          "starGain": 117,
+          "heat": 117,
+          "heatBasis": "trending",
+          "heatPercentile": 95,
+          "ageDays": 1163,
+          "created_at": "2023-10-25T01:50:42Z",
+          "pushed_at": "2026-12-05T13:09:00Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 79.2,
+          "breakdown": {
+            "heat": 95,
+            "community": 90,
+            "activity": 11,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 85,
+            "ai": 30,
+            "data": 59
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "This repository contains free resources to learn System Design concepts and prepare for interviews.\n\n👉 Subscribe to my AlgoMaster Newsletter and get a FREE System Design Interview Handbook in your inbox.\n\n✅ If you are new to System Design, start here: System Design was HARD until I Learned these 30 Concepts",
+            "features": [
+              "Scalability",
+              "Availability",
+              "Reliability",
+              "SPOF",
+              "Latency vs Throughput vs Bandwidth",
+              "Consistent Hashing",
+              "CAP Theorem",
+              "Failover"
+            ],
+            "sections": [
+              "Awesome System Design Resources",
+              "⚙️ Core Concepts",
+              "🌐 Networking Fundamentals",
+              "🔌 API Fundamentals",
+              "🗄️ Database Fundamentals",
+              "⚡ Caching Fundamentals",
+              "🔄 Asynchronous Communication",
+              "🧩 Distributed System and Microservices",
+              "🖇️ Architectural Patterns",
+              "⚖️ System Design Tradeoffs",
+              "✅ How to Answer a System Design Interview Problem",
+              "💻 System Design Interview Problems",
+              "Easy",
+              "Medium"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 13590
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "sequester0/kestrel",
+          "owner": "sequester0",
+          "name": "kestrel",
+          "url": "https://github.com/sequester0/kestrel",
+          "homepage": "https://usekestrel.dev",
+          "description": "Native Rust + GPUI desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins.",
+          "language": "Rust",
+          "topics": [
+            "database-client",
+            "gpui",
+            "kubernetes",
+            "minio",
+            "mongodb",
+            "mssql",
+            "postgresql",
+            "rabbitmq"
+          ],
+          "stars": 208,
+          "forks": 31,
+          "open_issues": 5,
+          "starGain": 111,
+          "heat": 111,
+          "heatBasis": "snapshot",
+          "heatPercentile": 93,
+          "ageDays": 7,
+          "created_at": "2026-12-23T14:39:20Z",
+          "pushed_at": "2026-12-31T00:15:08Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 78.1,
+          "breakdown": {
+            "heat": 93,
+            "community": 43,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 25,
+            "backend": 100,
+            "devops": 100,
+            "ai": 35,
+            "data": 70
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Kestrel Databases, queues, and clusters in one native Rust + GPUI desktop app. Live Browser Demo · Download (Windows · macOS · Linux) · Build from Source\n\nKestrel compiles to a single native binary with GPU-accelerated rendering ( gpui ), with no Electron, Chromium, or JVM runtime.\n\n- GPU-accelerated Islands UI ( gpui ) with 5 built-in themes (Kestrel Dark, Kestrel Midnight, Kestrel Light, Tokyo Night, Catppuccin Mocha) and custom user themes ( themes/ .json ). - Safety by default: OS keyring secret storage, hard Read-Only mode, and Production write confirmation guardrails. - In-app updates: Official release builds check GitHub for new releases automatically and can download, verify with SHA-256, and install updates from the version menu (with an opt-out toggle). - Local migration: import connections from DataGrip ( dataSources.xml / clipboard) and DBeaver ( .dbp / local workspace) without sending credentials over the network. - Optional Kestrel Copilot: read-only, metadata-only by default ( never send row values: true ) cross-datasource AI assistant with automatic secret and PII redaction plus Production approval gates. - Pure rustls + ring TLS stack: zero OpenSSL or aws-lc-rs dependencies, verified in CI by scripts/check-tls-deps.sh .",
+            "features": [
+              "GPU-accelerated Islands UI ( gpui ) with 5 built-in themes (Kestrel Dark, Kestrel Midnight, Kestrel Light, Tokyo Night, Catppuccin Mocha) an",
+              "Safety by default: OS keyring secret storage, hard Read-Only mode, and Production write confirmation guardrails.",
+              "In-app updates: Official release builds check GitHub for new releases automatically and can download, verify with SHA-256, and install updat",
+              "Local migration: import connections from DataGrip ( dataSources.xml / clipboard) and DBeaver ( .dbp / local workspace) without sending crede",
+              "Optional Kestrel Copilot: read-only, metadata-only by default ( never send row values: true ) cross-datasource AI assistant with automatic s",
+              "Pure rustls + ring TLS stack: zero OpenSSL or aws-lc-rs dependencies, verified in CI by scripts/check-tls-deps.sh .",
+              "Authenticate to the bastion with a password stored in the OS keyring, an OpenSSH private key (with an optional stored passphrase), or a runn",
+              "Host keys are verified on first use (TOFU). Unknown keys show their algorithm and SHA-256 fingerprint for confirmation, and trusted keys are"
+            ],
+            "sections": [
+              "Supported Services",
+              "Native Performance",
+              "Highlights",
+              "SSH Tunnels",
+              "Download & Demo Mode",
+              "Building from Source",
+              "Acknowledgments",
+              "Contributing & License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 7521
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "rorygallagher2024/glasshouse",
+          "owner": "rorygallagher2024",
+          "name": "glasshouse",
+          "url": "https://github.com/rorygallagher2024/glasshouse",
+          "homepage": "https://rorygallagher2024.github.io/glasshouse/",
+          "description": "Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.",
+          "language": "JavaScript",
+          "topics": [
+            "adblock",
+            "adblocker",
+            "home-assistant",
+            "lgtv",
+            "mqtt",
+            "smart-tv",
+            "webos"
+          ],
+          "stars": 3141,
+          "forks": 258,
+          "open_issues": 175,
+          "starGain": 79,
+          "heat": 79,
+          "heatBasis": "trending",
+          "heatPercentile": 88,
+          "ageDays": 114,
+          "created_at": "2026-09-07T20:36:30Z",
+          "pushed_at": "2026-12-30T21:32:22Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 80.6,
+          "breakdown": {
+            "heat": 88,
+            "community": 65,
+            "activity": 71,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 30,
+            "backend": 100,
+            "devops": 100,
+            "ai": 30,
+            "data": 50
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Own the glass. Local control, customisation, privacy and smart home integration for rooted LG webOS TVs.\n\nKeep the parts of webOS you like. Replace the Home screen, input picker, quick settings or programme guide. Remove adverts, limit tracking and choose what runs in the background.\n\nGlasshouse runs directly on the TV. Use the web dashboard on a phone or computer, open the TV app, connect Home Assistant, or just pick up the remote. There’s no Glasshouse account, subscription or separate server to run.",
+            "features": [
+              "webOS : 2.2 through 11 (LG's webOS 26) confirmed. Compare LG’s version numbers and year names.",
+              "Panels : OLED and LCD. Panel readings and burn-in protections depend on the model. OLED Care is hidden on LCD TVs.",
+              "Access : A rooted TV with the Homebrew Channel and SSH or telnet for installation. Local controls work without internet access.",
+              "Tested hardware : more than 140 TV models, from 2015 to 2026. Find yours",
+              "Root the TV and install the Homebrew Channel.",
+              "Recommended: Reserve the TV's IP address in your router so the dashboard stays at the same address.",
+              "Clone this repository on a computer on the same network as the TV.",
+              "Run ./deploy.sh from the server/ directory."
+            ],
+            "sections": [
+              "Glasshouse",
+              "Compatibility at a glance",
+              "Quick start",
+              "Make your TV feel faster",
+              "What it's for",
+              "Screenshots",
+              "Android app",
+              "Documentation",
+              "Security",
+              "Support the project",
+              "Disclaimer",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 18495
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "label": "数据 / 数据库",
+      "short": "数据",
+      "emoji": "🗄️",
+      "accent": "#f59e0b",
+      "desc": "数据库、数据处理引擎、分析与 BI",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "usememos/memos",
+          "owner": "usememos",
+          "name": "memos",
+          "url": "https://github.com/usememos/memos",
+          "homepage": "https://usememos.com",
+          "description": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.",
+          "language": "Go",
+          "topics": [
+            "docker",
+            "foss",
+            "go",
+            "markdown",
+            "memo",
+            "microblog",
+            "note-taking",
+            "notes"
+          ],
+          "stars": 65390,
+          "forks": 5152,
+          "open_issues": 98,
+          "starGain": 25,
+          "heat": 25,
+          "heatBasis": "trending",
+          "heatPercentile": 81,
+          "ageDays": 1848,
+          "created_at": "2021-12-08T15:30:18Z",
+          "pushed_at": "2026-12-30T01:51:16Z",
+          "license": "MIT",
+          "rating": 4,
+          "composite": 82.4,
+          "breakdown": {
+            "heat": 81,
+            "community": 90,
+            "activity": 64,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 18,
+            "backend": 71,
+            "devops": 49,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share.\n\nMemos is an open-source, self-hosted note-taking app for your everyday thoughts.\n\n- Everyday writing. A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown to give your words more structure. - A personal timeline. Each memo stays with the day you wrote it, bringing your thoughts together in a timeline you can look back through. Tags connect related thoughts across those days, making it easy to pick up a topic again or find something you remember writing. - Your own data. Your record lives on your own server, and your data stays yours. - Sharing you control. You choose what stays private, what to share with family and friends, and what to publish on the web. In shared spaces, you can write alongside others while each person keeps their own memos.",
+            "features": [
+              "Everyday writing. A single sentence can be a whole memo, or you can take your time with a longer entry, using Markdown to give your words mo",
+              "A personal timeline. Each memo stays with the day you wrote it, bringing your thoughts together in a timeline you can look back through. Tag",
+              "Your own data. Your record lives on your own server, and your data stays yours.",
+              "Sharing you control. You choose what stays private, what to share with family and friends, and what to publish on the web. In shared spaces,",
+              "Web Clipper for Chrome and Firefox saves pages, selections, and images to your memos as Markdown with a link to the source.",
+              "Memogram is a Telegram bot that saves your messages and images to Memos.",
+              "The API and MCP server connect Memos to your own scripts and AI tools."
+            ],
+            "sections": [
+              "Simple note-taking for your everyday thoughts.",
+              "About Memos",
+              "Quick start",
+              "Upgrading",
+              "Around Memos",
+              "Sponsors",
+              "Help and contributing",
+              "Star History",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 6416
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "dbeaver/dbeaver",
+          "owner": "dbeaver",
+          "name": "dbeaver",
+          "url": "https://github.com/dbeaver/dbeaver",
+          "homepage": "https://dbeaver.io",
+          "description": "Free universal database tool and SQL client",
+          "language": "Java",
+          "topics": [
+            "ai",
+            "database",
+            "databricks",
+            "db2",
+            "dbeaver",
+            "erd",
+            "gui",
+            "java"
+          ],
+          "stars": 52861,
+          "forks": 4531,
+          "open_issues": 3244,
+          "starGain": 15,
+          "heat": 15,
+          "heatBasis": "trending",
+          "heatPercentile": 77,
+          "ageDays": 4089,
+          "created_at": "2015-10-21T08:26:28Z",
+          "pushed_at": "2026-12-30T15:19:17Z",
+          "license": "Apache-2.0",
+          "rating": 4,
+          "composite": 82.8,
+          "breakdown": {
+            "heat": 77,
+            "community": 89,
+            "activity": 77,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 15,
+            "backend": 84,
+            "devops": 35,
+            "ai": 40,
+            "data": 100
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Free multi-platform database tool for developers, SQL programmers, database administrators and analysts.\n\nHas a lot of features including schema editor, SQL editor, data editor, AI chat, ER diagrams, data export/import/migration, SQL execution plans, database administration tools, database dashboards, Spatial data viewer, proxy and SSH tunnelling, custom database drivers editor, etc. Out of the box supports 350+ database drivers . Supports any database which has JDBC or ODBC driver (basically - almost all existing databases). Integrates AI tools for work with data, SQL and database structure\n\nYou can download prebuilt binaries from official website or directly from GitHub releases . You can also download Early Access version. We publish daily.",
+            "features": [
+              "Has a lot of features including schema editor, SQL editor, data editor, AI chat, ER diagrams, data export/import/migration, SQL execution pl",
+              "Out of the box supports 350+ database drivers .",
+              "Supports any database which has JDBC or ODBC driver (basically - almost all existing databases).",
+              "Integrates AI tools for work with data, SQL and database structure",
+              "Full product documentation",
+              "WIKI",
+              "Issue tracker",
+              "DBeaver is written mostly on Java. However, it also uses a set of native OS-specific components for desktop UI, high performance database dr"
+            ],
+            "sections": [
+              "DBeaver",
+              "Download",
+              "Running",
+              "Documentation",
+              "Architecture",
+              "Supported databases",
+              "Community version",
+              "CData commercial drivers",
+              "PRO versions",
+              "AI integration",
+              "DataDam",
+              "Feedback",
+              "Contribution: help the Beaver!",
+              "Our other open-source products:"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 10903
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "开发工具 / 效率",
+      "short": "工具",
+      "emoji": "🛠️",
+      "accent": "#ef4444",
+      "desc": "编辑器、CLI、终端、协作与工程效率",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "superplanehq/superplane",
+          "owner": "superplanehq",
+          "name": "superplane",
+          "url": "https://github.com/superplanehq/superplane",
+          "homepage": "https://superplane.com",
+          "description": "Open source workflow engine for building your software factory.",
+          "language": "Go",
+          "topics": [
+            "agent-orchestration",
+            "agentic-workflows",
+            "ai-agents",
+            "ai-coding",
+            "ai-software-engineering",
+            "developer-tools",
+            "go",
+            "react"
+          ],
+          "stars": 11199,
+          "forks": 795,
+          "open_issues": 472,
+          "starGain": 167,
+          "heat": 167,
+          "heatBasis": "trending",
+          "heatPercentile": 84,
+          "ageDays": 602,
+          "created_at": "2025-05-07T17:48:39Z",
+          "pushed_at": "2026-12-30T23:22:42Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 82.3,
+          "breakdown": {
+            "heat": 84,
+            "community": 76,
+            "activity": 75,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 67,
+            "backend": 47,
+            "devops": 83,
+            "ai": 40,
+            "data": 35
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Try SuperPlane · Website · Docs · Self-host · Discord\n\nSuperPlane is an open source automation engine with built-in runners for coding agents. Define how agents plan, build and verify changes and build your own software factory.\n\nConnect your coding agents, source control, CI and review tools into a repeatable workflow. Your team chooses the work, defines the checks and decides what ships.",
+            "features": [
+              "Define your workflow. Choose the stages, instructions, checks and approval points for each kind of task.",
+              "Connect your tools. Coordinate coding agents, source control, CI and review systems without replacing your engineering stack.",
+              "Keep execution visible. Follow each task’s automation runs, artifacts, pull requests and costs.",
+              "Choose your environment. Bring your own models and run SuperPlane in your cloud or ours.",
+              "Sign up and create a workspace.",
+              "Connect a GitHub repository and configure issue intake.",
+              "Choose a focused bug fix, test fix or documentation update.",
+              "Start the task and follow it through implementation and verification."
+            ],
+            "sections": [
+              "Build your software factory",
+              "Your process around your agents",
+              "How it works",
+              "Start with a task your team can verify",
+              "Run agents through your stages and checks",
+              "Bring the result to human review",
+              "Getting started",
+              "SuperPlane Cloud",
+              "Self-host",
+              "Contributing",
+              "Community and license"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 5821
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "mobile",
+      "label": "移动 / 桌面 / 跨端",
+      "short": "跨端",
+      "emoji": "📱",
+      "accent": "#ec4899",
+      "desc": "iOS/Android、桌面端、跨平台框架与客户端工程",
+      "items": [
+        {
+          "rank": 1,
+          "full_name": "ccch1mneyyy/dsh-Go",
+          "owner": "ccch1mneyyy",
+          "name": "dsh-Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "homepage": "go.chimneys.ai",
+          "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "language": "Dart",
+          "topics": [
+            "ai-agent",
+            "android",
+            "android-app",
+            "coding-agent",
+            "deepseek",
+            "deepseek-harness",
+            "dsh",
+            "dsh-plugin"
+          ],
+          "stars": 86102,
+          "forks": 3556,
+          "open_issues": 2281,
+          "starGain": 1284,
+          "heat": 1284,
+          "heatBasis": "snapshot",
+          "heatPercentile": 100,
+          "ageDays": 67,
+          "created_at": "2026-10-25T08:09:52Z",
+          "pushed_at": "2026-12-30T18:43:01Z",
+          "license": "AGPL-3.0",
+          "rating": 4.5,
+          "composite": 93.7,
+          "breakdown": {
+            "heat": 100,
+            "community": 91,
+            "activity": 78,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ).\n\nAndroid arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz.\n\nChat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed.",
+            "features": [
+              "Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optiona",
+              "Native chat: Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards a",
+              "Plugins and MCP: Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with",
+              "Phone control: Optional on-device automation (Android Accessibility / Shizuku, iOS CoreDevice / XCTest, HarmonyOS system actions). Sensitive",
+              "Sharing, Tavern, and 6 languages: Share cards, end-to-end encrypted web replays, a SillyTavern-compatible Tavern , and native UI in English,",
+              "Android (8.0+): Get the arm64 APK from GitHub Releases or go.chimneys.ai (supports in-app updates). The APK requires Android with arm64-v8a ",
+              "If the installer reports PackageInfo is null , check for Android 8.0 or later and arm64-v8a support. Compare the file size with the release ",
+              "iOS (15.0+): Download -ios-unsigned.ipa from Releases and self-sign, or build from source via app/ios/README.md."
+            ],
+            "sections": [
+              "What else is inside",
+              "Install",
+              "Privacy and risks",
+              "Community and contributing",
+              "License and credits"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16957
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 2,
+          "full_name": "airbnb/lottie-ios",
+          "owner": "airbnb",
+          "name": "lottie-ios",
+          "url": "https://github.com/airbnb/lottie-ios",
+          "homepage": "https://lottie.airbnb.tech",
+          "description": "An iOS library to natively render After Effects vector animations",
+          "language": "Swift",
+          "topics": [
+            "animation",
+            "bodymovin",
+            "custom-transitions",
+            "ios",
+            "ios-animation",
+            "ios-transition",
+            "keyframes",
+            "swift"
+          ],
+          "stars": 26998,
+          "forks": 3858,
+          "open_issues": 46,
+          "starGain": null,
+          "heat": 292.7,
+          "heatBasis": "velocity",
+          "heatPercentile": 95,
+          "ageDays": 3737,
+          "created_at": "2016-10-06T22:38:38Z",
+          "pushed_at": "2026-12-30T16:46:57Z",
+          "license": "Apache-2.0",
+          "rating": 4.5,
+          "composite": 87.7,
+          "breakdown": {
+            "heat": 95,
+            "community": 85,
+            "activity": 65,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 50,
+            "backend": 15,
+            "devops": 10,
+            "ai": 15,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "View documentation, FAQ, help, examples, and more at airbnb.io/lottie\n\nLottie is a cross-platform library for iOS, macOS, tvOS, visionOS, Android, and Web that natively renders vector-based animations and art in realtime with minimal code.\n\nLottie loads and renders animations and vectors exported in the bodymovin JSON format. Bodymovin JSON can be created and exported from After Effects with bodymovin, Sketch with Lottie Sketch Export, and from Haiku.",
+            "features": [
+              "In Xcode, select “File” → “Add Packages...”",
+              "Enter https://github.com/airbnb/lottie-spm.git",
+              "the Lottie framework (for iOS, macOS, and tvOS)",
+              "unit tests and snapshot tests (for iOS, must be run on an iPhone 8 simulator)",
+              "an Example iOS app that lets you browse and test over 100 sample animations included in the repo",
+              "To add a new sample animation to the snapshot testing suite, you can add the .json file to Tests/Samples . Re-run the snapshot tests to gene",
+              "To update existing snapshots after making changes, you can set isRecording = true in SnapshotTests.swift setUp() method and then re-run the "
+            ],
+            "sections": [
+              "Lottie for iOS",
+              "Installing Lottie",
+              "Github Repo",
+              "Swift Package Manager",
+              "CocoaPods",
+              "Carthage",
+              "Swift Version Support",
+              "Privacy",
+              "Security",
+              "Contributing"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 8219
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 3,
+          "full_name": "Kaos599/Maglev",
+          "owner": "Kaos599",
+          "name": "Maglev",
+          "url": "https://github.com/Kaos599/Maglev",
+          "homepage": "https://harshdayal.dev/maglev",
+          "description": "Download anything on Android: fastest and free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud",
+          "language": "TypeScript",
+          "topics": [
+            "1dm-alternative",
+            "adblock",
+            "android",
+            "bittorrent",
+            "bittorrent-client",
+            "download-manager",
+            "idm-alternative",
+            "instagram-reels-downloader"
+          ],
+          "stars": 2029,
+          "forks": 113,
+          "open_issues": 48,
+          "starGain": null,
+          "heat": 214.5,
+          "heatBasis": "velocity",
+          "heatPercentile": 90,
+          "ageDays": 59,
+          "created_at": "2026-11-01T13:56:24Z",
+          "pushed_at": "2026-12-30T21:02:59Z",
+          "license": "GPL-3.0",
+          "rating": 4,
+          "composite": 79.6,
+          "breakdown": {
+            "heat": 90,
+            "community": 60,
+            "activity": 66,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 70,
+            "backend": 15,
+            "devops": 10,
+            "ai": 18,
+            "data": 10
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Download &middot; Screenshots &middot; Features &middot; Compare &middot; Sponsor &middot; FAQ &middot; Build\n\nDownload YouTube, Instagram, and X videos, web files, magnets, and torrents on Android at blazingly fast speeds.\n\nNeeds Android 7.0 or later. Not sure which one? Take the first. You can also see all releases or let harshdayal.dev/maglev pick for your phone.",
+            "features": [
+              "Share or paste a link from YouTube, Instagram, X, TikTok and many more sites.",
+              "Pick a quality, or save the sound only as MP3, M4A or Opus.",
+              "Save the photos of a post from Instagram, X, Bluesky, Pinterest, Tumblr or Flickr.",
+              "Maglev shows up under Open with for any web link.",
+              "Open magnet links and torrent files, and pick only the files you want.",
+              "Watch a video while it is still downloading.",
+              "Search many public torrent sites from one box.",
+              "Follow RSS feeds and get new episodes on their own."
+            ],
+            "sections": [
+              "Screenshots",
+              "Download",
+              "Features",
+              "Comparison",
+              "Sponsor",
+              "FAQ",
+              "Building from source",
+              "Community",
+              "Contributing",
+              "Disclaimer",
+              "Contributors",
+              "Credits",
+              "Licence",
+              "Star History"
+            ],
+            "hasInstall": false,
+            "hasDemo": true,
+            "length": 16572
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        },
+        {
+          "rank": 4,
+          "full_name": "longbridge/nsh",
+          "owner": "longbridge",
+          "name": "nsh",
+          "url": "https://github.com/longbridge/nsh",
+          "homepage": "https://nsh.dev",
+          "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+          "language": "Rust",
+          "topics": [
+            "cross-platform",
+            "gui",
+            "native",
+            "nsh"
+          ],
+          "stars": 6071,
+          "forks": 535,
+          "open_issues": 254,
+          "starGain": 131,
+          "heat": 131,
+          "heatBasis": "trending",
+          "heatPercentile": 80,
+          "ageDays": 77,
+          "created_at": "2026-10-14T14:59:36Z",
+          "pushed_at": "2026-12-31T01:40:51Z",
+          "license": "NOASSERTION",
+          "rating": 4,
+          "composite": 79,
+          "breakdown": {
+            "heat": 80,
+            "community": 71,
+            "activity": 73,
+            "maturity": 100
+          },
+          "roleScores": {
+            "all": 100,
+            "frontend": 61,
+            "backend": 18,
+            "devops": 12,
+            "ai": 18,
+            "data": 12
+          },
+          "readme": {
+            "path": "README.md",
+            "excerpt": "Build once, native everywhere. Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. It unifies components, state, logic and API, with app-owned visual design and platform rendering: native views on iOS, Android, macOS, Windows and Linux, HTML on the web, GPUI in GPUI apps, character Cells in a terminal, with the platform's own text, input and interaction (a menu is a popup on the desktop and a sheet on a phone). Write the app in TSX and extend it with Rust components, modules and classes through nshm crates, or write the whole app in Rust.\n\nPackage it as a standalone app on every platform, or embed it in an existing one. On the same engine, apps load TSX modules at run time — plugins, features, UI generated by AI — delivered as signed packages and run in a sandbox the host configures.\n\nDocumentation, guides and live demos: nsh.dev . Follow @native shell on X for updates, and join the Discord to ask questions and talk with other NSH developers.",
+            "features": [
+              "Write apps in TSX, extend them with Rust through nshm crates (the app's own in ext/ , or published ones), or write",
+              "Give your app its own look: NSH provides the primitives, Tailwind classes, a theme and an unstyled UI foundation",
+              "Embed in existing native apps alongside components such as maps and web views, or package as standalone apps",
+              "Deliver TSX screens at run time with signed packages and host-controlled sandbox capabilities.",
+              "Iterate with TSX hot updates, headless tracing and a single Rust-built nsh CLI for building and packaging.",
+              "GPUI, Zed's UI framework: the typed units and geometry ( Points , Point , Size ,",
+              "GPUI Kit: gpui-base 's unstyled base components, which nsh-base",
+              "shadcn/ui: the design tokens of NSH's theme, its default theme ( neutral ) and the"
+            ],
+            "sections": [
+              "Native Shell (NSH)",
+              "Goals",
+              "Features",
+              "Platforms",
+              "Quick start",
+              "Examples",
+              "Skills for AI coding agents",
+              "Acknowledgements",
+              "License"
+            ],
+            "hasInstall": false,
+            "hasDemo": false,
+            "length": 11320
+          },
+          "guard": {
+            "score": 0,
+            "signals": []
+          }
+        }
+      ]
+    }
+  ],
+  "suppressed": [
+    {
+      "full_name": "pingdotgg/t3code",
+      "category": "ai",
+      "lastPushed": "2026-12-25",
+      "times": 2
+    },
+    {
+      "full_name": "NousResearch/hermes-agent",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 1
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "category": "ai",
+      "lastPushed": "2026-12-30",
+      "times": 2
+    },
+    {
+      "full_name": "BaaRai/ARTEX",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "BitterSecurity/Decepticon",
+      "category": "ai",
+      "lastPushed": "2026-12-09",
+      "times": 1
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 2
+    },
+    {
+      "full_name": "yetone/magpie",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "blader/humanizer",
+      "category": "ai",
+      "lastPushed": "2026-12-18",
+      "times": 2
+    },
+    {
+      "full_name": "multica-ai/multica",
+      "category": "ai",
+      "lastPushed": "2026-12-11",
+      "times": 2
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "category": "ai",
+      "lastPushed": "2026-12-22",
+      "times": 3
+    },
+    {
+      "full_name": "OpenBMB/VoxCPM",
+      "category": "ai",
+      "lastPushed": "2026-12-29",
+      "times": 1
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "category": "ai",
+      "lastPushed": "2026-12-21",
+      "times": 1
+    },
+    {
+      "full_name": "yungSNAT/reformed-agent",
+      "category": "ai",
+      "lastPushed": "2026-12-30",
+      "times": 1
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "category": "ai",
+      "lastPushed": "2026-12-08",
+      "times": 1
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "category": "ai",
+      "lastPushed": "2026-12-24",
+      "times": 1
+    },
+    {
+      "full_name": "virgiliojr94/book-to-skill",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "tensorpass/aiconnect",
+      "category": "ai",
+      "lastPushed": "2026-12-29",
+      "times": 1
+    },
+    {
+      "full_name": "alesha-pro/llm.asm",
+      "category": "ai",
+      "lastPushed": "2026-12-28",
+      "times": 2
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "category": "ai",
+      "lastPushed": "2026-12-26",
+      "times": 1
+    },
+    {
+      "full_name": "gogoymh/ontology-anything",
+      "category": "ai",
+      "lastPushed": "2026-12-16",
+      "times": 1
+    }
+  ],
+  "removed": [],
+  "watchlist": []
+}
