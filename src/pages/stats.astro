@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import TrendChart from '../components/TrendChart.astro';
+import IntelGlobe from '../components/IntelGlobe.astro';
 import { loadAllIssues, loadBlacklist, publicBlacklist, displayDate, weekdayOf } from '../lib/load';
 import { almanacOf, jieQiOf } from '../lib/almanac';
 import { num, removalSlug } from '../lib/format';
@@ -56,7 +56,6 @@ const regularMax = Math.max(1, ...regulars.map((r) => r.times));
 const firstDate = issues[issues.length - 1].date;
 const lastDate = issues[0].date;
 const lastAlmanac = almanacOf(lastDate);
-const chrono = issues.slice().reverse();
 
 /* 撤回与拦截分两段：publicBlacklist 已按「撤回优先」排好，这里只是切分 */
 const retracted = removed.filter((e) => e.state === 'retracted');
@@ -83,7 +82,7 @@ const ledgerGroups = [
       <p class="cover-kicker"><i class="live-dot" aria-hidden="true"></i>TREND MONITOR // 趋势监测</p>
       <h1>趋势监测</h1>
       <p class="cover-lede">
-        把每一期摊平来看：跨期规模趋势、评分集中在什么区间、哪些语言反复出现、哪些仓库是榜单常客。全部由已归档的数据在构建时聚合，无额外抓取。
+        把每一期摊平来看：评分集中在什么区间、哪些语言反复出现、哪些仓库是榜单常客，以及项目分布在地球上的哪些角落。全部由已归档的数据在构建时聚合，无额外抓取。
       </p>
     </div>
     <aside class="cover-meta">
@@ -96,26 +95,7 @@ const ledgerGroups = [
     </aside>
   </header>
 
-  <section class="panel">
-    <div class="panel-head">
-      <span class="no mono">S-01</span>
-      <h2>跨期规模趋势</h2>
-      <span class="panel-tag mono">全部 {chrono.length} 期</span>
-    </div>
-    <p class="panel-note">
-      候选总量（左轴 · 灰绿）与入选条目（右轴 · 琥珀），按时间正序。悬停或聚焦图表后按左右方向键可读取逐期数值。
-    </p>
-    <div style="margin-top:10px">
-      <TrendChart
-        labels={chrono.map((i) => i.date.slice(5))}
-        series={[
-          { name: '候选总量', values: chrono.map((i) => i.stats.candidates), tone: 'success', axis: 'left' },
-          { name: '入选条目', values: chrono.map((i) => i.stats.selected), tone: 'primary', axis: 'right' },
-        ]}
-        ariaLabel={`全部 ${chrono.length} 期候选与入选规模趋势`}
-      />
-    </div>
-  </section>
+  <IntelGlobe />
 
   <section class="panel">
     <div class="panel-head">

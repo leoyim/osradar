@@ -10,7 +10,11 @@
     "build:fan": "node tools/build-fan-glb.mjs",
     "ingest": "node tools/ingest.mjs",
     "sync:removals": "node tools/sync-removals.mjs",
-    "check:removals": "node tools/sync-removals.mjs --check"
+    "check:removals": "node tools/sync-removals.mjs --check",
+    "geo:map": "node tools/build-radar-map.mjs",
+    "geo:gazetteer": "node tools/build-gazetteer.mjs",
+    "geo:resolve": "node tools/resolve-locations.mjs",
+    "geo:rematch": "node tools/resolve-locations.mjs --rematch"
   },
   "dependencies": {
     "astro": "^7.4.13",

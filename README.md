@@ -72,7 +72,10 @@ npm run build      # 产出 dist/
 - 色彩统一由 `src/styles/tactical.css` 顶部 CSS Variables 管理：墨蓝底 `#111820`、面板 `#1A252D` / `#26343B`、边框 `#45545B`，琥珀 `#D69A48` 为主数据色，灰绿 `#83B89A` 为辅助数据色，警示红 `#CE6969`。单套深色战术体系，不提供多套皮肤或明暗切换。
 - 字体与装饰克制：英文展示标题、等宽参数标签、雷达扫描、技术网格底纹、角标边框、状态指示灯、时间线日志；不铺大面积霓虹或玻璃拟态。
 - 首页为 INTELLIGENCE CENTER：品牌首屏（数据驱动雷达 + 系统状态/坐标）、核心数据概览（5 项真实指标）、趋势分析（双轴 SVG 趋势图 + 分类分布）、增长排行、热门项目卡片、情报时间线，随后是今日情报（最新一期完整内容，保留视角/方向筛选）。
-- 情报雷达 `RadarScope.astro`：点位角度与半径全部由真实分类与条目数计算，不是装饰性坐标。
+- 情报雷达 `RadarScope.astro`：绿色战术扫描样式，内含太平洋/中国居中伪圆柱投影的世界陆地点阵底图（`public/radar-map.svg`）；光点角度与半径由真实分类与条目数计算，不是装饰性坐标。
+- 立体地球 `IntelGlobe.astro`（趋势监测页）：基于已有 `three` 依赖的自动旋转 3D 地球，使用 `public/globe-map.png` 马赛克陆地贴图，仅标注有可信坐标的上榜项目（同坐标聚合、悬停读数、点击进入项目档案）；无 WebGL 时退回覆盖率说明。
+- 底图均由 `tools/build-radar-map.mjs` 基于 Natural Earth 1:110m land（公有领域，仅陆地轮廓、无国界）生成。
+- 地理缓存：`tools/resolve-locations.mjs` 通过本地已认证的 `gh` CLI 批量拉取 GitHub owner 的 `location` 文本，再用 `tools/geodata/gazetteer.json`（Natural Earth 1:10m 城市 + 1:110m 国家标注点，公有领域）离线解析经纬度，写入 `_data/locations.json`。空值、歧义、无法唯一匹配的地点一律不落点；站点构建期只读缓存，不联网。
 - 趋势图 `TrendChart.astro`：构建期生成 SVG，支持左右双轴、图例、悬停/键盘读数 Tooltip，不引入图表库。
 - 组件统一：导航、搜索框、数据卡、项目卡、数据面板、筛选 chip、分页、空/加载/错误状态、原生 `<dialog>` 浮层（详细解读、外链提示、全局搜索）。
 - 布局：桌面端多列数据面板；平板/移动端收为单列或两列，导航折成两行并支持横向滚动栏目，图表容器内横向滚动，不产生页面级横向溢出。
@@ -175,7 +178,7 @@ npm run build      # 产出 dist/
 - 项目档案：`src/pages/projects/repo/[slug].astro`，由 `allProjects()` 静态生成；星标走势读 `_data/series/`，上榜历史读 `_data/reports/`，解读读 `_data/interpretations/`。
 - 全局搜索：导航搜索入口打开原生 `<dialog>`，提交后跳转 `/projects/?q=` 执行真实检索；快捷键 `/` 或 `Ctrl/Cmd+K`。
 - 页面交互（视角筛选、方向筛选、关键字搜索、三维排序、分页、详细解读浮层、外链提示、全局搜索、回到顶部）全部用原生脚本实现，不引入运行时框架；脚本不执行时页面仍以默认深色体系完整可读。
-- 旧版七套中国风配色 / 明暗切换 / 折扇模型已移除，统一为单套战术深色体系；`src/lib/palettes.ts`、`public/seal.svg` 等历史资产保留但不再引用。
+- 主题：默认深色战术体系，另有配套亮色主题；导航「日 / 月」按钮切换并写入 `localStorage('osradar-theme')`，首屏内联脚本同步 `data-theme` 避免闪烁，`meta[theme-color]` 跟随当前主题。旧版七套中国风配色与折扇模型已移除。
 
 ## 部署
 

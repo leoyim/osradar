@@ -163,6 +163,31 @@ export function publicBlacklist(): RemovalEntry[] {
     .sort(byLedgerPriority);
 }
 
+export type OwnerLocation = {
+  location: string;
+  lat: number | null;
+  lng: number | null;
+  place: string | null;
+  confidence: string;
+  fetched_at?: string;
+};
+
+let locationsCache: Record<string, OwnerLocation> | null = null;
+
+/** owner → 离线缓存的地理坐标（由 tools/resolve-locations.mjs 回刷，构建期不联网） */
+export function loadLocations(): Record<string, OwnerLocation> {
+  if (locationsCache) return locationsCache;
+  try {
+    const data = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'locations.json'), 'utf8')) as {
+      entries?: Record<string, OwnerLocation>;
+    };
+    locationsCache = data.entries ?? {};
+  } catch {
+    locationsCache = {};
+  }
+  return locationsCache;
+}
+
 export const displayDate = (date: string): string => {
   const [, m, d] = date.split('-');
   return `${Number(m)} 月 ${Number(d)} 日`;

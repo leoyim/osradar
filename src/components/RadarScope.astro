@@ -1,7 +1,7 @@
 ---
 /**
- * 情报雷达：点位完全由真实分类数据计算（角度均匀分布、半径按条目数开方缩放）。
- * 不接收任何装饰性坐标；分类数为 0 时不渲染。
+ * 情报雷达：绿色战术投影样式 + 中国中心世界陆地投影底图（Natural Earth 公有领域点阵，无国界）。
+ * 光点角度与半径全部由真实分类与条目数计算，不使用装饰性随机坐标。
  */
 interface Props {
   categories: Array<{ id: string; label: string; short?: string; count: number }>;
@@ -10,23 +10,45 @@ interface Props {
 }
 
 const { categories, label = '分类信号分布', showLegend = true } = Astro.props;
+const base = import.meta.env.BASE_URL;
 const CX = 200;
 const CY = 200;
-const R = 172;
+const R = 152;
+const OUTER = 174;
+
+const uid = Math.random().toString(36).slice(2, 8);
+const clipId = `radar-clip-${uid}`;
+const bgId = `radar-bg-${uid}`;
+const sweepId = `radar-sweep-${uid}`;
+const blipId = `radar-blip-${uid}`;
+
+const polar = (r: number, deg: number) => {
+  const a = (deg * Math.PI) / 180;
+  return {
+    x: Number((CX + Math.cos(a) * r).toFixed(1)),
+    y: Number((CY + Math.sin(a) * r).toFixed(1)),
+  };
+};
+
+const arc = (r: number, from: number, to: number) => {
+  const p1 = polar(r, from);
+  const p2 = polar(r, to);
+  return `M${p1.x} ${p1.y} A${r} ${r} 0 0 1 ${p2.x} ${p2.y}`;
+};
 
 const list = categories.filter((c) => c.count > 0 || categories.length > 0);
 const n = Math.max(list.length, 1);
 const max = Math.max(1, ...list.map((c) => c.count));
 
 const points = list.map((c, i) => {
-  const angle = ((-90 + (360 / n) * i) * Math.PI) / 180;
-  const cos = Math.cos(angle);
-  const sin = Math.sin(angle);
-  const r = list.length === 1 ? 96 : 54 + Math.sqrt(c.count / max) * 78;
+  const angle = -90 + (360 / n) * i;
+  const cos = Math.cos((angle * Math.PI) / 180);
+  const sin = Math.sin((angle * Math.PI) / 180);
+  const r = list.length === 1 ? 88 : 44 + Math.sqrt(c.count / max) * 86;
   const x = CX + cos * r;
   const y = CY + sin * r;
   const anchor = cos > 0.2 ? 'start' : cos < -0.2 ? 'end' : 'middle';
-  const lx = cos > 0.2 ? 10 : cos < -0.2 ? -10 : 0;
+  const lx = cos > 0.2 ? 11 : cos < -0.2 ? -11 : 0;
   const ly = Math.abs(cos) <= 0.2 ? (sin >= 0 ? 17 : -10) : 4;
   return {
     id: c.id,
@@ -40,19 +62,21 @@ const points = list.map((c, i) => {
   };
 });
 
-const ticks = Array.from({ length: 36 }, (_, i) => {
-  const a = (i * 10 * Math.PI) / 180;
-  const r1 = R - (i % 9 === 0 ? 10 : 5);
-  return {
-    x1: Number((CX + Math.cos(a) * r1).toFixed(1)),
-    y1: Number((CY + Math.sin(a) * r1).toFixed(1)),
-    x2: Number((CX + Math.cos(a) * R).toFixed(1)),
-    y2: Number((CY + Math.sin(a) * R).toFixed(1)),
-  };
+const rings = [0.2, 0.4, 0.6, 0.8, 1].map((f) => Number((R * f).toFixed(1)));
+const spokes = Array.from({ length: 12 }, (_, i) => polar(R, i * 30));
+const ticks = Array.from({ length: 72 }, (_, i) => {
+  const a = i * 5;
+  const major = i % 6 === 0;
+  const inner = polar(R - (major ? 11 : 6), a);
+  const outer = polar(R, a);
+  return { x1: inner.x, y1: inner.y, x2: outer.x, y2: outer.y, major };
 });
-
-const sweepEdgeX = Number((CX + R * Math.sin(Math.PI / 4)).toFixed(1));
-const sweepEdgeY = Number((CY - R * Math.cos(Math.PI / 4)).toFixed(1));
+const bracketCaps = [-56, 56, 124, 236].map((a) => ({
+  p1: polar(OUTER - 7, a - 4),
+  p2: polar(OUTER + 7, a + 4),
+}));
+const wedgeStart = polar(R, -90);
+const wedgeEnd = polar(R, -38);
 const summary = `${label}：${list.map((c) => `${c.short || c.label} ${c.count}`).join('，')}`;
 ---
 
@@ -60,26 +84,85 @@ const summary = `${label}：${list.map((c) => `${c.short || c.label} ${c.count}`
   list.length > 0 && (
     <div class="radar-scope">
       <svg class="radar-svg" viewBox="0 0 400 400" role="img" aria-label={summary}>
+        <defs>
+          <clipPath id={clipId}>
+            <circle cx={CX} cy={CY} r={R} />
+          </clipPath>
+          <radialGradient id={bgId} cx="50%" cy="50%" r="50%">
+            <stop offset="0%" style="stop-color:var(--r-bg-1);stop-opacity:var(--r-bg-1o, 0.78)" />
+            <stop offset="72%" style="stop-color:var(--r-bg-2);stop-opacity:var(--r-bg-2o, 0.88)" />
+            <stop offset="100%" style="stop-color:var(--r-bg-3)" />
+          </radialGradient>
+          <linearGradient
+            id={sweepId}
+            gradientUnits="userSpaceOnUse"
+            x1={wedgeStart.x}
+            y1={wedgeStart.y}
+            x2={wedgeEnd.x}
+            y2={wedgeEnd.y}
+          >
+            <stop offset="0%" stop-color="#2ee86f" stop-opacity=".04" />
+            <stop offset="55%" stop-color="#2ee86f" stop-opacity=".32" />
+            <stop offset="100%" stop-color="#5aff9a" stop-opacity=".78" />
+          </linearGradient>
+          <radialGradient id={blipId} cx="50%" cy="50%" r="50%">
+            <stop offset="0%" style="stop-color:var(--r-pulse);stop-opacity:.85" />
+            <stop offset="100%" style="stop-color:var(--r-line);stop-opacity:0" />
+          </radialGradient>
+        </defs>
+
+        {/* 雷达绿底与投影世界陆地（中国中心，无国界） */}
+        <circle cx={CX} cy={CY} r={R} fill={`url(#${bgId})`} />
+        <image
+          class="radar-map"
+          href={`${base}radar-map.svg`}
+          x="0"
+          y="0"
+          width="400"
+          height="400"
+          clip-path={`url(#${clipId})`}
+          preserveAspectRatio="xMidYMid meet"
+          aria-hidden="true"
+        />
+
+        {/* 距离环、方位辐条、刻度 */}
         <g class="scope-reticle" aria-hidden="true">
-          <circle cx={CX} cy={CY} r={R} class="scope-ring" />
-          <circle cx={CX} cy={CY} r={R * 0.66} class="scope-ring is-soft" />
-          <circle cx={CX} cy={CY} r={R * 0.33} class="scope-ring is-soft" />
-          <line x1={CX - R} y1={CY} x2={CX + R} y2={CY} class="scope-axis" />
-          <line x1={CX} y1={CY - R} x2={CX} y2={CY + R} class="scope-axis" />
-          <line x1={CX - R * 0.707} y1={CY - R * 0.707} x2={CX + R * 0.707} y2={CY + R * 0.707} class="scope-axis is-soft" />
-          <line x1={CX - R * 0.707} y1={CY + R * 0.707} x2={CX + R * 0.707} y2={CY - R * 0.707} class="scope-axis is-soft" />
-          {ticks.map((t) => (
-            <line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} class="scope-tick" />
+          {rings.map((r, i) => (
+            <circle cx={CX} cy={CY} r={r} class:list={['scope-ring', { 'is-soft': i < rings.length - 1 }]} />
           ))}
+          <circle cx={CX} cy={CY} r="12" class="scope-ring is-soft" />
+          {spokes.map((p) => (
+            <line x1={CX} y1={CY} x2={p.x} y2={p.y} class="scope-axis" />
+          ))}
+          {ticks.map((t) => (
+            <line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} class:list={['scope-tick', { 'is-major': t.major }]} />
+          ))}
+          <circle cx={CX} cy={CY} r={R} class="scope-outer" />
         </g>
+
+        {/* 旋转扫描扇区 */}
         <g class="scope-rotor" aria-hidden="true">
-          <path d={`M${CX} ${CY} L${CX} ${CY - R} A${R} ${R} 0 0 1 ${sweepEdgeX} ${sweepEdgeY} Z`} class="scope-sweep" />
-          <line x1={CX} y1={CY} x2={CX} y2={CY - R} class="scope-needle" />
+          <path
+            d={`M${CX} ${CY} L${wedgeStart.x} ${wedgeStart.y} A${R} ${R} 0 0 1 ${wedgeEnd.x} ${wedgeEnd.y} Z`}
+            fill={`url(#${sweepId})`}
+          />
+          <line x1={CX} y1={CY} x2={wedgeEnd.x} y2={wedgeEnd.y} class="scope-needle" />
         </g>
         <circle cx={CX} cy={CY} r="2.4" class="scope-core" aria-hidden="true" />
+
+        {/* 外圈装甲括号与斜切端 */}
+        <g class="scope-frame" aria-hidden="true">
+          <path d={arc(OUTER, -56, 56)} class="scope-bracket" />
+          <path d={arc(OUTER, 124, 236)} class="scope-bracket" />
+          {bracketCaps.map((c) => (
+            <line x1={c.p1.x} y1={c.p1.y} x2={c.p2.x} y2={c.p2.y} class="scope-bracket-cap" />
+          ))}
+        </g>
+
+        {/* 真实分类光点 */}
         {points.map((p) => (
           <g class="scope-blip" transform={`translate(${p.x} ${p.y})`}>
-            <circle r="9" class="blip-pulse" aria-hidden="true" />
+            <circle r="11" fill={`url(#${blipId})`} class="blip-pulse" aria-hidden="true" />
             <circle r="3.4" class="blip-dot" aria-hidden="true" />
             <text x={p.lx} y={p.ly} text-anchor={p.anchor} class="blip-label">
               {p.label} <tspan>{p.count}</tspan>

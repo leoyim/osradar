@@ -52,6 +52,24 @@
   --pad: clamp(16px, 3vw, 36px);
   --nav-h: 62px;
 
+  /* 主题扩展：主色上的文字、雷达/地球局部配色、遮罩 */
+  --on-primary: #0c1116;
+  --backdrop: rgba(5, 9, 13, 0.78);
+  --r-line: #2ee86f;
+  --r-bright: #5aff9a;
+  --r-pulse: #7cffb6;
+  --r-glow: rgba(46, 232, 111, 0.14);
+  --r-dim: rgba(46, 232, 111, 0.28);
+  --r-label: #d0ffe2;
+  --r-stroke: #06180d;
+  --r-bg-1: #0d4522;
+  --r-bg-1o: 0.78;
+  --r-bg-2: #072816;
+  --r-bg-2o: 0.88;
+  --r-bg-3: #03130a;
+  --scope-bg: radial-gradient(circle at 50% 50%, #06210f 0%, #04130a 62%, #030c07 100%);
+  --globe-bg: radial-gradient(circle at 50% 50%, #072617 0%, #05140d 52%, #030b08 100%);
+
   /* 兼容别名（局部样式与旧类名引用） */
   --paper: var(--color-bg);
   --paper-2: var(--color-surface);
@@ -76,6 +94,65 @@
   --risk-watch: #9aa8aa;
   --risk-watch-soft: rgba(154, 168, 170, 0.12);
   --risk-watch-line: rgba(154, 168, 170, 0.35);
+
+  color-scheme: dark;
+}
+
+/* ---------- 亮色主题：同一套战术体系换一张浅色图 ---------- */
+:root[data-theme='light'] {
+  --color-bg: #f3f6f5;
+  --color-surface: #ffffff;
+  --color-panel: #edf3f0;
+  --color-border: #c3d2cf;
+
+  --color-text: #1c2a30;
+  --color-muted: #5b6d72;
+
+  --color-primary: #b0771f;
+  --color-success: #2f7d5c;
+  --color-warning: #b0771f;
+  --color-danger: #b95252;
+
+  --bg-deep: #e4ebe9;
+  --primary-strong: #d69a48;
+  --primary-soft: rgba(176, 119, 31, 0.14);
+  --primary-line: rgba(176, 119, 31, 0.5);
+  --success-soft: rgba(47, 125, 92, 0.12);
+  --success-line: rgba(47, 125, 92, 0.42);
+  --danger-soft: rgba(185, 82, 82, 0.12);
+  --danger-line: rgba(185, 82, 82, 0.45);
+  --line-soft: #d7e0dd;
+  --line-strong: #b9c8c5;
+  --grid-line: rgba(28, 42, 48, 0.05);
+
+  --on-primary: #17110a;
+  --backdrop: rgba(23, 42, 36, 0.45);
+  --r-line: #2f9e5f;
+  --r-bright: #177a45;
+  --r-pulse: #2f9e5f;
+  --r-glow: rgba(31, 132, 74, 0.12);
+  --r-dim: rgba(47, 158, 95, 0.35);
+  --r-label: #0e3d23;
+  --r-stroke: #ffffff;
+  --r-bg-1: #e9f6ee;
+  --r-bg-1o: 0.9;
+  --r-bg-2: #d8ecdf;
+  --r-bg-2o: 0.95;
+  --r-bg-3: #f6fbf8;
+  --scope-bg: radial-gradient(circle at 50% 50%, #e4f3ea 0%, #d6e9dd 62%, #f2f9f5 100%);
+  --globe-bg: radial-gradient(circle at 50% 50%, #e6f4ec 0%, #d5e8db 52%, #f2f8f4 100%);
+
+  --risk-supply: #b95252;
+  --risk-supply-soft: rgba(185, 82, 82, 0.12);
+  --risk-supply-line: rgba(185, 82, 82, 0.45);
+  --risk-popularity: #b0771f;
+  --risk-popularity-soft: rgba(176, 119, 31, 0.12);
+  --risk-popularity-line: rgba(176, 119, 31, 0.45);
+  --risk-watch: #5b6d72;
+  --risk-watch-soft: rgba(91, 109, 114, 0.1);
+  --risk-watch-line: rgba(91, 109, 114, 0.35);
+
+  color-scheme: light;
 }
 
 /* ---------- 02 基础与排版 ---------- */
@@ -89,6 +166,7 @@ html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
   font-size: 18px;
+  overflow-x: clip;
 }
 
 body {
@@ -99,7 +177,7 @@ body {
   font-size: 1rem;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* 技术网格底纹：固定在视口，只作低对比度底纹，不参与滚动重绘 */
@@ -172,7 +250,7 @@ ol {
 
 ::selection {
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
 }
 
 ::-webkit-scrollbar {
@@ -228,7 +306,7 @@ main:focus-visible {
   z-index: 300;
   padding: 8px 14px;
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
   font-size: 0.84rem;
   border-radius: var(--radius-sm);
   transition: top 0.15s ease;
@@ -298,13 +376,13 @@ main:focus-visible {
 .hud-btn.is-primary {
   background: var(--color-primary);
   border-color: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
   font-weight: 600;
 }
 .hud-btn.is-primary:hover {
   background: var(--primary-strong);
   border-color: var(--primary-strong);
-  color: var(--color-bg);
+  color: var(--on-primary);
 }
 
 .chip {
@@ -791,6 +869,8 @@ main.wrap > .panel {
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   color: var(--color-muted);
+  background: none;
+  cursor: pointer;
   transition:
     color 0.15s ease,
     border-color 0.15s ease;
@@ -798,6 +878,31 @@ main.wrap > .panel {
 .nav-repo:hover {
   color: var(--color-primary);
   border-color: var(--line-soft);
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  color: var(--color-muted);
+  background: none;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+.theme-toggle:hover {
+  color: var(--color-primary);
+  border-color: var(--line-soft);
+}
+:root[data-theme='dark'] .theme-toggle .icon-moon,
+:root:not([data-theme]) .theme-toggle .icon-moon {
+  display: none;
+}
+:root[data-theme='light'] .theme-toggle .icon-sun {
+  display: none;
 }
 
 /* ---------- 05 首页情报中心 ---------- */
@@ -923,7 +1028,8 @@ main.wrap > .panel {
   display: flex;
   flex-direction: column;
   gap: 8px;
-  background: var(--color-bg);
+  background: var(--scope-bg);
+  border-color: var(--r-dim);
   padding: 13px 15px;
   min-width: 0;
 }
@@ -940,11 +1046,11 @@ main.wrap > .panel {
   letter-spacing: 0.06em;
   color: var(--color-muted);
 }
-.scope-head b,
-.scope-foot b,
-.radar-top b,
-.radar-bottom b {
-  color: var(--color-primary);
+.hero-scope .scope-head b,
+.hero-scope .scope-foot b,
+.radar .radar-top b,
+.radar .radar-bottom b {
+  color: var(--r-bright);
   font-weight: 500;
 }
 .scope-head,
@@ -1454,72 +1560,85 @@ a.rank-row:hover {
   width: 100%;
   height: auto;
   overflow: visible;
+  filter: drop-shadow(0 0 18px var(--r-glow));
 }
-.scope-reticle {
+.radar-map {
+  opacity: 0.95;
+}
+.scope-reticle,
+.scope-frame {
   fill: none;
 }
 .scope-ring {
-  stroke: var(--color-border);
-  stroke-width: 1;
-  opacity: 0.75;
-}
-.scope-ring.is-soft {
-  stroke-dasharray: 3 4;
-  opacity: 0.4;
-}
-.scope-axis {
-  stroke: var(--color-border);
-  stroke-width: 1;
-  opacity: 0.45;
-}
-.scope-axis.is-soft {
-  opacity: 0.25;
-}
-.scope-tick {
-  stroke: var(--color-border);
+  stroke: var(--r-line);
   stroke-width: 1;
   opacity: 0.6;
+}
+.scope-ring.is-soft {
+  opacity: 0.36;
+}
+.scope-axis {
+  stroke: var(--r-line);
+  stroke-width: 0.9;
+  opacity: 0.28;
+}
+.scope-tick {
+  stroke: var(--r-line);
+  stroke-width: 0.8;
+  opacity: 0.48;
+}
+.scope-tick.is-major {
+  stroke-width: 1.3;
+  opacity: 0.85;
+}
+.scope-outer {
+  stroke: var(--r-line);
+  stroke-width: 1.4;
+  opacity: 0.75;
+}
+.scope-bracket {
+  stroke: var(--r-line);
+  stroke-width: 6;
+  opacity: 0.9;
+}
+.scope-bracket-cap {
+  stroke: var(--r-bright);
+  stroke-width: 3;
+  opacity: 0.95;
 }
 .scope-rotor {
   transform-origin: 200px 200px;
   animation: radar-sweep 7s linear infinite;
 }
-.scope-sweep {
-  fill: var(--color-primary);
-  opacity: 0.09;
-}
 .scope-needle {
-  stroke: var(--color-primary);
-  stroke-width: 1;
-  opacity: 0.65;
+  stroke: var(--r-bright);
+  stroke-width: 1.4;
+  opacity: 0.85;
 }
 .scope-core {
-  fill: var(--color-primary);
+  fill: var(--r-bright);
 }
 .scope-blip .blip-pulse {
-  fill: none;
-  stroke: var(--color-primary);
-  stroke-width: 1;
-  opacity: 0.45;
+  opacity: 0.9;
   animation: blip-pulse 2.6s ease-out infinite;
 }
 .scope-blip .blip-dot {
-  fill: var(--color-primary);
+  fill: var(--r-pulse);
 }
 .blip-label {
-  fill: var(--color-text);
+  fill: var(--r-label);
   font-family: var(--font-cn);
-  font-size: 12px;
+  font-size: 11.5px;
   letter-spacing: 0.01em;
   paint-order: stroke;
-  stroke: var(--color-bg);
+  stroke: var(--r-stroke);
   stroke-width: 3.5px;
   stroke-linejoin: round;
 }
 .blip-label tspan {
-  fill: var(--color-primary);
+  fill: var(--r-bright);
   font-family: var(--font-mono);
-  font-weight: 600;
+  font-weight: 700;
 }
 .radar-legend {
   display: flex;
@@ -1529,7 +1648,7 @@ a.rank-row:hover {
   list-style: none;
   margin-top: 8px;
   padding-top: 8px;
-  border-top: 1px solid var(--line-soft);
+  border-top: 1px solid var(--r-dim);
 }
 .radar-legend li {
   display: inline-flex;
@@ -1540,14 +1659,16 @@ a.rank-row:hover {
 }
 .legend-dot {
   display: inline-block;
-  width: 5px;
-  height: 5px;
-  background: var(--color-primary);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--r-bright);
+  box-shadow: 0 0 6px var(--r-glow);
 }
 .radar-legend b {
   font-family: var(--font-mono);
-  font-weight: 500;
-  color: var(--color-text);
+  font-weight: 600;
+  color: var(--r-bright);
 }
 @keyframes radar-sweep {
   to {
@@ -1557,11 +1678,155 @@ a.rank-row:hover {
 @keyframes blip-pulse {
   0%,
   100% {
-    opacity: 0.65;
+    opacity: 0.9;
   }
   50% {
-    opacity: 0.2;
+    opacity: 0.42;
   }
+}
+
+/* 3D 地球 */
+.globe-panel {
+  margin-top: 18px;
+}
+.globe-stage {
+  position: relative;
+  height: clamp(360px, 48vw, 560px);
+  margin-top: 14px;
+  border: 1px solid var(--r-dim);
+  border-radius: var(--radius-md);
+  background: var(--globe-bg);
+  overflow: hidden;
+}
+.globe-canvas {
+  position: absolute;
+  inset: 0;
+}
+.globe-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+.globe-canvas canvas:active {
+  cursor: grabbing;
+}
+.globe-hud {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  pointer-events: none;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+  z-index: 2;
+}
+.globe-hud-top {
+  top: 12px;
+}
+.globe-hud-bottom {
+  bottom: 12px;
+  align-items: center;
+}
+.globe-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--r-bright);
+}
+.globe-count b {
+  color: var(--r-bright);
+  font-weight: 600;
+}
+.globe-count small {
+  opacity: 0.75;
+}
+.globe-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.globe-legend i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-right: -3px;
+}
+.globe-legend i.is-primary {
+  background: var(--color-primary);
+  box-shadow: 0 0 6px rgba(214, 154, 72, 0.6);
+}
+.globe-legend i.is-success {
+  background: var(--color-success);
+  box-shadow: 0 0 6px rgba(131, 184, 154, 0.6);
+  margin-left: 8px;
+}
+.globe-hint {
+  opacity: 0.8;
+}
+.globe-tip {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 230px;
+  padding: 10px 12px;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-size: 0.74rem;
+  pointer-events: auto;
+}
+.globe-tip[hidden] {
+  display: none;
+}
+.globe-tip-place {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--r-bright);
+  letter-spacing: 0.06em;
+}
+.globe-tip-stat {
+  color: var(--color-text);
+}
+.globe-tip-names {
+  color: var(--color-muted);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.globe-tip a {
+  color: var(--color-primary);
+  margin-top: 2px;
+}
+.globe-tip a:hover {
+  text-decoration: underline;
+}
+.globe-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--color-bg);
+  color: var(--color-muted);
+  font-size: 0.86rem;
+  z-index: 5;
+}
+.globe-fallback[hidden] {
+  display: none;
+}
+.globe-fallback a {
+  color: var(--color-primary);
 }
 
 /* 趋势图 */
@@ -1713,7 +1978,7 @@ a.rank-row:hover {
   align-items: center;
   padding: 0 12px;
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
   font-family: var(--font-cn);
   font-size: 0.7rem;
   font-weight: 600;
@@ -1891,8 +2156,8 @@ a.rank-row:hover {
   flex-direction: column;
   min-width: 0;
   padding: 12px 12px 10px;
-  background: var(--color-bg);
-  border: 1px solid var(--line-soft);
+  background: var(--scope-bg);
+  border: 1px solid var(--r-dim);
   border-radius: var(--radius-sm);
 }
 .radar .radar-scope {
@@ -2430,7 +2695,7 @@ a.rank-row:hover {
 }
 .read:hover {
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
 }
 .read-n {
   font-family: var(--font-mono);
@@ -3301,7 +3566,7 @@ a.rank-row:hover {
 }
 .proj-file:hover {
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
 }
 .proj-empty {
   margin: 22px 0;
@@ -3745,7 +4010,7 @@ dialog.reader {
 dialog.leave::backdrop,
 dialog.cmd::backdrop,
 dialog.reader::backdrop {
-  background: rgba(5, 9, 13, 0.78);
+  background: var(--backdrop);
 }
 
 dialog.leave {
@@ -3800,7 +4065,7 @@ dialog.leave h2 {
 .leave-go {
   border: 1px solid var(--color-primary);
   background: var(--color-primary);
-  color: var(--color-bg);
+  color: var(--on-primary);
   font-weight: 600;
 }
 .leave-go:hover {

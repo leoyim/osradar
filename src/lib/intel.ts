@@ -2,8 +2,8 @@
  * 跨期聚合（构建期）：首页情报中心、趋势监测、项目档案共用。
  * 只读 _data/ 已有数据，不新增抓取，不虚构指标。
  */
-import { listDates, loadAllIssues } from './load';
-import { allProjects, langStats } from './projects';
+import { listDates, loadAllIssues, loadLocations } from './load';
+import { allProjects, langStats, type Project } from './projects';
 import { num } from './format';
 import type { Issue, IssueItem } from './schema';
 
@@ -342,4 +342,50 @@ function buildAppearances(): Map<string, Appearance[]> {
 export function appearancesOf(fullName: string): Appearance[] {
   const map = appearanceMap ?? buildAppearances();
   return (map.get(fullName) ?? []).slice().sort((a, b) => b.date.localeCompare(a.date));
+}
+
+/* ---------- 项目地理分布 ---------- */
+
+export type GeoProject = {
+  project: Project;
+  lat: number;
+  lng: number;
+  place: string;
+  confidence: string;
+  slug: string;
+};
+
+let geoCache: { items: GeoProject[]; total: number; located: number; coverage: number; withLocation: number } | null =
+  null;
+
+/** 仅返回有可信坐标的项目；无坐标/歧义项一律不落点 */
+export function geoProjects() {
+  if (geoCache) return geoCache;
+  const projects = allProjects();
+  const locs = loadLocations();
+  const items: GeoProject[] = [];
+  let withLocation = 0;
+  for (const p of projects) {
+    const loc = locs[p.owner];
+    if (!loc) continue;
+    if (loc.location) withLocation += 1;
+    if (typeof loc.lat !== 'number' || typeof loc.lng !== 'number' || !loc.place) continue;
+    if (!Number.isFinite(loc.lat) || !Number.isFinite(loc.lng)) continue;
+    items.push({
+      project: p,
+      lat: loc.lat,
+      lng: loc.lng,
+      place: loc.place,
+      confidence: loc.confidence,
+      slug: p.full_name.replace('/', '__'),
+    });
+  }
+  geoCache = {
+    items,
+    total: projects.length,
+    located: items.length,
+    coverage: projects.length ? Math.round((items.length / projects.length) * 100) : 0,
+    withLocation,
+  };
+  return geoCache;
 }

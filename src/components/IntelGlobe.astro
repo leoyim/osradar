@@ -1,0 +1,389 @@
+---
+/**
+ * 立体 3D 地球：只标注有可信坐标的上榜项目（按同一坐标聚合），使用本地马赛克世界贴图。
+ * 复用已有 three 依赖；无 WebGL 时退回可读的覆盖率说明，不影响页面其余内容。
+ */
+import { geoProjects } from '../lib/intel';
+import { num } from '../lib/format';
+
+const base = import.meta.env.BASE_URL;
+const geo = geoProjects();
+
+type Cluster = {
+  lat: number;
+  lng: number;
+  place: string;
+  count: number;
+  stars: number;
+  gain: number;
+  slug: string;
+  names: string[];
+};
+
+const clustersMap = new Map<string, Cluster>();
+for (const g of geo.items) {
+  const key = `${g.lat},${g.lng}`;
+  const gain = typeof g.project.starGain === 'number' && g.project.starGain > 0 ? g.project.starGain : 0;
+  const cur = clustersMap.get(key);
+  if (cur) {
+    cur.count += 1;
+    cur.stars += g.project.stars;
+    cur.gain += gain;
+    if (cur.names.length < 4) cur.names.push(g.project.full_name);
+  } else {
+    clustersMap.set(key, {
+      lat: g.lat,
+      lng: g.lng,
+      place: g.place,
+      count: 1,
+      stars: g.project.stars,
+      gain,
+      slug: g.slug,
+      names: [g.project.full_name],
+    });
+  }
+}
+const markers = [...clustersMap.values()];
+const payload = {
+  base,
+  markers,
+  located: geo.located,
+  total: geo.total,
+  coverage: geo.coverage,
+};
+---
+
+<section class="panel globe-panel" aria-label="全球开源项目分布">
+  <header class="panel-head">
+    <span class="no mono">G-01</span>
+    <h2>全球项目分布</h2>
+    <span class="panel-tag mono">GLOBAL SIGNAL GLOBE</span>
+  </header>
+  <p class="panel-note">
+    按 GitHub 公开 <code>location</code> 与本地 Natural Earth 地名表解析的经纬度落点；无位置、歧义地点一律不标注，不推测坐标。
+    悬停读数，点击可进入项目档案。
+  </p>
+
+  <div class="globe-stage" data-globe={JSON.stringify(payload)}>
+    <div class="globe-canvas" data-globe-canvas aria-hidden="true"></div>
+    <div class="globe-hud globe-hud-top">
+      <span class="globe-status"><i class="status-dot" aria-hidden="true"></i>ORBITAL SCAN</span>
+      <span class="globe-count mono">
+        已定位 <b>{num(geo.located)}</b> / {num(geo.total)} 项目 · {geo.coverage}%
+        <small>（{num(clustersMap.size)} 个地点）</small>
+      </span>
+    </div>
+    <div class="globe-hud globe-hud-bottom">
+      <span class="globe-legend">
+        <i class="is-primary" aria-hidden="true"></i>当日涨星
+        <i class="is-success" aria-hidden="true"></i>其他项目
+      </span>
+      <span class="globe-hint mono">拖拽旋转 · 滚轮缩放 · 悬停读数</span>
+    </div>
+    <div class="globe-tip" data-globe-tip hidden></div>
+    <div class="globe-fallback" data-globe-fallback hidden>
+      <p>当前浏览器不支持 WebGL，无法渲染立体地球。</p>
+      <a href={`${base}projects/`}>前往项目档案库 →</a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const initGlobe = () => {
+    document.querySelectorAll<HTMLElement>('[data-globe]').forEach((root) => {
+      if (root.dataset.ready === '1') return;
+      root.dataset.ready = '1';
+
+      let data: {
+        base: string;
+        markers: Array<{
+          lat: number;
+          lng: number;
+          place: string;
+          count: number;
+          stars: number;
+          gain: number;
+          slug: string;
+          names: string[];
+        }>;
+      };
+      try {
+        data = JSON.parse(root.dataset.globe || '{}');
+      } catch {
+        return;
+      }
+      const canvasHost = root.querySelector<HTMLElement>('[data-globe-canvas]');
+      const tip = root.querySelector<HTMLElement>('[data-globe-tip]');
+      const fallback = root.querySelector<HTMLElement>('[data-globe-fallback]');
+      if (!canvasHost || !tip || !fallback || !data.markers?.length) return;
+
+      (async () => {
+        let THREE: typeof import('three');
+        let OrbitControls: typeof import('three/examples/jsm/controls/OrbitControls.js').OrbitControls;
+        try {
+          THREE = await import('three');
+          ({ OrbitControls } = await import('three/examples/jsm/controls/OrbitControls.js'));
+        } catch {
+          fallback.hidden = false;
+          return;
+        }
+
+        const latLngToVec = (lat: number, lng: number, r: number) => {
+          const phi = ((lng + 180) * Math.PI) / 180;
+          const theta = ((90 - lat) * Math.PI) / 180;
+          return new THREE.Vector3(
+            -r * Math.cos(phi) * Math.sin(theta),
+            r * Math.cos(theta),
+            r * Math.sin(phi) * Math.sin(theta)
+          );
+        };
+
+        const W = canvasHost.clientWidth || 720;
+        const H = canvasHost.clientHeight || 480;
+        let renderer: import('three').WebGLRenderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'low-power' });
+        } catch {
+          fallback.hidden = false;
+          return;
+        }
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(W, H);
+        renderer.setClearColor(0x000000, 0);
+        canvasHost.appendChild(renderer.domElement);
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
+        camera.position.set(0, 0.25, 3.25);
+
+        const globe = new THREE.Group();
+        scene.add(globe);
+
+        // 光照：冷色环境 + 琥珀侧光
+        scene.add(new THREE.AmbientLight(0x9aa8aa, 0.65));
+        const key = new THREE.DirectionalLight(0xffd7a0, 1.25);
+        key.position.set(3, 2, 4);
+        scene.add(key);
+        const rim = new THREE.DirectionalLight(0x2ee86f, 0.55);
+        rim.position.set(-3, -1, -2);
+        scene.add(rim);
+
+        // 深海球体
+        const core = new THREE.Mesh(
+          new THREE.SphereGeometry(1, 64, 48),
+          new THREE.MeshPhongMaterial({
+            color: 0x061a10,
+            emissive: 0x04120a,
+            specular: 0x124d2c,
+            shininess: 12,
+          })
+        );
+        globe.add(core);
+
+        // 马赛克陆地图层
+        const tex = await new Promise<import('three').Texture | null>((resolve) => {
+          const loader = new THREE.TextureLoader();
+          loader.load(`${data.base}globe-map.png`, (t) => resolve(t), undefined, () => resolve(null));
+        });
+        if (tex) {
+          tex.colorSpace = THREE.SRGBColorSpace;
+          const land = new THREE.Mesh(
+            new THREE.SphereGeometry(1.004, 96, 64),
+            new THREE.MeshBasicMaterial({ map: tex, transparent: true, opacity: 0.92, depthWrite: false })
+          );
+          globe.add(land);
+        }
+
+        // 项目落点（按真实坐标聚合，无装饰网格/外圈）
+        const positions: number[] = [];
+        const colors: number[] = [];
+        const cAmber = new THREE.Color(0xd69a48);
+        const cGreen = new THREE.Color(0x83b89a);
+        for (const m of data.markers) {
+          const v = latLngToVec(m.lat, m.lng, 1.02);
+          positions.push(v.x, v.y, v.z);
+          const c = m.gain > 0 ? cAmber : cGreen;
+          colors.push(c.r, c.g, c.b);
+        }
+        const pGeo = new THREE.BufferGeometry();
+        pGeo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+        pGeo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+        const sprite = makeDotSprite(THREE);
+        const points = new THREE.Points(
+          pGeo,
+          new THREE.PointsMaterial({
+            size: 0.042,
+            map: sprite,
+            vertexColors: true,
+            transparent: true,
+            opacity: 1,
+            depthWrite: false,
+            sizeAttenuation: true,
+          })
+        );
+        globe.add(points);
+
+        // 初始朝向中国（110°E 面向观察者）
+        const facing = latLngToVec(0, 110, 1);
+        globe.rotation.y = Math.atan2(-facing.x, facing.z);
+        globe.rotation.x = 0.16;
+
+        const controls = new OrbitControls(camera, renderer.domElement);
+        controls.enableDamping = true;
+        controls.dampingFactor = 0.06;
+        controls.enablePan = false;
+        controls.minDistance = 1.9;
+        controls.maxDistance = 5.2;
+        controls.rotateSpeed = 0.55;
+        controls.zoomSpeed = 0.7;
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        controls.autoRotate = !reduce;
+        controls.autoRotateSpeed = 0.45;
+
+        // 悬停读数：按投影后的屏幕坐标命中落点（稳定且不依赖 Points raycast 阈值）
+        const markerDirs = data.markers.map((m) => latLngToVec(m.lat, m.lng, 1));
+        const camDir = new THREE.Vector3();
+        let activeIdx = -1;
+        let hovering = false;
+
+        const hideTip = () => {
+          tip.hidden = true;
+          activeIdx = -1;
+        };
+
+        const showTip = (idx: number, clientX: number, clientY: number) => {
+          const m = data.markers[idx];
+          if (!m) return hideTip();
+          activeIdx = idx;
+          tip.replaceChildren();
+
+          const head = document.createElement('span');
+          head.className = 'globe-tip-place';
+          head.textContent = m.place;
+          tip.appendChild(head);
+
+          const stat = document.createElement('span');
+          stat.className = 'globe-tip-stat';
+          stat.textContent = `${m.count} 个项目 · ${m.stars.toLocaleString('en-US')} ★${m.gain > 0 ? ` · +${m.gain.toLocaleString('en-US')} / 日` : ''}`;
+          tip.appendChild(stat);
+
+          const names = document.createElement('span');
+          names.className = 'globe-tip-names';
+          names.textContent = m.names.join('、') + (m.count > m.names.length ? ' 等' : '');
+          tip.appendChild(names);
+
+          const link = document.createElement('a');
+          link.href = `${data.base}projects/repo/${m.slug}/`;
+          link.textContent = '查看项目档案 →';
+          tip.appendChild(link);
+
+          const rect = root.getBoundingClientRect();
+          const tw = 230;
+          const left = Math.max(8, Math.min(rect.width - tw - 8, clientX - rect.left + 14));
+          const top = Math.max(8, Math.min(rect.height - 130, clientY - rect.top + 14));
+          tip.style.left = `${left}px`;
+          tip.style.top = `${top}px`;
+          tip.hidden = false;
+        };
+
+        renderer.domElement.addEventListener('pointermove', (e) => {
+          const rect = renderer.domElement.getBoundingClientRect();
+          const mx = e.clientX - rect.left;
+          const my = e.clientY - rect.top;
+          camDir.copy(camera.position).normalize();
+
+          let best = -1;
+          let bestDist = 18;
+          markerDirs.forEach((dir, i) => {
+            const world = dir.clone().applyMatrix4(globe.matrixWorld);
+            if (world.dot(camDir) < 0.12) return; // 背面点不可命中
+            const proj = world.clone().multiplyScalar(1.02).project(camera);
+            if (proj.z > 1) return;
+            const sx = (proj.x * 0.5 + 0.5) * rect.width;
+            const sy = (-proj.y * 0.5 + 0.5) * rect.height;
+            const d = Math.hypot(sx - mx, sy - my);
+            if (d < bestDist) {
+              bestDist = d;
+              best = i;
+            }
+          });
+
+          if (best < 0) {
+            hovering = false;
+            hideTip();
+            return;
+          }
+          hovering = true;
+          showTip(best, e.clientX, e.clientY);
+        });
+        renderer.domElement.addEventListener('pointerleave', () => {
+          hovering = false;
+          hideTip();
+        });
+        renderer.domElement.addEventListener('click', () => {
+          if (activeIdx >= 0) {
+            const m = data.markers[activeIdx];
+            location.href = `${data.base}projects/repo/${m.slug}/`;
+          }
+        });
+
+        controls.addEventListener('start', () => {
+          controls.autoRotate = false;
+        });
+        controls.addEventListener('end', () => {
+          if (!reduce) controls.autoRotate = true;
+        });
+
+        const ro = new ResizeObserver(() => {
+          const w = canvasHost.clientWidth || W;
+          const h = canvasHost.clientHeight || H;
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h);
+        });
+        ro.observe(canvasHost);
+
+        let frame = 0;
+        const tick = () => {
+          frame = requestAnimationFrame(tick);
+          if (document.hidden) return;
+          if (hovering) controls.autoRotate = false;
+          else if (!reduce) controls.autoRotate = true;
+          globe.updateMatrixWorld();
+          controls.update();
+          renderer.render(scene, camera);
+        };
+        tick();
+
+        const cleanup = () => {
+          cancelAnimationFrame(frame);
+          ro.disconnect();
+          controls.dispose();
+          pGeo.dispose();
+          sprite.dispose();
+          renderer.dispose();
+        };
+        document.addEventListener('astro:before-swap', cleanup, { once: true });
+      })();
+    });
+  };
+
+  function makeDotSprite(THREE: typeof import('three')) {
+    const c = document.createElement('canvas');
+    c.width = 64;
+    c.height = 64;
+    const ctx = c.getContext('2d')!;
+    const g = ctx.createRadialGradient(32, 32, 2, 32, 32, 30);
+    g.addColorStop(0, 'rgba(255,255,255,1)');
+    g.addColorStop(0.55, 'rgba(255,255,255,1)');
+    g.addColorStop(0.78, 'rgba(255,255,255,.35)');
+    g.addColorStop(1, 'rgba(255,255,255,0)');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, 64, 64);
+    const tex = new THREE.CanvasTexture(c);
+    return tex;
+  }
+
+  initGlobe();
+  document.addEventListener('astro:page-load', initGlobe);
+</script>
